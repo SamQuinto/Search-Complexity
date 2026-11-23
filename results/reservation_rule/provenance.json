@@ -12,17 +12,18 @@
     "data/sources/metric_input_manifest.csv": "6922ace75451496b83237c05612d681bd0efc89b270729d230f5ce4565b9d20b",
     "data/sources/acceptance_inputs.npz": "3b5d3c61444a7110ea683cadf2c807c35a4a1baef05c55bb52c05ce270a67002",
     "data/derived/component_evidence.csv": "0b36cc7430627a0a057dd2afe955655969f86628b87dd3720c31bacd49c7fd3d",
-    "data/regression_data.csv": "3f1c6e98531decabd09cc9be947214b650faafa4a0f6365531cf3237e01f4608",
+    "data/regression_data.csv": "0f8d2e2e2a9cae6cff0bab18f551c1467883dd71a673d134e32408d11c5b20f3",
     "data/payoff_schedules/aaldering_2018_employment_five_issue_r0_r0.json": "c3e332f8070da2c18c93bcd7d2deaf28ca633e3bf4e84d36d84f0bf4e36d03b1"
   },
   "active_structures": 100,
+  "search_rule": "votes_then_shared_issues",
   "code_sha256": {
-    "reservation_sensitivity.py": "1eb02f70852dc370738728130d99e5685cb608ced74505f81f8d4a3ad3cd20d4",
-    "payoff_metrics.py": "99db91deeb04c057876e071891bac161440c2a95ed613d80d542412fe0b44dda",
-    "source_functions.py": "5be83503b0627d30dfc0f2dd3e8aa6e1c3e46faad78ce5dca7fbb7a601772ca6",
-    "additional_functions.py": "857c9f870fcf20775e1924025e488978410bc2a13c1905aa2dbbe9e2029d414c",
-    "sampled_metrics.py": "d04d8fc39bdd6a059ab5f4b913a0d7e3362a4d47d8af54be10aa4963f30eca18",
-    "analysis.py": "350191beea795a76343038a527ed1470b9d46bd4b1860254c07fb93eec21a48c",
+    "reservation_sensitivity.py": "57627b6a4f49ebe55d655955f31d9876623b6b04b04c9b286454483676f6a4f9",
+    "payoff_metrics.py": "9ac0d7b8348587943c31ff4f702702798acd62b55e2924365b11eedf2f381760",
+    "source_functions.py": "f1becea01d509c546a46362770bb2041026907cf2f0da6bc59f98e6f03ee2706",
+    "additional_functions.py": "2aabaf696604381dc0dd5ae249a89cadfc9dbbbd4510c93f6220de0694ceb61b",
+    "sampled_metrics.py": "6480d3a3f25d1df1b083b681fc0a384763509170fc54bee1449766e7722fb4e7",
+    "analysis.py": "40795f0619a04a55c87965bc51d86922798c1f341db0b5bcec2267eff55b1603",
     "original_main_analysis.py": "ab3c6abc7d06237e7b169fd80a45c3cc08fc94175a44322d0b47258e08fbdb2a"
   },
   "sample_sizes": {

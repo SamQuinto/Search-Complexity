@@ -46,6 +46,19 @@ def check_display_order(role):
             f"Interests must rank by their highest Include score for {name}.")
 
 
+def reachable_offers(scores, acceptable):
+    reachable = set(acceptable)
+    for offer in sorted(scores, key=scores.get, reverse=True):
+        if offer in reachable:
+            continue
+        for index in range(len(offer)):
+            revised = offer[:index] + (1 - offer[index],) + offer[index + 1:]
+            if scores[revised] > scores[offer] and revised in reachable:
+                reachable.add(offer)
+                break
+    return reachable
+
+
 def check_file(path, condition):
     data = json.loads(path.read_text(encoding="utf-8"))
     require(set(data) == {"roles", "tips"} and isinstance(data["tips"], str),
@@ -106,24 +119,21 @@ def check_file(path, condition):
     require(maximum == Decimal("11.25"),
             "Unexpected highest individual agreement payoff after rounding.")
 
-    # Work backwards from agreement. A one-issue revision qualifies only when
-    # more people meet their reservation values. Keep any starting offer with
-    # at least one qualifying route to an acceptable offer.
-    reachable = set(acceptable)
-    for count in (2, 1, 0):
-        for offer in offers:
-            if votes[offer] != count:
-                continue
-            for index in range(9):
-                revised = offer[:index] + (1 - offer[index],) + offer[index + 1:]
-                if votes[revised] > count and revised in reachable:
-                    reachable.add(offer)
-                    break
+    shared_best = []
+    for issue in issues:
+        payoffs = [[Decimal(str(option['score'])) for option in role['scoresheet'][issue]] for role in roles]
+        shared_best.append({index for index in (0, 1)
+                            if all(values[index] == max(values) for values in payoffs)})
+    scores = {offer: (votes[offer], sum(choice in best for choice, best in zip(offer, shared_best)))
+              for offer in offers}
+    reachable = reachable_offers(scores, acceptable)
+    require(reachable == reachable_offers(votes, acceptable),
+            "The unanimous-issue tie-break changed which starting offers can reach agreement.")
     complexity = Decimal(len(offers) - len(reachable)) / len(offers)
     require(complexity == EXPECTED_COMPLEXITY[condition],
             f"Unexpected {condition} search complexity: {complexity}")
     print(f"{condition.upper()}: PASS | 3 roles | 9 issues | 512 offers | "
-          f"4 acceptable (0.78125%) | search complexity {complexity * 100}%")
+          f"4 acceptable (0.78125%) | search complexity {complexity * 100}% under both rules")
     return data
 
 

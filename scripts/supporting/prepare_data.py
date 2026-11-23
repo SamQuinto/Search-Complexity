@@ -345,6 +345,8 @@ def prepare_analysis_data(root, output_dir):
     """
     root, output_dir = Path(root), Path(output_dir)
     released = pd.read_csv(root / 'data/regression_data.csv', float_precision='round_trip')
+    if 'search_complexity_votes_only' in released:
+        released['search_complexity'] = released.pop('search_complexity_votes_only')
     components = pd.read_csv(root / 'data/derived/component_evidence.csv')
     decisions = pd.read_csv(root / 'data/component_decisions.csv', keep_default_na=False)
     require(set(components.component_id) == set(decisions.loc[decisions.main_included.eq('Y'), 'component_id']),

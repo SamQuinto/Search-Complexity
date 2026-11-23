@@ -405,7 +405,7 @@ def calculate_record(serialized, strict=None, *, local_peaks=False):
             'control_basis': basis, 'warnings': warnings}
 
 
-def calculate(cell, strict=None):
+def calculate(cell, strict=None, *, shared_issues=False):
     """Derive one observation using only its JSON cell and registered code."""
     payload = json.loads(cell) if isinstance(cell, str) else cell
     if payload.get('schema_version') != 1:
@@ -422,6 +422,13 @@ def calculate(cell, strict=None):
     rows = [calculate_record(dumps(payload['payoffs'][c['payoff_id']]), strict) for c in payload['components']]
     values = {name: None if any(r[name] is None for r in rows) else float(np.dot(weights, [r[name] for r in rows]))
               for name in [*MEASURES, 'coded_number_of_compatible_issues']}
+    if shared_issues:
+        from scripts.supporting.unanimous_paths import record_scores
+        strict_rule = strict if strict is not None else rule['numeric_RV_comparison'] == '>'
+        alternative = [record_scores(c['payoff_id'], payload['payoffs'][c['payoff_id']], strict_rule)[1]
+                       for c in payload['components']]
+        values['search_complexity_votes_only'] = values['search_complexity']
+        values['search_complexity'] = float(np.dot(weights, alternative))
     return {**values, 'coverage': payload['coverage'],
             'input_issues': list(dict.fromkeys(note for p in payload['payoffs'].values()
                                                for note in p.get('input_issues', []))),
@@ -432,7 +439,7 @@ def calculate(cell, strict=None):
 def check_payoff_columns(frame):
     """Check all five payoff-derived fields using each cell's operative rule."""
     for row in frame.to_dict('records'):
-        result = calculate(row[COLUMN])
+        result = calculate(row[COLUMN], shared_issues='search_complexity_votes_only' in row)
         for name in MEASURES:
             if result[name] is None or not np.isclose(result[name], float(row[name]), atol=1e-12, rtol=0):
                 raise ValueError(f"{row['observation_id']}: payoff_json does not reproduce {name} under its recorded calculation rule.")
@@ -446,11 +453,13 @@ def main():
     selected.add_argument('--cell', type=Path, help='Calculate a copied JSON cell saved as a UTF-8 text file.')
     parser.add_argument('--check', action='store_true', help='Compare every JSON-derived value with the released columns.')
     parser.add_argument('--csv', type=Path, default=ROOT / 'data/regression_data.csv')
+    parser.add_argument('--votes-only', action='store_true', help='Use the original votes-only path rule.')
     args = parser.parse_args()
     if args.cell:
         if args.check:
             parser.error('--check compares CSV columns; use --cell alone for a copied cell.')
-        print(json.dumps(calculate(args.cell.read_text(encoding='utf-8-sig')), indent=2, ensure_ascii=False))
+        print(json.dumps(calculate(args.cell.read_text(encoding='utf-8-sig'),
+                                   shared_issues=not args.votes_only), indent=2, ensure_ascii=False))
         return
     csv.field_size_limit(10_000_000)
     with args.csv.open(encoding='utf-8-sig', newline='') as handle:
@@ -461,13 +470,16 @@ def main():
             raise ValueError('Unknown observation ID.')
     mismatches, unavailable = [], []
     for row in rows:
-        result = calculate(row[COLUMN])
+        shared = not args.votes_only and 'search_complexity_votes_only' in row
+        result = calculate(row[COLUMN], shared_issues=shared)
         if args.observation or not args.check:
             print(json.dumps({'observation_id': row['observation_id'], **result}, indent=2, ensure_ascii=False))
         for name in MEASURES:
             if result[name] is None:
                 unavailable.append({'observation_id': row['observation_id'], 'measure': name})
-            elif not np.isclose(result[name], float(row[name]), atol=1e-12, rtol=0):
+            elif not np.isclose(result[name], float(row.get('search_complexity_votes_only', row[name])
+                                                      if args.votes_only and name == 'search_complexity'
+                                                      else row[name]), atol=1e-12, rtol=0):
                 mismatches.append({'observation_id': row['observation_id'], 'measure': name,
                                    'from_json': result[name], 'released_coding': float(row[name])})
     if args.check:

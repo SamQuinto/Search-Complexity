@@ -1,5 +1,7 @@
 # Data and coding
 
+In the main regression dataset, `search_complexity` uses acceptances first and the number of unanimously best issue choices second. `search_complexity_votes_only` retains the preregistered score. The evidence tables keep the votes-only source coding, and [the payoff-level check](derived/unanimous_issue_paths.csv) shows both path scores for each record. Both use the same bargaining zone and outcome coding.
+
 Preregistration: https://osf.io/wtgxc
 
 The paper's Appendix A explains data collection and coding; Appendix B explains the structural calculations; Appendix C explains the supplementary analyses. Paths below are relative to the repository's main folder. The main script and notebook rebuild `data/regression_data.csv` from the coded payoffs and outcomes, check its payoff column, and prepare the stricter and combined-payoff comparisons. Use `--use-released-data` to load the released main dataset directly while keeping its payoff-column checks. Follow the [main README](../README.md) for either route. The code is in [scripts](../scripts/) and the tables are in [results/tables](../results/tables/).

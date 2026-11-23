@@ -63,8 +63,11 @@ def main():
         ('main', 'regression_data.csv', evidence),
         ('strict', 'strict_regression_data.csv', evidence.loc[evidence.strict_included]),
     ):
-        data = pd.read_csv(ROOT / 'data' / filename, usecols=analysis.PREDICTORS
-                           + ['observation_id', 'agreement_rate', 'negotiations'])
+        columns = [*analysis.PREDICTORS, 'observation_id', 'agreement_rate', 'negotiations',
+                   'search_complexity_votes_only']
+        data = pd.read_csv(ROOT / 'data' / filename, usecols=lambda name: name in columns)
+        if 'search_complexity_votes_only' in data:
+            data['search_complexity'] = data.pop('search_complexity_votes_only')
         data['local_peak_count'] = data.observation_id.map(observation_counts(conditions, counts))
         data[['observation_id', 'local_peak_count']].to_csv(
             output / f'{name}_observation_counts.csv', index=False

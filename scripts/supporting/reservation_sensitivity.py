@@ -163,7 +163,7 @@ def _write_table(root, rows):
     readme.write_text(text + '\n'.join(lines) + '\n', encoding='utf-8', newline='\n')
 
 
-def run_reservation_sensitivity(root, output_dir=None, draws=5000):
+def run_reservation_sensitivity(root, output_dir=None, draws=5000, *, shared_issues=False):
     """Write the inclusive check, six > bound checks and 123 > point scenarios."""
     root = Path(root)
     output = root / 'results/reservation_rule' if output_dir is None else Path(output_dir)
@@ -172,9 +172,24 @@ def run_reservation_sensitivity(root, output_dir=None, draws=5000):
     before = _source_hashes(root)
     weak, _, _ = calculate_source_metrics(root, strict=False)
     strong, parts, catalog = calculate_source_metrics(root, strict=True)
+    if shared_issues:
+        from .unanimous_paths import additive_metrics, calculate_scores, payoff_arrays
+        for frame, strict in ((weak, False), (strong, True)):
+            scores = calculate_scores(root, strict=strict).loc[frame.index]
+            np.testing.assert_allclose(frame.search_complexity, scores.strict_votes, atol=1e-11, rtol=0)
+            frame['search_complexity_votes_only'] = frame.search_complexity
+            frame['search_complexity'] = scores.votes_then_shared_issues
+        market = next(entry for entry in catalog if entry['payoff_id'] == BEERSMA)
+        for part in market['components']:
+            scores = additive_metrics(payoff_arrays(part['schedule']), part['reservation_values'],
+                                     part['required_approvals'], part.get('mandatory_parties', ()))
+            keep = parts.payoff_id.eq(BEERSMA) & parts.component.eq(part['component'])
+            parts.loc[keep, 'search_complexity'] = scores[1]
     components = pd.read_csv(root / 'data/derived/component_evidence.csv')
     baseline = _datasets(components, strong)
     released = pd.read_csv(root / 'data/regression_data.csv')
+    if not shared_issues and 'search_complexity_votes_only' in released:
+        released['search_complexity'] = released.search_complexity_votes_only
     expected = released[MODEL_COLUMNS].sort_values('observation_id').reset_index(drop=True)
     actual = baseline['main'][MODEL_COLUMNS].sort_values('observation_id').reset_index(drop=True)
     assert expected.observation_id.equals(actual.observation_id)
@@ -212,6 +227,7 @@ def run_reservation_sensitivity(root, output_dir=None, draws=5000):
             Path(__file__).with_name('additional_functions.py'), Path(__file__).with_name('sampled_metrics.py'),
             Path(__file__).with_name('analysis.py'), Path(__file__).with_name('original_main_analysis.py')]
     provenance = {'source_sha256': before, 'active_structures': len(weak),
+        'search_rule': 'votes_then_shared_issues' if shared_issues else 'votes_only',
         'code_sha256': {p.name: sha256(p.read_bytes()).hexdigest() for p in code if p.exists()},
         'sample_sizes': {name: len(frame) for name, frame in baseline.items()},
         'source_data_unchanged': before == _source_hashes(root), 'draws_per_full_case': draws,

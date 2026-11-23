@@ -2,7 +2,7 @@
 
 | Study | Where to start |
 | --- | --- |
-| **1. Agent-based model** | [Rebuild Figures 1 and 2 and replay the model](study1_agent_based_model/README.md) |
+| **1. Agent-based model** | [Rebuild the agreement-rate figures and replay the model](study1_agent_based_model/README.md) |
 | **2. Archival analysis** | [Reproduce Study 2](#reproduce-study-2) |
 | **3. Prolific experiment** | [Negotiation JSONs and post-task survey](study3_experiment/README.md) |
 
@@ -25,12 +25,13 @@ python scripts/run.py
 
 The code reproduces the **archival tables, figure, regressions, and robustness checks**, including 5,000 resampling draws and checks that omit one observation at a time. It runs locally with the data in this repository.
 
-Both the script and notebook rebuild the measures from the coded payoffs, using `payoff > RV`, and check the five values calculated from each payoff JSON cell. The [reservation-value checks](results/reservation_rule/) also test `>= RV` and other rules consistent with the available source information. Use `python scripts/run.py --skip-reservations`, or set `check_reservations=False` in the notebook, to skip those additional checks.
+Both entry points rebuild the measures from the coded payoffs. An offer gives a party an acceptance when its payoff exceeds that party’s reservation value. One-issue changes can gain an acceptance or, when acceptances are tied, increase the number of issues set to an option everyone ranks best. The primary dataset includes both that score (`search_complexity`) and the earlier votes-only score (`search_complexity_votes_only`). The original-registration appendix uses votes only. To reproduce the full votes-only comparison separately, run `python scripts/run.py --votes-only`. The [reservation-value checks](results/reservation_rule/) also test `>= RV` and other rules consistent with the available source information. Use `python scripts/run.py --skip-reservations`, or set `check_reservations=False` in the notebook, to skip those additional checks.
 
 - **Use the final data:** [data/regression_data.csv](data/regression_data.csv). The stricter dataset is [data/strict_regression_data.csv](data/strict_regression_data.csv).
 - **Read the reproduced tables:** [results/tables](results/tables/).
 - **See the figure and detailed checks:** [results/figures](results/figures/) and [results/checks](results/checks/).
 - **Reproduce the local peak check:** `python scripts/local_peaks.py`. See the [comparison and counts](results/local_peaks/README.md).
+- **Explore negotiations with feasible deals:** `python scripts/feasible_agreements.py`. See the [results](results/checks/feasible_agreements.csv).
 
 ## Find what you need
 

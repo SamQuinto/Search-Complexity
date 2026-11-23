@@ -47,6 +47,7 @@ and reference-rule conditions to implement common-random-number comparisons.
 from __future__ import annotations
 
 from dataclasses import dataclass
+from functools import cached_property
 from itertools import combinations, product
 import json
 import math
@@ -144,6 +145,15 @@ class PreparedScenario:
     @property
     def n_offers(self) -> int:
         return int(self.offers.shape[0])
+
+    @cached_property
+    def vote_then_issue_scores(self) -> np.ndarray:
+        """Give package votes priority over the number of unanimously best choices."""
+        counts = np.zeros(self.n_offers, dtype=np.int32)
+        for issue, payoffs in enumerate(self.scenario.issue_payoffs):
+            shared = np.all(payoffs == payoffs.max(axis=0), axis=1)
+            counts += shared[self.offers[:, issue]]
+        return self.votes.astype(np.int32) * (self.scenario.n_issues + 1) + counts
 
 
 @dataclass
@@ -510,19 +520,14 @@ def prepare_scenario(
     )
 
 
-def ruggedness_possible_path(prepared: PreparedScenario) -> float:
-    """Primary metric: share of starts with no vote-improving path to the ZOPA.
-
-    An edge exists from an offer to each Hamming-distance-one neighbor accepted
-    by strictly more parties. A start is reachable when at least one such path
-    ends in the bargaining zone. Because votes strictly rise along every edge,
-    reachability can be solved by dynamic programming over vote levels.
-    """
+def ruggedness_possible_path(prepared: PreparedScenario, *, shared_issues=False) -> float:
+    """Share of offers without a strictly improving one-issue path to agreement."""
+    scores = prepared.vote_then_issue_scores if shared_issues else prepared.votes
     reachable = prepared.consensus.copy()
-    for vote_level in range(prepared.scenario.n_parties - 1, -1, -1):
-        for node in np.flatnonzero(prepared.votes == vote_level):
+    for score in np.unique(scores)[::-1]:
+        for node in np.flatnonzero((scores == score) & ~reachable):
             local = prepared.neighbors[int(node)]
-            improving = local[prepared.votes[local] > vote_level]
+            improving = local[scores[local] > score]
             if improving.size and bool(np.any(reachable[improving])):
                 reachable[int(node)] = True
     return float(1.0 - reachable.mean())
@@ -541,6 +546,7 @@ def scenario_metrics(prepared: PreparedScenario) -> dict[str, float | int | str]
         "zopa_share": zopa / prepared.n_offers,
         "ruggedness": possible_path,
         "ruggedness_possible_path": possible_path,
+        "ruggedness_votes_then_issues": ruggedness_possible_path(prepared, shared_issues=True),
     }
 
 
@@ -566,6 +572,8 @@ def simulate_once(
     matrix: R1 maximizes acceptances and breaks ties by recency; R2 additionally
     breaks acceptance ties by proposer payoff; R3 uses the most recent offer in
     the union of the acceptance-maximizing and proposer-payoff-maximizing sets.
+    R4 breaks acceptance ties by the number of issues set to an option best
+    for every party, then by recency.
 
     Counteroffers use the model's payoff-ranked search rule. The proposer ranks
     all currently eligible, unoffered offers within maximum Hamming distance D
@@ -590,9 +598,10 @@ def simulate_once(
     ambitious_top_k = int(ambitious_top_k)
     if ambitious_top_k < 1:
         raise ValueError("ambitious_top_k (A) must be at least 1.")
-    if int(reference_rule) not in {1, 2, 3}:
-        raise ValueError("reference_rule must be 1, 2, or 3.")
+    if int(reference_rule) not in {1, 2, 3, 4}:
+        raise ValueError("reference_rule must be 1, 2, 3, or 4.")
     reference_rule = int(reference_rule)
+    reference_scores = prepared.vote_then_issue_scores if reference_rule == 4 else prepared.votes
     stop_rule = str(agreement_stopping_rule).strip().lower().replace("-", "_")
     if stop_rule in {"first", "agreement", "immediate", "first_agreement"}:
         stop_rule = "first_consensus"
@@ -633,10 +642,10 @@ def simulate_once(
         offered_self[party].add(offer)
 
         current = own_vote_reference[party]
-        if current is None or prepared.votes[offer] >= prepared.votes[current]:
+        if current is None or reference_scores[offer] >= reference_scores[current]:
             own_vote_reference[party] = offer
         current = social_vote_reference
-        if current is None or prepared.votes[offer] >= prepared.votes[current]:
+        if current is None or reference_scores[offer] >= reference_scores[current]:
             social_vote_reference = offer
 
         current = own_competitive_reference[party]
@@ -667,7 +676,7 @@ def simulate_once(
                 social_payoff_reference[evaluator] = offer
 
     def choose_reference(party: int, use_social: bool) -> int | None:
-        if reference_rule == 1:
+        if reference_rule in (1, 4):
             return social_vote_reference if use_social else own_vote_reference[party]
         if reference_rule == 2:
             return social_competitive_reference[party] if use_social else own_competitive_reference[party]

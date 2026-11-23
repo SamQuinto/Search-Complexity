@@ -4,52 +4,52 @@ Search complexity","(2)
 Both + controls","(4)
 Bargaining zone","(5)
 + controls"
-Search complexity,"−.086***
-(.017)
-p < .001","−.081***
-(.017)
-p < .001","−.125***
-(.018)
+Search complexity,"−.094***
+(.014)
+p < .001","−.086***
+(.013)
+p < .001","−.107***
+(.014)
 p < .001",—,—
-Bargaining-zone size,—,—,"−.066***
-(.015)
-p < .001",".030
+Bargaining-zone size,—,—,"−.037**
+(.014)
+p = .008",".030
 (.019)
 p = .107",".027
 (.020)
 p = .176"
-Number of issues,—,".028*
+Number of issues,—,".024
 (.013)
-p = .037",".029*
+p = .069",".024
 (.013)
-p = .030",—,".029*
+p = .062",—,".029*
 (.013)
 p = .025"
-Number of parties,—,"−.022*
-(.009)
-p = .022","−.031***
-(.009)
-p < .001",—,"−.014
+Number of parties,—,"−.023*
+(.010)
+p = .019","−.028**
+(.008)
+p = .001",—,"−.014
 (.011)
 p = .220"
-Compatible issues,—,"−.009
+Compatible issues,—,"−.016
 (.011)
-p = .426","−.029*
-(.013)
-p = .021",—,"−.008
+p = .147","−.030*
+(.012)
+p = .017",—,"−.008
 (.013)
 p = .534"
-Automated / AI counterpart,—,"−.350
-SE unavailable","−.354
+Automated / AI counterpart,—,"−.301
+SE unavailable","−.310
 SE unavailable",—,"−.549
 SE unavailable"
-Agreement without unanimity,—,".106
-(.201)
-p = .597",".237
-(.185)
-p = .202",—,".060
+Agreement without unanimity,—,".102
+(.197)
+p = .605",".175
+(.187)
+p = .349",—,".060
 (.224)
 p = .788"
 Observations,140,140,140,140,140
-R²,.353,.444,.529,.043,.192
-Adjusted R²,.348,.419,.504,.036,.156
+R²,.418,.480,.517,.043,.192
+Adjusted R²,.414,.457,.491,.036,.156

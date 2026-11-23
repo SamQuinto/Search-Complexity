@@ -2,6 +2,8 @@
 
 Start with **[run.py](run.py)**, the main Python analysis script, and **[data/regression_data.csv](../data/regression_data.csv)**, the main analysis dataset. By default, the script rebuilds the measures using `payoff > RV`, checks the five values calculated from the payoff information in each row, and produces the archival tables, figure, and statistical checks.
 
+The main score breaks ties in acceptances by counting issues set to an option every party ranks best. The original-registration appendix uses votes only. The released dataset retains both scores.
+
 The notebook version, **[analysis.ipynb](analysis.ipynb)**, runs the same analysis with short explanations. Choose **Run all** after installing the requirements below.
 
 If your terminal is open in this `scripts` folder:
@@ -32,6 +34,7 @@ All helper code is in [supporting](supporting/). You do not need to run these fi
 | --- | --- |
 | `prepare_data.py` | Check the coded evidence and combine conditions |
 | `payoff_metrics.py` | Calculate bargaining-zone share and search complexity |
+| `unanimous_paths.py` | Recalculate both path measures from the payoff inputs |
 | `payoff_info.py` | Read one self-contained `payoff_json` cell or check the whole main dataset |
 | `source_functions.py`, `additional_functions.py`, `sampled_metrics.py` | Apply the documented exercise-specific payoff calculations |
 | `analysis.py` | Fit the regressions and run the robustness checks |
@@ -43,4 +46,4 @@ All helper code is in [supporting](supporting/). You do not need to run these fi
 
 Use `python run.py --skip-reservations` for Tables 1–3 and C1–C4 with their main checks. `--use-released-data` loads the released primary dataset instead of rebuilding it; its payoff-cell checks still run. Neither option changes the primary `> RV` calculation.
 
-In the Notebook, the corresponding switches are `check_reservations=False` and `rebuild_from_coded_sources=False`. Both default to `True`, so **Run all** follows the full Script workflow.
+The notebook calls `reproduce()` from the main script. Its `check_reservations` and `rebuild_data` options default to `True`. Run `python run.py --votes-only` to save the earlier comparison in `results/votes_only/`.

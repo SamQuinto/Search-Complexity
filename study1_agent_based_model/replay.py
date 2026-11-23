@@ -15,9 +15,12 @@ ROOT = Path(__file__).resolve().parent
 BASE_SEED = 20260818
 
 
-def replay(scenario_count, output, parties):
+def replay(scenario_count, output, parties, votes_only=False):
     suffix = "_two_party" if parties == 2 else ""
-    saved = pd.read_csv(ROOT / "data" / f"simulation_conditions{suffix}.csv")
+    if votes_only:
+        saved = pd.read_csv(ROOT / "data" / f"simulation_conditions{suffix}.csv")
+    else:
+        saved = pd.read_csv(ROOT / "data" / "simulation_conditions_baseline.csv").query("N == @parties")
     inputs = ROOT / "data" / f"negotiations{suffix}.json.gz"
     with gzip.open(inputs, "rt", encoding="utf-8") as source:
         scenarios = json.load(source)
@@ -30,19 +33,21 @@ def replay(scenario_count, output, parties):
         prepared = model.prepare_scenario(scenario, weak_acceptance=True, max_search_distance=3)
         metrics = model.scenario_metrics(prepared)
         for row in group.to_dict(orient="records"):
-            first_seed = BASE_SEED + int(index) * 100_000 + parties * 1_000
+            first_seed = int(row.get('seed', BASE_SEED + int(index) * 100_000 + parties * 1_000))
             seeds = range(first_seed, first_seed + row["n_runs"])
             agreements = sum(
                 model.simulate_once(
                     prepared, alpha=.5, seed=seed, first_offer_rule="ambitious",
-                    ambitious_top_k=3, reference_rule=1, search_distance=row["search_distance"],
+                    ambitious_top_k=3, reference_rule=1 if votes_only else 4,
+                    search_distance=row["search_distance"],
                     agreement_stopping_rule="first_consensus",
                 )["agreement"]
                 for seed in seeds
             )
             rate = agreements / row["n_runs"]
+            score = "ruggedness_possible_path" if votes_only else "ruggedness_votes_then_issues"
             np.testing.assert_allclose(
-                [rate, metrics["ruggedness_possible_path"], metrics["zopa_share"]],
+                [rate, metrics[score], metrics["zopa_share"]],
                 [row["agreement_rate"], row["search_complexity"], row["zopa_share"]],
                 rtol=0, atol=1e-12,
                 err_msg=f"Saved and replayed values differ for {row['scenario_id']} "
@@ -66,5 +71,6 @@ if __name__ == "__main__":
     parser.add_argument("--output", type=Path, help="Optional path for the replayed conditions CSV.")
     parser.add_argument("--parties", type=int, choices=(2, 6), default=6,
                         help="Group size to replay. Defaults to six parties.")
+    parser.add_argument("--votes-only", action="store_true", help="Replay the votes-only comparison.")
     args = parser.parse_args()
-    replay(args.scenarios, args.output, args.parties)
+    replay(args.scenarios, args.output, args.parties, args.votes_only)

@@ -28,7 +28,8 @@ class PayoffInfoTests(unittest.TestCase):
         cls.catalog = {p['payoff_id']: p for p in info.read_json(info.ROOT / 'data/raw_payoff_catalog.json')}
 
     def test_column_position_and_coverage(self):
-        self.assertEqual(self.columns, ['observation_id', info.COLUMN, *MODEL_COLUMNS[1:]])
+        self.assertEqual(self.columns, ['observation_id', info.COLUMN, *MODEL_COLUMNS[1:],
+                                        'search_complexity_votes_only'])
         outcomes = pd.read_csv(info.ROOT / 'data/sources/study_outcomes.csv')
         decisions = pd.read_csv(info.ROOT / 'data/component_decisions.csv', keep_default_na=False)
         included = set(decisions.loc[decisions.main_included.eq('Y'), 'component_id'])
@@ -74,11 +75,12 @@ class PayoffInfoTests(unittest.TestCase):
         with (patch.object(Path, 'read_text', side_effect=AssertionError('No data-file dependency')),
               patch.object(pd, 'read_csv', side_effect=AssertionError('No CSV dependency')),
               patch.object(np, 'load', side_effect=AssertionError('No saved acceptance grid'))):
-            results = {r['observation_id']: info.calculate(r[info.COLUMN]) for r in self.rows}
+            results = {r['observation_id']: info.calculate(r[info.COLUMN], shared_issues=True)
+                       for r in self.rows}
         differences, unavailable = set(), set()
         for row in self.rows:
             result = results[row['observation_id']]
-            for name in info.MEASURES:
+            for name in [*info.MEASURES, 'search_complexity_votes_only']:
                 if result[name] is None:
                     unavailable.add((row['observation_id'], name))
                 elif not np.isclose(result[name], float(row[name]), atol=1e-12, rtol=0):
@@ -289,12 +291,13 @@ class PayoffInfoTests(unittest.TestCase):
     def test_default_preparation_rebuilds_the_same_json(self):
         with TemporaryDirectory() as temporary:
             prepared = prepare_analysis_data(info.ROOT, Path(temporary))
-            self.assertEqual(list(prepared['main'].columns), self.columns)
+            self.assertEqual(list(prepared['main'].columns), self.columns[:-1])
             self.assertEqual(prepared['main'].payoff_json.tolist(), [r[info.COLUMN] for r in self.rows])
             saved = pd.read_csv(Path(temporary) / 'regression_data.csv', float_precision='round_trip')
             self.assertEqual(saved.payoff_json.tolist(), prepared['main'].payoff_json.tolist())
             self.assertNotIn(info.COLUMN, prepared['strict'])
             expected = pd.read_csv(info.ROOT / 'data/regression_data.csv', float_precision='round_trip')
+            expected['search_complexity'] = expected['search_complexity_votes_only']
             np.testing.assert_array_equal(saved[MODEL_COLUMNS[1:]], expected[MODEL_COLUMNS[1:]])
 
 

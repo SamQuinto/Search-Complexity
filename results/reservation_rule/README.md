@@ -1,6 +1,6 @@
 # Acceptance-rule checks
 
-The main calculation counts a numeric payoff as acceptable when it is **above the reservation value**. These checks ask whether the findings change when equality also counts, or when two documented assumptions vary.
+The main calculation counts a numeric payoff as acceptable when it is **above the reservation value**. One-issue changes can gain an acceptance or break a tie in votes by increasing the number of unanimously best issue choices. These checks ask whether the findings change when equality also counts, or when two documented assumptions vary.
 
 - [comparison.csv](comparison.csv): the main and strict results, including the 5,000-draw intervals and required single-observation checks.
 - [point_scenarios.csv](point_scenarios.csv): point estimates across all 123 combinations of the two assumptions. These are not 123 resampling analyses.
