@@ -12,12 +12,9 @@ if str(ROOT) not in sys.path:
 from scripts.supporting import analysis
 
 
-def main():
-    components = pd.read_csv(ROOT / 'data/derived/component_evidence.csv')
+def check_feasible(datasets, components):
     results = []
-    files = {'main': 'regression_data.csv', 'strict': 'strict_regression_data.csv'}
-    for label, filename in files.items():
-        data = pd.read_csv(ROOT / 'data' / filename)
+    for label, data in datasets.items():
         active = components[f'{label}_weight'].gt(0)
         no_deal = set(components.loc[active & components.bargaining_zone_share.le(1e-10), 'study_id'])
         feasible = data.loc[data.bargaining_zone_share.gt(1e-10)]
@@ -35,8 +32,15 @@ def main():
                 scores = pd.DataFrame(fits).set_index('model').r_squared
                 results.append(tests.assign(sample=label, rule=rule, restriction=restriction,
                                             r_squared_search=scores['M2'], r_squared_bargaining_zone=scores['M5']))
+    return pd.concat(results, ignore_index=True)
+
+
+def main():
+    components = pd.read_csv(ROOT / 'data/derived/component_evidence.csv')
+    files = {'main': 'regression_data.csv', 'strict': 'strict_regression_data.csv'}
+    datasets = {label: pd.read_csv(ROOT / 'data' / filename) for label, filename in files.items()}
     output = ROOT / 'results/checks/feasible_agreements.csv'
-    pd.concat(results, ignore_index=True).to_csv(output, index=False, lineterminator='\n')
+    check_feasible(datasets, components).to_csv(output, index=False, lineterminator='\n')
     print(f'Wrote {output.relative_to(ROOT)}')
 
 

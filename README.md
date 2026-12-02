@@ -1,75 +1,38 @@
-# Search complexity in negotiation · Replication materials
+# Beyond the Bargaining Zone
 
-| Study | Where to start |
-| --- | --- |
-| **1. Agent-based model** | [Rebuild the agreement-rate figures and replay the model](study1_agent_based_model/README.md) |
-| **2. Archival analysis** | [Reproduce Study 2](#reproduce-study-2) |
-| **3. Prolific experiment** | [Negotiation JSONs and post-task survey](study3_experiment/README.md) |
+Replication data and Python code for *Beyond the Bargaining Zone: Search Complexity and the Path to Agreement*.
 
-[Download the repository](https://github.com/SamQuinto/Search-Complexity/archive/refs/heads/main.zip), extract it, and install the requirements from the extracted folder using Python 3.12. The instructions for each study give its entry point.
+A **bargaining zone** (ZOPA) contains the offers the negotiation’s approval rule would accept. **Search complexity** measures how many starting offers have no route to that zone through successive one-issue improvements. The three studies ask whether the availability of those routes predicts agreement beyond the number of acceptable offers.
 
-## Reproduce Study 2
+| Study | Open the executed notebook | Main inputs |
+| --- | --- | --- |
+| 1. Agent-based model | [Ruggedness and agreement](notebooks/01_simulation.ipynb) | [1,000 generated scenarios](study1_agent_based_model/data/paper_generated_counts.csv) and [four canonical payoff configurations](study1_agent_based_model/data/paper_canonical_payoffs.json) |
+| 2. Archival analysis | [Agreement in prior human negotiations](notebooks/02_archival.ipynb) | [Coded sources and payoff catalogue](data/README.md) and [analysis CSV](data/regression_data.csv) |
+| 3. Randomized experiment | [Agreement in three-person office sharing](notebooks/03_experiment.ipynb) | [De-identified Empirica data](study3_experiment/data/empirica_deidentified.json), [payoff inputs](study3_experiment/data/payoff_inputs.json) and [trial-level CSV](study3_experiment/data/trials.csv) |
 
-**Main analysis dataset:** [data/regression_data.csv](data/regression_data.csv).
+The saved notebooks show the results, definitions and checks next to the code that produces them. Study 3 data collection is complete. Its primary result uses the role-opening intention-to-treat rule. The notebook also reproduces the dashboard’s broader exposure rule and shows the effect of using app outcomes alone.
 
-**Main Python analysis script:** [scripts/run.py](scripts/run.py). It rebuilds the primary inputs, checks the payoff cells, and produces the paper's tables, empirical figure, and robustness checks.
+## Run the analyses
 
-**Notebook version:** [scripts/analysis.ipynb](scripts/analysis.ipynb). Choose **Run all** to run the same analysis with short explanations.
-
-From the repository root, run:
+Clone this repository or [download the ZIP](https://github.com/SamQuinto/Search-Complexity/archive/refs/heads/main.zip). From the repository root, use Python 3.12 and run:
 
 ```bash
 python -m pip install -r requirements.txt
-python scripts/run.py
+python -m study1_agent_based_model.paper
+python -m scripts.paper
+python -m study3_experiment.run
 ```
 
-The code reproduces the **archival tables, figure, regressions, and robustness checks**, including 5,000 resampling draws and checks that omit one observation at a time. It runs locally with the data in this repository.
+Or open the three notebooks in Jupyter with the same Python environment and select **Run All**. The first run writes CSVs to `.replication/study1`, `.replication/study2` and `.replication/study3`. Later runs reuse the build when the inputs, software, code and outputs match. Use `--force` with any of the three commands to rebuild. No credentials or external data downloads are needed after installation.
 
-Both entry points rebuild the measures from the coded payoffs. An offer gives a party an acceptance when its payoff exceeds that party’s reservation value. One-issue changes can gain an acceptance or, when acceptances are tied, increase the number of issues set to an option everyone ranks best. The primary dataset includes both that score (`search_complexity`) and the earlier votes-only score (`search_complexity_votes_only`). The original-registration appendix uses votes only. To reproduce the full votes-only comparison separately, run `python scripts/run.py --votes-only`. The [reservation-value checks](results/reservation_rule/) also test `>= RV` and other rules consistent with the available source information. Use `python scripts/run.py --skip-reservations`, or set `check_reservations=False` in the notebook, to skip those additional checks.
+### Study 1
 
-- **Use the final data:** [data/regression_data.csv](data/regression_data.csv). The stricter dataset is [data/strict_regression_data.csv](data/strict_regression_data.csv).
-- **Read the reproduced tables:** [results/tables](results/tables/).
-- **See the figure and detailed checks:** [results/figures](results/figures/) and [results/checks](results/checks/).
-- **Reproduce the local peak check:** `python scripts/local_peaks.py`. See the [comparison and counts](results/local_peaks/README.md).
-- **Explore negotiations with feasible deals:** `python scripts/feasible_agreements.py`. See the [results](results/checks/feasible_agreements.csv).
+The [paper script](study1_agent_based_model/paper.py) reconstructs bargaining-zone size and complexity from numerical payoffs, checks them against the frozen simulation counts, and estimates the relationship with agreement. The main notebook uses one-issue revisions and one fixed model specification. Replay the individual simulations for one example with `python -m study1_agent_based_model.paper --replay random_01_M=10_N=6`. Pass `all` to replay the million generated runs and the 400 canonical runs. A full replay takes longer than regenerating the paper tables from the saved counts. The [expanded simulation materials](study1_agent_based_model/README.md) describe the separate comparisons and shorter legacy replay.
 
-## Find what you need
+### Study 2
 
-| File | Contents |
-| --- | --- |
-| [Paper_inventory.xlsx](data/Paper_inventory.xlsx) | Papers, search sources, retrieval status, exercise matches, and contributions |
-| [Observation_data.xlsx](data/Observation_data.xlsx) | Coded outcomes, payoff tables, reservation values, controls, and sources |
-| [Raw payoff catalogue](data/raw_payoff_catalog.json) | Payoff tables and functions, reservation values, and calculation rules |
-| [Regression data](data/regression_data.csv) | Main analysis values and a self-contained JSON payoff-input column |
-| [Exercise inventory](data/inventory/exercise_inventory.csv) | Negotiation exercises and material sources |
-| [Starting registry](data/inventory/starting_study_registry.csv) | The original review records |
-| [Record-to-observation links](data/inventory/registry_observation_links.csv) | How starting records contribute to the final observations |
-| [Data flow](data/data_flow.csv) | Counts and the files supporting them |
-| [Coding and calculations](data/README.md) | How the coded sources become the analysis data |
-| [Combining conditions](data/derived/component_evidence.csv) | The source results and weights used for each observation |
-| [Strict inclusion](data/derived/observation_eligibility.csv) | The decision and reason for each observation |
-| [Metric checks](data/derived/payoff_metric_checks.csv) | Recalculation of the structural measures |
-| [Approval rules](data/approval_rules.csv) | The agreement rule and its source for each payoff record |
-| [Notebook](scripts/analysis.ipynb) | The complete replication, with short explanations |
+The [paper script](scripts/paper.py) rebuilds the observation files from coded sources, checks the payoffs, reruns the two main tests and their resampling and leave-one-out checks, and reproduces the original-registration and viable-zone comparisons. See the [archival tables](results/tables/README.md), [statistical checks](results/checks/) and [data guide](data/README.md). The [archival runner](scripts/run.py) also regenerates the source tables, figure and reservation-value checks. [Archival preregistration](https://osf.io/wtgxc)
 
-## Folder guide
+### Study 3
 
-- `data/`: coded sources, inventories, and analysis datasets. The intermediate comparison datasets in `data/derived/` are rebuilt by the main analysis.
-- `scripts/`: start with [run.py](scripts/run.py). The notebook version is [analysis.ipynb](scripts/analysis.ipynb), and the [scripts README](scripts/README.md) explains both. Helper code is in `scripts/supporting/`.
-- `results/`: archival tables, figure, and statistical checks.
-- `archive/`: earlier materials; these are not used by the replication and are omitted from the download ZIP.
-
-Use `--use-released-data` to start from the released analysis dataset. The script still checks the measures against each payoff cell. The [data documentation](data/README.md) explains the sources and coding decisions recorded in the workbooks.
-
-## Calculate from the payoff column
-
-`payoff_json`, immediately after `observation_id`, contains each observation's numerical payoff tables or functions, domains, reservation values or programmed acceptance rule, and component weights. Repeated tables use a lookup embedded inside the same cell. To calculate one observation or check all rows:
-
-```bash
-python scripts/supporting/payoff_info.py --observation SRU0286
-python scripts/supporting/payoff_info.py --check
-```
-
-The active catalogue contains 97 numerical payoff records and three Northcraft records using an explicit endpoint assumption and directly reported controls. Complete Northcraft schedules remain unavailable. The helper checks both structural measures and all three counts for every included row. [Input coverage](data/payoff_input_issues.csv) gives the observations, weights and missing material. Table options are paired by the same physical alternative across roles; any control mismatch stops preparation or checking. See the [payoff-column notes](data/README.md#the-payoff-json-column) for the format and limitations.
-
-[Study 2 preregistration](https://osf.io/wtgxc)
+One row of [the released CSV](study3_experiment/data/trials.csv) represents one group. Read package codes as strings to keep leading zeros. The three stages convert the de-identified export to a trial CSV, reconstruct the joint payoff space and bargaining-zone discovery, and run the statistical comparisons. The [experiment data guide](study3_experiment/README.md) explains the export, reviewed outcomes and inclusion rules. The release contains numerical group records. Participant identities, transcripts, comments and participant-level logs stay in the restricted source archive.

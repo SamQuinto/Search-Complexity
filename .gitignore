@@ -33,6 +33,7 @@ analysis.executed.ipynb
 venv/
 node_modules/
 outputs/
+.replication/
 archive/local-*/
 logs/
 *.log
