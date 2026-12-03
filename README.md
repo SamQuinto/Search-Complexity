@@ -6,7 +6,7 @@ A **bargaining zone** (ZOPA) contains the offers the negotiation’s approval ru
 
 | Study | Open the executed notebook | Main inputs |
 | --- | --- | --- |
-| 1. Agent-based model | [Ruggedness and agreement](notebooks/01_simulation.ipynb) | [1,000 generated scenarios](study1_agent_based_model/data/paper_generated_counts.csv) and [four canonical payoff configurations](study1_agent_based_model/data/paper_canonical_payoffs.json) |
+| 1. Agent-based model | [Search complexity and agreement](notebooks/01_simulation.ipynb) | [100,000 payoff configurations](study1_agent_based_model/data/scenario_grid.csv), [simulation counts](study1_agent_based_model/data/paper_generated_counts.csv) and [canonical payoffs](study1_agent_based_model/data/paper_canonical_payoffs.json) |
 | 2. Archival analysis | [Agreement in prior human negotiations](notebooks/02_archival.ipynb) | [Coded sources and payoff catalogue](data/README.md) and [analysis CSV](data/regression_data.csv) |
 | 3. Randomized experiment | [Agreement in three-person office sharing](notebooks/03_experiment.ipynb) | [De-identified Empirica data](study3_experiment/data/empirica_deidentified.json), [payoff inputs](study3_experiment/data/payoff_inputs.json) and [trial-level CSV](study3_experiment/data/trials.csv) |
 
@@ -18,16 +18,19 @@ Clone this repository or [download the ZIP](https://github.com/SamQuinto/Search-
 
 ```bash
 python -m pip install -r requirements.txt
+python -m study1_agent_based_model.grid_figures
 python -m study1_agent_based_model.paper
 python -m scripts.paper
 python -m study3_experiment.run
 ```
 
-Or open the three notebooks in Jupyter with the same Python environment and select **Run All**. The first run writes CSVs to `.replication/study1`, `.replication/study2` and `.replication/study3`. Later runs reuse the build when the inputs, software, code and outputs match. Use `--force` with any of the three commands to rebuild. No credentials or external data downloads are needed after installation.
+Or open the three notebooks in Jupyter with the same Python environment and select **Run All**. The first run writes results under `.replication/`. Later runs reuse data and estimates when the inputs, software, code and outputs match. Use `--force` with any analysis command to rebuild. Everything runs locally after installation.
 
 ### Study 1
 
-The [paper script](study1_agent_based_model/paper.py) reconstructs bargaining-zone size and complexity from numerical payoffs, checks them against the frozen simulation counts, and estimates the relationship with agreement. The main notebook uses one-issue revisions and one fixed model specification. Replay the individual simulations for one example with `python -m study1_agent_based_model.paper --replay random_01_M=10_N=6`. Pass `all` to replay the million generated runs and the 400 canonical runs. A full replay takes longer than regenerating the paper tables from the saved counts. The [expanded simulation materials](study1_agent_based_model/README.md) describe the separate comparisons and shorter legacy replay.
+**Search complexity.** Generate 1,000 matched payoff tables at every combination of 2–11 parties and 2–11 issues. The [grid script](study1_agent_based_model/grid.py) computes bargaining-zone size and search complexity from the numerical payoffs for all 100,000 configurations. See the [distribution and zero-complexity breakdown](study1_agent_based_model/results/search_complexity_distribution.pdf), [mean heatmap](study1_agent_based_model/results/search_complexity_heatmap.pdf) and [grid summary](study1_agent_based_model/data/grid_summary.csv).
+
+**Simulated agreement.** The [paper script](study1_agent_based_model/paper.py) checks the structure metrics against the agreement archive and estimates the relationship with agreement. The current archive contains 17 party-by-issue combinations under the same one-issue search rule, with 1,000 runs per configuration, plus 100 runs per canonical configuration. Replay one example with `python -m study1_agent_based_model.paper --replay random_01_M=10_N=6`. Pass `all` to replay the 17 million generated runs and 400 canonical runs. The [Study 1 data guide](study1_agent_based_model/README.md) explains how the samples relate.
 
 ### Study 2
 
