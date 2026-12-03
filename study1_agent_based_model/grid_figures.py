@@ -7,7 +7,7 @@ import matplotlib.pyplot as plt
 import matplotlib.ticker as ticker
 import numpy as np
 import pandas as pd
-from matplotlib.colors import LinearSegmentedColormap, Normalize, PowerNorm, to_rgba
+from matplotlib.colors import LinearSegmentedColormap, Normalize, PowerNorm
 from matplotlib.patches import FancyBboxPatch
 from scipy.interpolate import PchipInterpolator
 from scipy.ndimage import gaussian_filter1d
@@ -98,53 +98,36 @@ def distribution(frame):
 
 
 def party_comparison(frame):
-    """Compare two party counts and show the point mass at zero separately."""
-    fig = plt.figure(figsize=(11.6, 5.85), facecolor='white')
-    fig.text(.073, .93, 'Search complexity with two or five parties', fontsize=21, weight='bold', color=INK)
-    fig.text(.073, .875, '10,000 configurations per party count, spread equally across 2–11 issues',
+    """Compare positive search complexity at eight issues and label the exact-zero shares."""
+    fig = plt.figure(figsize=(9.4, 5.65), facecolor='white')
+    fig.text(.087, .931, 'Search complexity at eight issues', fontsize=21, weight='bold', color=INK)
+    fig.text(.087, .872, 'Two or five parties · 1,000 matched configurations per group',
              fontsize=10.6, color=MUTED)
 
-    panel = FancyBboxPatch((.067, .198), .279, .581, boxstyle='round,pad=.012,rounding_size=.020',
-                           transform=fig.transFigure, facecolor='#faf7fc', edgecolor='#eadff1', linewidth=.8,
-                           zorder=-1)
-    fig.add_artist(panel)
-    fig.text(.087, .718, 'Exactly zero', fontsize=12.3, weight='bold', color=INK)
-    fig.text(.087, .679, 'Share of all configurations in each group', fontsize=8.7, color=MUTED)
-    zero_ax = fig.add_axes([.087, .245, .239, .398], facecolor='none')
-    zero_ax.set(xlim=(0, 100), ylim=(-.2, 1.65))
-    zero_ax.axis('off')
-
-    fig.text(.423, .766, 'Positive search complexity', fontsize=12.3, weight='bold', color=INK)
-    curve_ax = fig.add_axes([.423, .198, .532, .505])
-    for parties, y, color, line, pattern in ((2, 1.08, PURPLE, '-', '////'),
-                                              (5, .25, '#a35119', '--', '....')):
-        configs = frame.loc[frame.parties.eq(parties)]
-        n_zero = int(configs.blocked_packages.eq(0).sum())
-        zero_pct = 100*n_zero/len(configs)
-        zero_ax.text(0, y+.24, f'{parties} parties', color=color, fontsize=10.7, weight='bold')
-        zero_ax.text(100, y+.24, f'{zero_pct:.1f}%', color=color, fontsize=12, weight='bold', ha='right')
-        zero_ax.barh(y, 100, height=.15, color='#eee7f1', linewidth=0)
-        zero_ax.barh(y, zero_pct, height=.15, linewidth=.5, facecolor=to_rgba(color, .18),
-                     edgecolor=color, hatch=pattern)
-        zero_ax.text(0, y-.21, f'{n_zero:,} of {len(configs):,}', fontsize=9, color=MUTED)
-
+    ax = fig.add_axes([.095, .20, .856, .515])
+    eight_issues = frame.loc[frame.issues.eq(8)]
+    for parties, color, line in ((2, PURPLE, '-'), (5, '#a35119', '--')):
+        configs = eight_issues.loc[eight_issues.parties.eq(parties)]
+        zero_share = configs.blocked_packages.eq(0).mean()
         _, _, x, share = positive_curve(configs)
-        curve_ax.fill_between(x, share, color=color, alpha=.10, linewidth=0)
-        curve_ax.plot(x, share, color=color, linewidth=2.4, linestyle=line, label=f'{parties} parties')
+        ax.fill_between(x, share, color=color, alpha=.10, linewidth=0)
+        ax.plot(x, share, color=color, linewidth=2.4, linestyle=line,
+                label=f'{parties} parties · {zero_share:.1%} at zero')
 
-    curve_ax.set(xlim=(0, 100), ylim=(0, None), xticks=np.arange(0, 101, 20),
-                 xlabel='Search complexity', ylabel='Share of configurations per bin')
-    curve_ax.xaxis.set_major_formatter(ticker.PercentFormatter(100, decimals=0))
-    curve_ax.yaxis.set_major_formatter(ticker.PercentFormatter(100, decimals=0))
-    curve_ax.yaxis.set_major_locator(ticker.MaxNLocator(5, integer=True))
-    curve_ax.set_axisbelow(True)
-    curve_ax.grid(axis='y', color='#e8dfeb', linewidth=.8)
-    curve_ax.tick_params(colors=MUTED, length=0, pad=6)
-    for side in ('top', 'right', 'left'):
-        curve_ax.spines[side].set_visible(False)
-    curve_ax.spines['bottom'].set_color('#c6b7cd')
-    curve_ax.legend(loc='upper right', frameon=False, labelcolor=INK, fontsize=9.5)
-    fig.text(.073, .075, 'Curves smooth 4-percentage-point bins. Both panels use all configurations in each group as the denominator.',
+    ax.set(xlim=(0, 100), ylim=(0, None), xticks=np.arange(0, 101, 20),
+           xlabel='Search complexity', ylabel='Share of configurations per bin')
+    ax.xaxis.set_major_formatter(ticker.PercentFormatter(100, decimals=0))
+    ax.yaxis.set_major_formatter(ticker.PercentFormatter(100, decimals=0))
+    ax.yaxis.set_major_locator(ticker.MaxNLocator(5, integer=True))
+    ax.tick_params(colors=MUTED, length=0, pad=6)
+    ax.grid(False)
+    for side in ('top', 'right'):
+        ax.spines[side].set_visible(False)
+    for side in ('bottom', 'left'):
+        ax.spines[side].set_color('#c6b7cd')
+    ax.legend(loc='lower left', bbox_to_anchor=(0, 1.065), ncol=2, frameon=False, labelcolor='linecolor',
+              fontsize=10, handlelength=2.8, borderaxespad=0, columnspacing=2.6)
+    fig.text(.087, .078, 'Curves smooth positive values in 4-point bins. Shares use all 1,000 configurations per group.',
              fontsize=9, color=MUTED)
     return fig
 
