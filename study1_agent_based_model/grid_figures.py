@@ -28,10 +28,10 @@ def group_zeros(zeros, column):
     return [int(n.get(2, 0)), int(n.get(3, 0)), int(n.loc[n.index >= 4].sum())]
 
 
-def positive_curve(frame):
+def positive_curve(frame, *, bin_width=4):
     """Smooth positive bins using all configurations as the denominator."""
     shares, edges = np.histogram(100*frame.loc[frame.blocked_packages.gt(0), 'search_complexity'],
-                                 bins=np.linspace(0, 100, 26))
+                                 bins=np.arange(0, 100 + bin_width, bin_width))
     mids = (edges[:-1]+edges[1:])/2
     share_pct = 100*shares/len(frame)
     smooth_x = np.linspace(mids[0], mids[-1], 350)
@@ -98,18 +98,18 @@ def distribution(frame):
 
 
 def party_comparison(frame):
-    """Compare positive search complexity at eight issues and label the exact-zero shares."""
+    """Compare positive search complexity at ten issues and label the exact-zero shares."""
     fig = plt.figure(figsize=(9.4, 5.65), facecolor='white')
-    fig.text(.087, .931, 'Search complexity at eight issues', fontsize=21, weight='bold', color=INK)
+    fig.text(.087, .931, 'Search complexity at ten issues', fontsize=21, weight='bold', color=INK)
     fig.text(.087, .872, 'Two or five parties · 1,000 matched configurations per group',
              fontsize=10.6, color=MUTED)
 
     ax = fig.add_axes([.095, .20, .856, .515])
-    eight_issues = frame.loc[frame.issues.eq(8)]
+    ten_issues = frame.loc[frame.issues.eq(10)]
     for parties, color, line in ((2, PURPLE, '-'), (5, '#a35119', '--')):
-        configs = eight_issues.loc[eight_issues.parties.eq(parties)]
+        configs = ten_issues.loc[ten_issues.parties.eq(parties)]
         zero_share = configs.blocked_packages.eq(0).mean()
-        _, _, x, share = positive_curve(configs)
+        _, _, x, share = positive_curve(configs, bin_width=2)
         ax.fill_between(x, share, color=color, alpha=.10, linewidth=0)
         ax.plot(x, share, color=color, linewidth=2.4, linestyle=line,
                 label=f'{parties} parties · {zero_share:.1%} at zero')
@@ -127,7 +127,7 @@ def party_comparison(frame):
         ax.spines[side].set_color('#c6b7cd')
     ax.legend(loc='lower left', bbox_to_anchor=(0, 1.065), ncol=2, frameon=False, labelcolor='linecolor',
               fontsize=10, handlelength=2.8, borderaxespad=0, columnspacing=2.6)
-    fig.text(.087, .078, 'Curves smooth positive values in 4-point bins. Shares use all 1,000 configurations per group.',
+    fig.text(.087, .078, 'Curves smooth positive values in 2-point bins. Shares use all 1,000 configurations per group.',
              fontsize=9, color=MUTED)
     return fig
 
