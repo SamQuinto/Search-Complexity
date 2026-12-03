@@ -28,7 +28,12 @@ Or open the three notebooks in Jupyter with the same Python environment and sele
 
 ### Study 1
 
-**Search complexity.** Generate 1,000 matched payoff tables at every combination of 2–11 parties and 2–11 issues. The [grid script](study1_agent_based_model/grid.py) computes bargaining-zone size and search complexity from the numerical payoffs for all 100,000 configurations. See the [distribution and zero-complexity breakdown](study1_agent_based_model/results/search_complexity_distribution.pdf), [mean heatmap](study1_agent_based_model/results/search_complexity_heatmap.pdf) and [grid summary](study1_agent_based_model/data/grid_summary.csv).
+**Search complexity.** Generate 1,000 matched payoff tables at every combination of 2–11 parties and 2–11 issues. The [grid script](study1_agent_based_model/grid.py) computes bargaining-zone size and search complexity for all 100,000 configurations. The [grid summary](study1_agent_based_model/data/grid_summary.csv) gives the mean and zero count for each cell.
+
+| Distributions | Party-by-issue heatmaps |
+| --- | --- |
+| [Full grid and zero-complexity breakdown](study1_agent_based_model/results/search_complexity_distribution.pdf) | [Mean search complexity](study1_agent_based_model/results/search_complexity_heatmap.pdf) |
+| [Two-party and five-party comparison](study1_agent_based_model/results/search_complexity_by_party_count.pdf) | [Count at zero search complexity](study1_agent_based_model/results/zero_search_complexity_heatmap.pdf) |
 
 **Simulated agreement.** The [paper script](study1_agent_based_model/paper.py) checks the structure metrics against the agreement archive and estimates the relationship with agreement. The current archive contains 17 party-by-issue combinations under the same one-issue search rule, with 1,000 runs per configuration, plus 100 runs per canonical configuration. Replay one example with `python -m study1_agent_based_model.paper --replay random_01_M=10_N=6`. Pass `all` to replay the 17 million generated runs and 400 canonical runs. The [Study 1 data guide](study1_agent_based_model/README.md) explains how the samples relate.
 

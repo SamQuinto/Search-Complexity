@@ -2,7 +2,9 @@
 
 ## Paper analysis and the 100,000-configuration grid
 
-Start with the [executed Study 1 notebook](../notebooks/01_simulation.ipynb). Run `python -m study1_agent_based_model.grid_figures` from the repository root to regenerate the grid CSVs and both figures in `.replication/study1_grid/`. Run `python -m study1_agent_based_model.paper` to regenerate the agreement tables in `.replication/study1/`.
+Start with the [executed Study 1 notebook](../notebooks/01_simulation.ipynb). Run `python -m study1_agent_based_model.grid_figures` from the repository root to regenerate the grid CSVs and four figures in `.replication/study1_grid/`. Run `python -m study1_agent_based_model.paper` to regenerate the agreement tables in `.replication/study1/`.
+
+The [two-party and five-party distribution](results/search_complexity_by_party_count.pdf) pools 1,000 matched configurations per issue count for each group. Its hatched bars show the exact shares at zero. The positive curves smooth 4-percentage-point bins and use all 10,000 configurations per party count as the denominator. The [zero-complexity heatmap](results/zero_search_complexity_heatmap.pdf) shows the count out of 1,000 per cell. Gray cells contain no zero-complexity configurations.
 
 | File | One row represents |
 | --- | --- |
