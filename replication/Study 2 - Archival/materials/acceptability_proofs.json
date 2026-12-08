@@ -1,0 +1,173 @@
+[
+  {
+    "payoff_id": "northcraft_1998_employment_decreasing_r0_r0",
+    "kind": "all_payoffs_meet_reservations",
+    "lower_payoff_bounds": [
+      0,
+      0
+    ],
+    "reservation_values": [
+      0,
+      0
+    ],
+    "source": "Northcraft et al. (1998), Tables 1–2 and Methods, printed pp. 66–67. https://doi.org/10.1006/obhd.1998.2750",
+    "explanation": "Every issue has nonnegative payoffs. The unprinted scaled issues also have nonnegative endpoints and the stated positive preference function. The instructions explicitly give zero for impasse. Therefore every complete offer meets both thresholds.",
+    "source_verified_controls": {
+      "issues": 6,
+      "parties": 2,
+      "compatible": 1
+    },
+    "controls_source": "Northcraft et al. (1998), Experimental Materials, printed p. 66 / PDF p. 13: Applicant and Recruiter negotiate six five-option issues: four integrative, one distributive, one congruent.",
+    "source_pdf_sha256": "30a9e83bc5aabaad84413230ce329a931b192d4cb849713c26d14fa9f586ff86",
+    "strict_boundary": {
+      "kind": "nonnegative_unique_zero_profiles_with_congruent_escape",
+      "calculation_comparison": "gt",
+      "offer_shape": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "zero_profiles": [
+        1,
+        1
+      ],
+      "zero_profiles_disjoint": true,
+      "congruent_step_proof": "All source-family payoffs are nonnegative. The printed congruent issue gives both roles zero only at E and gives both roles positive points at A-D. A zero-total party therefore requires congruent E; changing that issue alone to A gives both roles positive totals and increases the approval count to agreement.",
+      "unprinted_unique_zero_endpoints_assumed": true,
+      "assumption": "The two unprinted integrative issues retain the described strictly monotone, zero-based scaled preference shape, with exactly one zero-payoff option per role per issue. Their complete numerical arrays and physical-name mapping are not recovered. This structural inference is used only as an explicit main-calculation assumption; it does not establish strict-evidence eligibility.",
+      "source": "Northcraft et al. (1998), Table 1, printed p. 59 / PDF p. 6; Table 2, printed p. 62 / PDF p. 9; Experimental Materials, printed pp. 66-67 / PDF pp. 13-14. DOI 10.1006/obhd.1998.2750.",
+      "strict_eligible": false
+    }
+  },
+  {
+    "payoff_id": "northcraft_1998_employment_linear_r0_r0",
+    "kind": "all_payoffs_meet_reservations",
+    "lower_payoff_bounds": [
+      0,
+      0
+    ],
+    "reservation_values": [
+      0,
+      0
+    ],
+    "source": "Northcraft et al. (1998), Tables 1–2 and Methods, printed pp. 66–67. https://doi.org/10.1006/obhd.1998.2750",
+    "explanation": "Every issue has nonnegative payoffs. The unprinted scaled issues also have nonnegative endpoints and the stated positive preference function. The instructions explicitly give zero for impasse. Therefore every complete offer meets both thresholds.",
+    "source_verified_controls": {
+      "issues": 6,
+      "parties": 2,
+      "compatible": 1
+    },
+    "controls_source": "Northcraft et al. (1998), Experimental Materials, printed p. 66 / PDF p. 13: Applicant and Recruiter negotiate six five-option issues: four integrative, one distributive, one congruent.",
+    "source_pdf_sha256": "30a9e83bc5aabaad84413230ce329a931b192d4cb849713c26d14fa9f586ff86",
+    "strict_boundary": {
+      "kind": "nonnegative_unique_zero_profiles_with_congruent_escape",
+      "calculation_comparison": "gt",
+      "offer_shape": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "zero_profiles": [
+        1,
+        1
+      ],
+      "zero_profiles_disjoint": true,
+      "congruent_step_proof": "All source-family payoffs are nonnegative. The printed congruent issue gives both roles zero only at E and gives both roles positive points at A-D. A zero-total party therefore requires congruent E; changing that issue alone to A gives both roles positive totals and increases the approval count to agreement.",
+      "unprinted_unique_zero_endpoints_assumed": true,
+      "assumption": "The two unprinted integrative issues retain the described strictly monotone, zero-based scaled preference shape, with exactly one zero-payoff option per role per issue. Their complete numerical arrays and physical-name mapping are not recovered. This structural inference is used only as an explicit main-calculation assumption; it does not establish strict-evidence eligibility.",
+      "source": "Northcraft et al. (1998), Table 1, printed p. 59 / PDF p. 6; Table 2, printed p. 62 / PDF p. 9; Experimental Materials, printed pp. 66-67 / PDF pp. 13-14. DOI 10.1006/obhd.1998.2750.",
+      "strict_eligible": false
+    }
+  },
+  {
+    "payoff_id": "northcraft_1998_employment_increasing_r0_r0",
+    "kind": "all_payoffs_meet_reservations",
+    "lower_payoff_bounds": [
+      0,
+      0
+    ],
+    "reservation_values": [
+      0,
+      0
+    ],
+    "source": "Northcraft et al. (1998), Tables 1–2 and Methods, printed pp. 66–67. https://doi.org/10.1006/obhd.1998.2750",
+    "explanation": "Every issue has nonnegative payoffs. The unprinted scaled issues also have nonnegative endpoints and the stated positive preference function. The instructions explicitly give zero for impasse. Therefore every complete offer meets both thresholds.",
+    "source_verified_controls": {
+      "issues": 6,
+      "parties": 2,
+      "compatible": 1
+    },
+    "controls_source": "Northcraft et al. (1998), Experimental Materials, printed p. 66 / PDF p. 13: Applicant and Recruiter negotiate six five-option issues: four integrative, one distributive, one congruent.",
+    "source_pdf_sha256": "30a9e83bc5aabaad84413230ce329a931b192d4cb849713c26d14fa9f586ff86",
+    "strict_boundary": {
+      "kind": "nonnegative_unique_zero_profiles_with_congruent_escape",
+      "calculation_comparison": "gt",
+      "offer_shape": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "zero_profiles": [
+        1,
+        1
+      ],
+      "zero_profiles_disjoint": true,
+      "congruent_step_proof": "All source-family payoffs are nonnegative. The printed congruent issue gives both roles zero only at E and gives both roles positive points at A-D. A zero-total party therefore requires congruent E; changing that issue alone to A gives both roles positive totals and increases the approval count to agreement.",
+      "unprinted_unique_zero_endpoints_assumed": true,
+      "assumption": "The two unprinted integrative issues retain the described strictly monotone, zero-based scaled preference shape, with exactly one zero-payoff option per role per issue. Their complete numerical arrays and physical-name mapping are not recovered. This structural inference is used only as an explicit main-calculation assumption; it does not establish strict-evidence eligibility.",
+      "source": "Northcraft et al. (1998), Table 1, printed p. 59 / PDF p. 6; Table 2, printed p. 62 / PDF p. 9; Experimental Materials, printed pp. 66-67 / PDF pp. 13-14. DOI 10.1006/obhd.1998.2750.",
+      "strict_eligible": false
+    }
+  },
+  {
+    "payoff_id": "murnighan_1999_development_pooled",
+    "kind": "all_payoffs_meet_reservations",
+    "lower_payoff_bounds": [
+      0,
+      0
+    ],
+    "reservation_values": [
+      0,
+      0
+    ],
+    "source": "Murnighan et al. (1999), Experiment 2, Table 2 and Methods. https://doi.org/10.1108/eb022828",
+    "explanation": "Both six-issue versions have nonnegative point outcomes and a zero-point disagreement result. Both measures are identical under every allocation between the versions."
+  },
+  {
+    "payoff_id": "mumpower_2004_two_issue_versions_pooled",
+    "kind": "all_payoffs_meet_reservations",
+    "lower_payoff_bounds": [
+      0,
+      0
+    ],
+    "reservation_values": [
+      0,
+      0
+    ],
+    "source": "Mumpower et al. (2004), Study 1, Methods printed p. 267 and Table 3. https://doi.org/10.1023/B:GRUP.0000031089.91654.26",
+    "explanation": "The article states that total scores range from 0 to 100 and failure to reach a settlement gives zero to both roles. Both complete Table 3 versions therefore permit every offer."
+  },
+  {
+    "payoff_id": "zhang_mental_accounting_power_plant_two_versions_pooled",
+    "kind": "all_payoffs_meet_reservations",
+    "lower_payoff_bounds": [
+      0,
+      0
+    ],
+    "reservation_values": [
+      0,
+      0
+    ],
+    "source": "Zhang et al. (2022), Power Plant numerical role materials, corresponding to the study records retained in Warsitzka et al. (2024). https://osf.io/56a8h/",
+    "explanation": "Both complete eight-issue point schedules have nonnegative outcomes and stated zero-point disagreement outcomes. Their allocation cannot change either measure."
+  }
+]

@@ -1,0 +1,9 @@
+Variable,Mean,SD,1,2,3,4,5,6,7,8
+1. Agreement rate,.91,.15,—,,,,,,,
+2. Search complexity,.06,.19,−.65***,—,,,,,,
+3. Bargaining-zone size,.63,.32,.21*,−.55***,—,,,,,
+4. Number of issues,5.71,1.99,.17*,−.07,−.21*,—,,,,
+5. Number of parties,2.09,.36,−.08,−.08,.09,−.20*,—,,,
+6. Compatible issues,.92,.81,.07,−.03,−.34***,.69***,−.30***,—,,
+7. Automated / AI counterpart,.01,.08,−.36***,.31***,−.15,−.12,−.02,−.10,—,
+8. Agreement without unanimity,.01,.07,−.01,−.05,.16,−.15,.51***,−.17*,−.01,—

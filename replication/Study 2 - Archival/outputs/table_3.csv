@@ -1,0 +1,15 @@
+Check,Data,N,Search-complexity coefficient or 95% interval,p value or omission count,R²,R² difference or 95% interval
+Strict inclusion,Strict,124,−.126,p < .001,.554,".383
+[.144, .497]"
+"5,000 observation resamples",Main,140,"[−.152, −.048]",—,—,"[.049, .451]"
+"5,000 observation resamples",Strict,124,"[−.175, −.064]",—,—,"[.144, .497]"
+Single-observation omissions,Main,140,"[−.110, −.088]",140/140 p < .05,—,"[.218, .332]"
+Single-observation omissions,Strict,124,"[−.129, −.108]",124/124 p < .05,—,"[.336, .410]"
+Negotiation-count weights (Model 6),Main,139,−.113,p < .001,.833,—
+Weighted observation resamples,Main,139,"[−.160, −.050]",—,—,—
+Negotiation-count weights (Model 6),Strict,123,−.129,p < .001,.600,—
+Weighted observation resamples,Strict,123,"[−.179, −.064]",—,—,—
+Weighted omissions,Main,139,"[−.115, −.089]",139/139 p < .05,—,—
+Weighted omissions,Strict,123,"[−.132, −.107]",123/123 p < .05,—,—
+Mean outcome for identical payoffs,Combined payoffs,100,−.134,p = .001,.668,.215
+Mean outcome for identical payoffs,Strict combined payoffs,81,−.148,p < .001,.585,.414

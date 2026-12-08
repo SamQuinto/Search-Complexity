@@ -1,0 +1,34 @@
+{
+  "inputs": {
+    "data/agreement_review_evidence.json": "a57e9d7a5632be2a68b375afed73639b9be3f093bdd0a81af4c734bb0faa8804",
+    "data/analysis_evidence.json": "6e30da6759de270bd52d0cfc3fcea166869f3b9c99cd0e8c5726526b3e3baede",
+    "data/raw/empirica_tables.json": "6994b447f28f2f672ba405741665412f35583de6d164be93652191d99cb2ef4b",
+    "materials/payoff_inputs.json": "43a1799e323655af6e738cdb3bef7b020ca33038e5a3ae1d9e954739dcb99340",
+    "scripts/__init__.py": "e07cb9b1f53d77628e2a042a644a1eec6003dc668ea7cd1ba0c1e3c31e2400d1",
+    "scripts/deidentify_empirica.py": "8c0ede482abc64c90b3f277d3c6b9ba74d8d922766a641d489a725b067b6d1c5",
+    "scripts/design.py": "9f98f36470bec519511a5337b5170f1b49fa15d3d9de8064d0a3d97425249bc2",
+    "scripts/prepare_experiment.py": "dde7aa382b86b48d7079a662d512f2cab5250d063e1df146d91149848d30a55e",
+    "scripts/prepare_trials.py": "ba825973d6550ac67b23f575ee02b69e0158fdd49c94b1e2d7d544ad797cc764",
+    "scripts/replication_cache.py": "dcae19cddc21e85e2ddfa27166b388ebe4cde58a960d8e47054ee1aa153f5188",
+    "scripts/review_agreements.py": "4b528ba850581ca1a7d740936f1686eab60f90b26802660b28cacfc214aee786",
+    "scripts/run.py": "05ceffb0df2d9f8933729e431145a65f94ffcdff228206044b2260f31c011cd2",
+    "scripts/run_notebook.py": "c55f13c0bdc4a86e9ba29697b7f40de43d001458c4542d29dffea509ceaff6c9",
+    "scripts/score_offers.py": "ebd89477073f068af5135bca1fdb62d254679569d48fdaea7bd2ca3376234ab7",
+    "scripts/validate_materials.py": "c487c83ce5cc6ea89e2108d1fde966c8010b945ee4238079f2d36af6cd17e8f9",
+    "software": {
+      "python": "3.12.14",
+      "pandas": "3.0.1",
+      "scipy": "1.18.1"
+    },
+    "cache_code": "dcae19cddc21e85e2ddfa27166b388ebe4cde58a960d8e47054ee1aa153f5188"
+  },
+  "outputs": {
+    "trials_unscored.csv": "dd875cad17230e641996b4f21fb51fcf3df3c70788d7a67853d1210684edca26",
+    "trials.csv": "3ab1f9fe24ec468993581afdcaa85955976bdcad901afa718150f808506ddfb8",
+    "joint_payoffs.csv": "c9b9a1d9bb88021be22a8784a9496024a64332af4419313b7073219b0efb4edf",
+    "geometry.csv": "2b34d2f36e6d85ff850baa949fa3eecfd6e8969bd457e7a78c22067d7fe87bb1",
+    "agreement_review.csv": "9c0d8c6ec05269370f9bb67de57bfaa742e1f7bbf304be06afa22065b4d0e34c",
+    "comparisons.csv": "6208e81adc387b3a5de924e7f33c233b92501c4239ab98028bd56670d53185c3",
+    "group_checks.csv": "79733d4e6293b9a92e9da7e47ee2247eb4285e8e0abc4a1167c0a9dd4e173ce2"
+  }
+}

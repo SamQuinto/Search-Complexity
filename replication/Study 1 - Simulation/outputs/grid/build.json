@@ -1,0 +1,17 @@
+{
+  "inputs": {
+    "scripts/grid.py": "70094c68cc972086bba420728ae3e8a2420df0bc7cbc9088e979a702a2aba1e7",
+    "scripts/supporting/negotiation_search_engine.py": "4388723861ce9f4ded1307e8c82770b634e9774ff9cd17007dcdc86d8c81bb51",
+    "software": {
+      "python": "3.12.14",
+      "numpy": "2.3.5",
+      "pandas": "3.0.1"
+    },
+    "cache_code": "dcae19cddc21e85e2ddfa27166b388ebe4cde58a960d8e47054ee1aa153f5188"
+  },
+  "outputs": {
+    "scenario_grid.csv": "d21093b4392c8e54cd0589613672c68fdf3f9b8d0480b75673432a44354542aa",
+    "grid_summary.csv": "961f8a6330da6ef56d7967d5c73ad1e72911db777786c78132d8abaa09f57cba",
+    "rounding_check.csv": "8fa9aa3da23737dfc80bbc74e4c33af39563563fa0ac7a36d1b9be453f6b9cd5"
+  }
+}

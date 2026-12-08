@@ -1,0 +1,27 @@
+{
+  "inputs": {
+    "data/raw/paper_canonical_counts.csv": "b2532da84d520d3b932df3b264efc8c8a5699c7fdfe7216eb2ef608179197e78",
+    "data/raw/paper_canonical_payoffs.json": "8744d9d60c0cd708abdd36feb6acd0a931e0cf6547361b73864c98da49eccfaa",
+    "data/raw/paper_generated_counts.csv": "ba3f8f2beab71b46dcbd02bd50ed8545f5207c25e469632682601f73fb729322",
+    "scripts/grid.py": "70094c68cc972086bba420728ae3e8a2420df0bc7cbc9088e979a702a2aba1e7",
+    "scripts/paper.py": "dc616878600d4a8f289073401871f828b9f4d40f8ed1e88e42d4da75c628602f",
+    "scripts/supporting/negotiation_search_engine.py": "4388723861ce9f4ded1307e8c82770b634e9774ff9cd17007dcdc86d8c81bb51",
+    "software": {
+      "python": "3.12.14",
+      "numpy": "2.3.5",
+      "pandas": "3.0.1",
+      "statsmodels": "0.15.0",
+      "scipy": "1.18.1"
+    },
+    "cache_code": "dcae19cddc21e85e2ddfa27166b388ebe4cde58a960d8e47054ee1aa153f5188"
+  },
+  "outputs": {
+    "generated.csv": "4e94f209d89ceb8846ee73705b0d96ec049dc76df6caf36fe2586858e2a28714",
+    "canonical.csv": "e07c6de2e0800228cf6c68d35024752cb73cf7e782a10561a6f111c4e24c4b49",
+    "estimates.csv": "228cf2d182f1593d84ef870aa94335c2883ed1ed056d3ff082cd7e6079a939bd",
+    "fixed_zone.csv": "21e0210280245bb02d24ee58fcafe11641e567df9fffda4fef0a1bb1b45a236b",
+    "example.csv": "93e55e06103f7dd1d934049e7b5aa4272fdf65e4c363ddc8dddaa6d9cbc1db1b",
+    "estimates_by_cell.csv": "ae416e9ffebd1a0c2b322f93551e1a42e51b9334cf3badff58e8c082d71fa415",
+    "pooled_estimate.csv": "301d92bdc2fa57958e220aedf6a77759d774723b7418540266c343214cc6da93"
+  }
+}

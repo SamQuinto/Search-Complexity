@@ -1,0 +1,1220 @@
+{
+  "shortlist": [
+    {
+      "low": "tpl_3p_9i_coworking_balanced_77e31cd55d40",
+      "high": "tpl_3p_9i_coworking_balanced_8686a2ab298b"
+    },
+    {
+      "low": "tpl_3p_9i_coworking_balanced_77e31cd55d40",
+      "high": "tpl_3p_9i_coworking_balanced_18671ff78c7a"
+    },
+    {
+      "low": "tpl_3p_9i_coworking_balanced_c7ade4b681aa",
+      "high": "tpl_3p_9i_coworking_balanced_8686a2ab298b"
+    },
+    {
+      "low": "tpl_3p_9i_coworking_balanced_4a93c0a77674",
+      "high": "tpl_3p_9i_coworking_balanced_18671ff78c7a"
+    },
+    {
+      "low": "tpl_3p_9i_coworking_balanced_4a93c0a77674",
+      "high": "tpl_3p_9i_coworking_balanced_8686a2ab298b"
+    },
+    {
+      "low": "tpl_3p_9i_coworking_balanced_4a93c0a77674",
+      "high": "tpl_3p_9i_coworking_balanced_61024eb53d22"
+    }
+  ],
+  "selected": {
+    "low": "tpl_3p_9i_coworking_balanced_4a93c0a77674",
+    "high": "tpl_3p_9i_coworking_balanced_61024eb53d22"
+  },
+  "candidates": {
+    "tpl_3p_9i_coworking_balanced_18671ff78c7a": {
+      "scenario_id": "tpl_3p_9i_coworking_balanced_18671ff78c7a",
+      "party_names": [
+        "Party A",
+        "Party B",
+        "Party C"
+      ],
+      "issue_names": [
+        "Secondhand furniture instead of premium furniture",
+        "Strict quiet zone during working hours",
+        "Large shared collaboration table",
+        "Reservable private work/call rooms",
+        "Evening networking events and workshops",
+        "Self-managed cleaning duties instead of paid cleaners",
+        "Movable furniture for meetings and group sessions",
+        "Limits on group conversations during peak hours",
+        "No receptionist/front desk to reduce fees"
+      ],
+      "option_labels": [
+        [
+          "off",
+          "on"
+        ],
+        [
+          "off",
+          "on"
+        ],
+        [
+          "off",
+          "on"
+        ],
+        [
+          "off",
+          "on"
+        ],
+        [
+          "off",
+          "on"
+        ],
+        [
+          "off",
+          "on"
+        ],
+        [
+          "off",
+          "on"
+        ],
+        [
+          "off",
+          "on"
+        ],
+        [
+          "off",
+          "on"
+        ]
+      ],
+      "issue_payoffs": [
+        [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            16.148794451455217,
+            31.199235292321834,
+            -31.44587088588674
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            26.613753681123377,
+            -22.22736869041545,
+            0.19687591167596455
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            -37.62331455365077,
+            15.912666803662919,
+            22.13685535524867
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            23.458536481471015,
+            -39.96957176792253,
+            11.338469684353212
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            -25.81277096376679,
+            2.6029692185387594,
+            5.201809009608264
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            36.3432250154521,
+            14.596372163638968,
+            -38.28263211516671
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            -40.956733838390875,
+            32.48867651860664,
+            7.755489007394083
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            23.176133548551654,
+            -38.560428974758416,
+            17.193411840847993
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            10.081916880338527,
+            24.173191008126786,
+            -30.61554998796709
+          ]
+        ]
+      ],
+      "reservations": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "tpl_3p_9i_coworking_balanced_4a93c0a77674": {
+      "scenario_id": "tpl_3p_9i_coworking_balanced_4a93c0a77674",
+      "party_names": [
+        "Party A",
+        "Party B",
+        "Party C"
+      ],
+      "issue_names": [
+        "Secondhand furniture instead of premium furniture",
+        "Strict quiet zone during working hours",
+        "Large shared collaboration table",
+        "Reservable private work/call rooms",
+        "Evening networking events and workshops",
+        "Self-managed cleaning duties instead of paid cleaners",
+        "Movable furniture for meetings and group sessions",
+        "Limits on group conversations during peak hours",
+        "No receptionist/front desk to reduce fees"
+      ],
+      "option_labels": [
+        [
+          "off",
+          "on"
+        ],
+        [
+          "off",
+          "on"
+        ],
+        [
+          "off",
+          "on"
+        ],
+        [
+          "off",
+          "on"
+        ],
+        [
+          "off",
+          "on"
+        ],
+        [
+          "off",
+          "on"
+        ],
+        [
+          "off",
+          "on"
+        ],
+        [
+          "off",
+          "on"
+        ],
+        [
+          "off",
+          "on"
+        ]
+      ],
+      "issue_payoffs": [
+        [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            11.220488671494683,
+            2.6307180048917607,
+            -10.042284636710624
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            11.026149101371587,
+            -7.938010977488441,
+            2.457661541983462
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            -13.3315234810456,
+            3.9834492117485225,
+            2.4229576064005793
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.4121948917696111,
+            -12.930715741369383,
+            0.29219236488932837
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            -14.511942937894249,
+            7.931342566372318,
+            4.4407274484243935
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            11.465644118842036,
+            1.3350006446996876,
+            -8.231123695709861
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            -11.1155519618311,
+            10.939593496262448,
+            0.4095147352614797
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            14.351673198726225,
+            -3.107603844205138,
+            0.5688733593055051
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.8375677061065885,
+            7.027045899624875,
+            -15.27335614546438
+          ]
+        ]
+      ],
+      "reservations": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "tpl_3p_9i_coworking_balanced_61024eb53d22": {
+      "scenario_id": "tpl_3p_9i_coworking_balanced_61024eb53d22",
+      "party_names": [
+        "Party A",
+        "Party B",
+        "Party C"
+      ],
+      "issue_names": [
+        "Secondhand furniture instead of premium furniture",
+        "Strict quiet zone during working hours",
+        "Large shared collaboration table",
+        "Reservable private work/call rooms",
+        "Evening networking events and workshops",
+        "Self-managed cleaning duties instead of paid cleaners",
+        "Movable furniture for meetings and group sessions",
+        "Limits on group conversations during peak hours",
+        "No receptionist/front desk to reduce fees"
+      ],
+      "option_labels": [
+        [
+          "off",
+          "on"
+        ],
+        [
+          "off",
+          "on"
+        ],
+        [
+          "off",
+          "on"
+        ],
+        [
+          "off",
+          "on"
+        ],
+        [
+          "off",
+          "on"
+        ],
+        [
+          "off",
+          "on"
+        ],
+        [
+          "off",
+          "on"
+        ],
+        [
+          "off",
+          "on"
+        ],
+        [
+          "off",
+          "on"
+        ]
+      ],
+      "issue_payoffs": [
+        [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            17.534080881458415,
+            2.2017908147934926,
+            -10.839696158465017
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            15.376056620693802,
+            -21.143671264116218,
+            5.981978734631529
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            -18.400011661252627,
+            3.2142323990160224,
+            7.982059758417411
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            15.01669489984775,
+            -24.2831924801313,
+            5.387970814107116
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            -24.798662024502182,
+            6.498249172421168,
+            22.40893682735449
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            13.852940680667176,
+            13.07392704593501,
+            -23.785173293327304
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            -24.426037434309848,
+            5.122037083458127,
+            11.175299932225197
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            14.77892470411396,
+            -17.106801928260218,
+            10.376236465972811
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.5110041046473877,
+            3.2800499394745746,
+            -12.476118116196405
+          ]
+        ]
+      ],
+      "reservations": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "tpl_3p_9i_coworking_balanced_77e31cd55d40": {
+      "scenario_id": "tpl_3p_9i_coworking_balanced_77e31cd55d40",
+      "party_names": [
+        "Party A",
+        "Party B",
+        "Party C"
+      ],
+      "issue_names": [
+        "Secondhand furniture instead of premium furniture",
+        "Strict quiet zone during working hours",
+        "Large shared collaboration table",
+        "Reservable private work/call rooms",
+        "Evening networking events and workshops",
+        "Self-managed cleaning duties instead of paid cleaners",
+        "Movable furniture for meetings and group sessions",
+        "Limits on group conversations during peak hours",
+        "No receptionist/front desk to reduce fees"
+      ],
+      "option_labels": [
+        [
+          "off",
+          "on"
+        ],
+        [
+          "off",
+          "on"
+        ],
+        [
+          "off",
+          "on"
+        ],
+        [
+          "off",
+          "on"
+        ],
+        [
+          "off",
+          "on"
+        ],
+        [
+          "off",
+          "on"
+        ],
+        [
+          "off",
+          "on"
+        ],
+        [
+          "off",
+          "on"
+        ],
+        [
+          "off",
+          "on"
+        ]
+      ],
+      "issue_payoffs": [
+        [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.3438505609133039,
+            13.507993533093654,
+            -18.665183620551225
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.8011385026232348,
+            -17.521407524812343,
+            3.3656196019796205
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            -17.864160401201392,
+            1.8054777770871049,
+            5.6142748246692324
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            8.879448095074428,
+            -19.060362907822086,
+            11.917793515393624
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            -3.7120980694860513,
+            1.4889129852645713,
+            10.930484691513811
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            9.911649089377532,
+            3.166715996065103,
+            -14.374126737682332
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            -6.422849675879214,
+            4.595908943399124,
+            18.168280953115506
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            3.1838240071350885,
+            -17.129084095753573,
+            2.703174781225663
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            3.266590873075296,
+            1.3885276648360987,
+            -16.696456143097407
+          ]
+        ]
+      ],
+      "reservations": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "tpl_3p_9i_coworking_balanced_8686a2ab298b": {
+      "scenario_id": "tpl_3p_9i_coworking_balanced_8686a2ab298b",
+      "party_names": [
+        "Party A",
+        "Party B",
+        "Party C"
+      ],
+      "issue_names": [
+        "Secondhand furniture instead of premium furniture",
+        "Strict quiet zone during working hours",
+        "Large shared collaboration table",
+        "Reservable private work/call rooms",
+        "Evening networking events and workshops",
+        "Self-managed cleaning duties instead of paid cleaners",
+        "Movable furniture for meetings and group sessions",
+        "Limits on group conversations during peak hours",
+        "No receptionist/front desk to reduce fees"
+      ],
+      "option_labels": [
+        [
+          "off",
+          "on"
+        ],
+        [
+          "off",
+          "on"
+        ],
+        [
+          "off",
+          "on"
+        ],
+        [
+          "off",
+          "on"
+        ],
+        [
+          "off",
+          "on"
+        ],
+        [
+          "off",
+          "on"
+        ],
+        [
+          "off",
+          "on"
+        ],
+        [
+          "off",
+          "on"
+        ],
+        [
+          "off",
+          "on"
+        ]
+      ],
+      "issue_payoffs": [
+        [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.5217514985507675,
+            14.335558950746575,
+            -17.25760830965783
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            19.659298254802444,
+            -19.77144135253126,
+            14.450105071236742
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            -17.74096163475332,
+            5.781667692237223,
+            5.433615649275401
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            19.710626893261093,
+            -19.76035210559242,
+            14.664247647822972
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            -6.06759181292577,
+            1.8120026434078949,
+            9.982687482691967
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            3.911040723254002,
+            10.696704575745821,
+            -17.27358586913026
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            -9.932671202057252,
+            1.9160859356921311,
+            15.155188295920945
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            3.8207900524525362,
+            -14.465941370047226,
+            13.239048676424753
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.4219090417363256,
+            1.3050323587146964,
+            -9.937631558657634
+          ]
+        ]
+      ],
+      "reservations": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "tpl_3p_9i_coworking_balanced_c7ade4b681aa": {
+      "scenario_id": "tpl_3p_9i_coworking_balanced_c7ade4b681aa",
+      "party_names": [
+        "Party A",
+        "Party B",
+        "Party C"
+      ],
+      "issue_names": [
+        "Secondhand furniture instead of premium furniture",
+        "Strict quiet zone during working hours",
+        "Large shared collaboration table",
+        "Reservable private work/call rooms",
+        "Evening networking events and workshops",
+        "Self-managed cleaning duties instead of paid cleaners",
+        "Movable furniture for meetings and group sessions",
+        "Limits on group conversations during peak hours",
+        "No receptionist/front desk to reduce fees"
+      ],
+      "option_labels": [
+        [
+          "off",
+          "on"
+        ],
+        [
+          "off",
+          "on"
+        ],
+        [
+          "off",
+          "on"
+        ],
+        [
+          "off",
+          "on"
+        ],
+        [
+          "off",
+          "on"
+        ],
+        [
+          "off",
+          "on"
+        ],
+        [
+          "off",
+          "on"
+        ],
+        [
+          "off",
+          "on"
+        ],
+        [
+          "off",
+          "on"
+        ]
+      ],
+      "issue_payoffs": [
+        [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            12.149812540105769,
+            1.9928048546256907,
+            -20.81115453802929
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            4.406974069060877,
+            -22.084487715640417,
+            4.851711872736512
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            -23.652905295019174,
+            3.877174358080564,
+            13.72277356131209
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            5.5523895383296455,
+            -8.954807684195748,
+            14.363807360686556
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            -13.495435404091834,
+            4.894352993292046,
+            21.684277727627244
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            6.155308781051349,
+            8.370397643470136,
+            -25.622791309487468
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            -17.45772143874264,
+            5.769914948823384,
+            11.178739845465092
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            10.933209111773143,
+            -17.11412337653767,
+            18.28619141761336
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            19.111143676216876,
+            2.477223668242679,
+            -17.415670395749597
+          ]
+        ]
+      ],
+      "reservations": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "scaling": {
+    "low": {
+      "feature_order": [
+        "Self_Managed_Cleaning",
+        "Smaller_Office_Space",
+        "Secondhand_Furniture",
+        "Strict_Visitor_Time_Windows",
+        "Kitchen_as_Private_Call_Room",
+        "Strict_Morning_Quiet_Time",
+        "Guest_Meeting_Room",
+        "Allow_Evening_Events",
+        "Large_Meeting_Table"
+      ],
+      "initial_include_scores_cents": [
+        [
+          84,
+          703,
+          -1527
+        ],
+        [
+          1147,
+          134,
+          -823
+        ],
+        [
+          1122,
+          263,
+          -1004
+        ],
+        [
+          1435,
+          -311,
+          57
+        ],
+        [
+          41,
+          -1293,
+          29
+        ],
+        [
+          1103,
+          -794,
+          246
+        ],
+        [
+          -1112,
+          1094,
+          41
+        ],
+        [
+          -1451,
+          793,
+          444
+        ],
+        [
+          -1333,
+          398,
+          242
+        ]
+      ],
+      "multipliers": [
+        "1.24861265260821",
+        "1.32979642720005",
+        "1.70940759179676"
+      ],
+      "original_feature_positions": [
+        8,
+        5,
+        0,
+        7,
+        3,
+        1,
+        6,
+        4,
+        2
+      ]
+    },
+    "high": {
+      "feature_order": [
+        "Self_Managed_Cleaning",
+        "Smaller_Office_Space",
+        "Secondhand_Furniture",
+        "Strict_Visitor_Time_Windows",
+        "Kitchen_as_Private_Call_Room",
+        "Strict_Morning_Quiet_Time",
+        "Guest_Meeting_Room",
+        "Allow_Evening_Events",
+        "Large_Meeting_Table"
+      ],
+      "initial_include_scores_cents": [
+        [
+          151,
+          328,
+          -1248
+        ],
+        [
+          1385,
+          1307,
+          -2379
+        ],
+        [
+          1753,
+          220,
+          -1084
+        ],
+        [
+          1478,
+          -1711,
+          1038
+        ],
+        [
+          1502,
+          -2428,
+          539
+        ],
+        [
+          1538,
+          -2114,
+          598
+        ],
+        [
+          -2443,
+          512,
+          1118
+        ],
+        [
+          -2480,
+          650,
+          2241
+        ],
+        [
+          -1840,
+          321,
+          798
+        ]
+      ],
+      "multipliers": [
+        "1.31895375497592",
+        "1.428954129606",
+        "0.991227031609748"
+      ],
+      "original_feature_positions": [
+        8,
+        5,
+        0,
+        7,
+        3,
+        1,
+        6,
+        4,
+        2
+      ]
+    }
+  }
+}

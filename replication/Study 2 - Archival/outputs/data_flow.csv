@@ -1,0 +1,20 @@
+Stage,Count,Unit,File
+Starting review records,479,Review records,data/raw/inventory/starting_study_registry.csv
+Starting review records represented in the final data,140,Review records,data/raw/inventory/registry_observation_links.csv
+Observations from the starting review records,125,Observations,data/raw/inventory/registry_observation_links.csv
+Additional observations outside the starting review records,15,Observations,data/raw/inventory/observation_papers.csv
+Papers in the starting review records,330,Papers,data/raw/inventory/starting_study_registry.csv
+Papers in the combined search,371,Papers,data/raw/inventory/paper_inventory.csv
+Verified full texts or complete chapters,345,Papers,data/raw/inventory/paper_inventory.csv
+No locally verified full text,26,Papers,data/raw/inventory/paper_inventory.csv
+Papers contributing observations,110,Papers,data/raw/inventory/observation_papers.csv
+Contributing papers with verified full texts,102,Papers,data/raw/inventory/paper_inventory.csv
+Contributing papers supported by other evidence,8,Papers,data/raw/inventory/paper_inventory.csv
+Underlying agreement results,166,Source-result records,data/processed/component_evidence.csv
+Main analysis,140,Observations,data/processed/regression_data.csv
+Payoff information linked to the observations,100,Payoff records,materials/raw_payoff_catalog.json
+Named negotiation exercises,63,Exercise names,data/raw/inventory/exercise_inventory.csv
+Strict analysis,124,Observations,data/processed/strict_regression_data.csv
+Strict observations using a subset of conditions,1,Observations,data/processed/observation_eligibility.csv
+Combined-payoff comparison,100,Combined payoff records,data/processed/aggregate_main.csv
+Strict combined-payoff comparison,81,Combined payoff records,data/processed/aggregate_strict.csv

@@ -1,0 +1,7 @@
+trial,condition,package,package_in_zone,timely_acceptances,seconds_from_deadline,opposing_action,timely_stage_submissions,recovered_agreement,decision
+T064,high,011101011,True,3,,True,0,False,Saved rejection or decision to continue
+T239,low,011001010,True,0,5.9,False,0,False,Fewer than three timely acceptances
+T242,low,111001100,True,3,-20.0,False,3,True,Unanimous offer overwritten
+T255,low,011001010,True,3,-365.6,False,3,True,Agreement saved with three stage submissions
+T258,low,111101101,True,3,-27.0,False,0,True,Votes split across identical offers
+T268,high,011101011,True,0,6.3,False,0,False,Fewer than three timely acceptances

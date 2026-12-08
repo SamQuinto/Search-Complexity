@@ -1,0 +1,5 @@
+scenario_index,source_scenario_id,scenario_id,N,M,n_runs,n_agreements,ruggedness,zopa_count,zopa_share,case
+1000000,manual_8ad688663e92,manual_8ad688663e92_M=5_N=6,6,5,100,24,0.7416666666666667,1,0.0008333333333333334,Fillmore Lawns
+1000001,manual_d4005ceccfa3,manual_d4005ceccfa3_M=5_N=6,6,5,100,98,0.2841666666666667,20,0.016666666666666666,"Fillmore Lawns, alternative reservations"
+1000002,manual_6393ab8503dd,manual_6393ab8503dd_M=5_N=6,6,5,100,97,0.3125,12,0.016666666666666666,Harborco
+1000003,manual_18fb8e851aa2,manual_18fb8e851aa2_M=8_N=2,2,8,100,100,0.34082048,2552,0.00653312,New Recruit

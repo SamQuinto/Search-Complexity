@@ -1,0 +1,177 @@
+{
+  "schema_version": 2,
+  "source_coverage": {
+    "capture_date": "2026-12-01",
+    "journal_sources": 25,
+    "rounds_screened": 564,
+    "rounds_with_journal": 445
+  },
+  "cases": [
+    {
+      "trial": "T064",
+      "package": "011101011",
+      "acceptance_snapshots": [
+        {
+          "offer": 1,
+          "roles": [
+            2
+          ],
+          "timely": true,
+          "saved_seconds_from_deadline": -871.30521
+        },
+        {
+          "offer": 1,
+          "roles": [
+            2,
+            3
+          ],
+          "timely": true,
+          "saved_seconds_from_deadline": -860.212959
+        },
+        {
+          "offer": 1,
+          "roles": [
+            1,
+            2
+          ],
+          "timely": true,
+          "saved_seconds_from_deadline": -846.739189
+        },
+        {
+          "offer": 1,
+          "roles": [
+            1,
+            2
+          ],
+          "timely": true,
+          "saved_seconds_from_deadline": -841.994528
+        }
+      ],
+      "recorded_offer": null,
+      "opposing_action": true,
+      "automatic_agreement_marker": false,
+      "timely_stage_submissions": 0,
+      "acceptance_seconds_from_deadline": null
+    },
+    {
+      "trial": "T239",
+      "package": "011001010",
+      "acceptance_snapshots": [
+        {
+          "offer": 1,
+          "roles": [
+            1,
+            2,
+            3
+          ],
+          "timely": false,
+          "saved_seconds_from_deadline": 5.927897
+        }
+      ],
+      "recorded_offer": 1,
+      "opposing_action": false,
+      "automatic_agreement_marker": true,
+      "timely_stage_submissions": 0,
+      "acceptance_seconds_from_deadline": 5.9
+    },
+    {
+      "trial": "T242",
+      "package": "111001100",
+      "acceptance_snapshots": [
+        {
+          "offer": 1,
+          "roles": [
+            1,
+            2,
+            3
+          ],
+          "timely": true,
+          "saved_seconds_from_deadline": -20.03624
+        }
+      ],
+      "recorded_offer": null,
+      "opposing_action": false,
+      "automatic_agreement_marker": false,
+      "timely_stage_submissions": 3,
+      "acceptance_seconds_from_deadline": -20.0
+    },
+    {
+      "trial": "T255",
+      "package": "011001010",
+      "acceptance_snapshots": [
+        {
+          "offer": 1,
+          "roles": [
+            1,
+            2,
+            3
+          ],
+          "timely": true,
+          "saved_seconds_from_deadline": -365.630398
+        }
+      ],
+      "recorded_offer": 1,
+      "opposing_action": false,
+      "automatic_agreement_marker": true,
+      "timely_stage_submissions": 3,
+      "acceptance_seconds_from_deadline": -365.6
+    },
+    {
+      "trial": "T258",
+      "package": "111101101",
+      "acceptance_snapshots": [
+        {
+          "offer": 2,
+          "roles": [
+            2
+          ],
+          "timely": true,
+          "saved_seconds_from_deadline": -44.734697
+        },
+        {
+          "offer": 1,
+          "roles": [
+            3
+          ],
+          "timely": true,
+          "saved_seconds_from_deadline": -28.415466
+        },
+        {
+          "offer": 2,
+          "roles": [
+            1,
+            2
+          ],
+          "timely": true,
+          "saved_seconds_from_deadline": -27.026531
+        }
+      ],
+      "recorded_offer": 2,
+      "opposing_action": false,
+      "automatic_agreement_marker": false,
+      "timely_stage_submissions": 0,
+      "acceptance_seconds_from_deadline": -27.0
+    },
+    {
+      "trial": "T268",
+      "package": "011101011",
+      "acceptance_snapshots": [
+        {
+          "offer": 1,
+          "roles": [
+            1,
+            2,
+            3
+          ],
+          "timely": false,
+          "saved_seconds_from_deadline": 6.284536
+        }
+      ],
+      "recorded_offer": 1,
+      "opposing_action": false,
+      "automatic_agreement_marker": true,
+      "timely_stage_submissions": 0,
+      "acceptance_seconds_from_deadline": 6.3
+    }
+  ]
+}

@@ -8,3 +8,6 @@ archive/** export-ignore
 *.xlsx binary
 *.npz binary
 study1_agent_based_model/data/*.gz binary
+
+replication/** -text
+downloads/Beyond-the-Bargaining-Zone-Replication.zip binary

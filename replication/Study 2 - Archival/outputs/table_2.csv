@@ -1,0 +1,55 @@
+Predictor,"(1)
+Search complexity","(2)
++ controls","(3)
+Both + controls","(4)
+Bargaining zone","(5)
++ controls"
+Search complexity,"−.094***
+(.014)
+p < .001","−.086***
+(.013)
+p < .001","−.107***
+(.014)
+p < .001",—,—
+Bargaining-zone size,—,—,"−.037**
+(.014)
+p = .008",".030
+(.019)
+p = .107",".027
+(.020)
+p = .176"
+Number of issues,—,".024
+(.013)
+p = .069",".024
+(.013)
+p = .062",—,".029*
+(.013)
+p = .025"
+Number of parties,—,"−.023*
+(.010)
+p = .019","−.028**
+(.008)
+p = .001",—,"−.014
+(.011)
+p = .220"
+Compatible issues,—,"−.016
+(.011)
+p = .147","−.030*
+(.012)
+p = .017",—,"−.008
+(.013)
+p = .534"
+Automated / AI counterpart,—,"−.301
+SE unavailable","−.310
+SE unavailable",—,"−.549
+SE unavailable"
+Agreement without unanimity,—,".102
+(.197)
+p = .605",".175
+(.187)
+p = .349",—,".060
+(.224)
+p = .788"
+Observations,140,140,140,140,140
+R²,.418,.480,.517,.043,.192
+Adjusted R²,.414,.457,.491,.036,.156
