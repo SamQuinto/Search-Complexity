@@ -13,7 +13,7 @@ from .replication_cache import cached_build
 from .prepare_trials import HERE, write_trial_rows
 from .prepare_experiment import prepare_groups
 from .review_agreements import EVIDENCE
-from .score_offers import MATERIALS, payoff_spaces, score_trials
+from .score_offers import MATERIALS, group_outcomes, payoff_spaces, score_trials
 
 ROOT = HERE.parent
 RAW = ROOT / 'data/raw'
@@ -60,9 +60,7 @@ def compare(frame):
     itt = candidate & ~frame.interrupted
     active = itt & frame.negotiating_members.eq(3)
     expanded = base & (frame.role_materials_opened + frame.prep_checkin_only).eq(3) & ~frame.interrupted
-    frame = frame.assign(agreement=frame.app_agreement.eq(True) | frame.outcome_review.notna())
-    if (frame.agreement & ~frame.bargaining_zone_reached).any():
-        raise ValueError('A reviewed or app agreement is missing qualifying offer evidence.')
+    frame = group_outcomes(frame)
     samples = [('Role-opening ITT', itt), ('Negotiation active', active), ('Dashboard ITT', expanded)]
     rows = [dict(sample=sample, outcome=label, **along_conditions(frame.loc[mask], column))
             for sample, mask in samples for label, column in (

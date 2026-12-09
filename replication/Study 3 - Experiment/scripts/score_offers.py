@@ -52,6 +52,14 @@ def payoff_spaces(source):
     return size, spaces
 
 
+def group_outcomes(frame):
+    """Combine saved and verified agreements into the group-level outcome."""
+    frame = frame.assign(agreement=frame.app_agreement.eq(True) | frame.outcome_review.notna())
+    if (frame.agreement & ~frame.bargaining_zone_reached).any():
+        raise ValueError('A reviewed or app agreement is missing qualifying offer evidence.')
+    return frame
+
+
 def score_trials(source, input_payoffs, output_trials, output_payoffs, output_geometry,
                  *, review_evidence=EVIDENCE, output_review=None):
     size, spaces = payoff_spaces(input_payoffs)

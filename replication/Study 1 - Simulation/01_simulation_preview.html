@@ -7369,7 +7369,7 @@ a.anchor-link {
 <li><a href="#agreement">Part 3. Compare simulated agreement rates</a>. Join the counts to their payoff measures and test how search complexity relates to agreement.</li>
 </ul>
 <p><strong>To go straight to the results, <a href="#agreement">open Part 3</a>.</strong> The tables and figures are already saved in this notebook.</p>
-<p>To run the notebook, open it from its study folder and choose <strong>Run All</strong>. <a href="README.md">Python setup</a></p>
+<p>To rerun the analysis, open the notebook from its study folder in the replication Python environment and choose <strong>Run All</strong>.</p>
 </div>
 </div>
 </div>
@@ -7380,7 +7380,7 @@ a.anchor-link {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p><a id="inputs"></a></p>
-<h1 id="Part-1.-Read-the-simulation-inputs">Part 1. Read the simulation inputs<a class="anchor-link" href="#Part-1.-Read-the-simulation-inputs">¶</a></h1><p>We start with two sets of negotiations. One has computer-generated payoffs. The other uses payoff tables from named examples. For each structure, we load the number of simulations and how many ended in agreement. Part 3 uses those counts to calculate agreement rates.</p>
+<h1 id="Part-1.-Read-the-simulation-inputs">Part 1. Read the simulation inputs<a class="anchor-link" href="#Part-1.-Read-the-simulation-inputs">¶</a></h1><p>We start with two sets of negotiations. One has computer-generated payoffs. The other uses payoff tables from named examples. For each structure, we load the number of simulations and how many ended in agreement. A run counts as agreement when the model reaches its first offer that satisfies the approval rule. Part 3 divides the runs that agreed by the total runs for each structure.</p>
 <h2 id="1.1.-Load-the-payoff-tables-and-agreement-counts">1.1. Load the payoff tables and agreement counts<a class="anchor-link" href="#1.1.-Load-the-payoff-tables-and-agreement-counts">¶</a></h2><h3 id="1.1.1.-Read-the-saved-run-totals">1.1.1. Read the saved run totals<a class="anchor-link" href="#1.1.1.-Read-the-saved-run-totals">¶</a></h3><p>The two count files in <code>data/raw/</code> have one row per negotiation structure, with the numbers of parties, issues, runs, and agreements. <code>paper_canonical_payoffs.json</code> contains the payoff tables for the named examples.</p>
 <p>To repeat the simulations, run <code>python -m scripts.paper --replay all</code> from this study folder. Replace <code>all</code> with a structure ID from a count file to repeat just that structure's runs. Allow extra time for the full run.</p>
 </div>
@@ -7401,7 +7401,7 @@ a.anchor-link {
 
 <span class="n">root</span> <span class="o">=</span> <span class="n">Path</span><span class="o">.</span><span class="n">cwd</span><span class="p">()</span>
 <span class="k">if</span> <span class="ow">not</span> <span class="p">(</span><span class="n">root</span> <span class="o">/</span> <span class="s1">'scripts'</span> <span class="o">/</span> <span class="s1">'replication_cache.py'</span><span class="p">)</span><span class="o">.</span><span class="n">is_file</span><span class="p">():</span>
-    <span class="k">raise</span> <span class="ne">FileNotFoundError</span><span class="p">(</span><span class="s1">'Open this notebook from its study folder. See the README for setup.'</span><span class="p">)</span>
+    <span class="k">raise</span> <span class="ne">FileNotFoundError</span><span class="p">(</span><span class="s1">'Open this notebook from its study folder.'</span><span class="p">)</span>
 <span class="k">if</span> <span class="nb">str</span><span class="p">(</span><span class="n">root</span><span class="p">)</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">sys</span><span class="o">.</span><span class="n">path</span><span class="p">:</span>
     <span class="n">sys</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">insert</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="nb">str</span><span class="p">(</span><span class="n">root</span><span class="p">))</span>
 
@@ -7438,45 +7438,45 @@ a.anchor-link {
 <div class="jp-OutputArea-child">
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
 <style type="text/css">
-#T_c92f9 th {
+#T_ea857 th {
   background: #f4eff7;
   color: #32174f;
 }
-#T_c92f9 td {
+#T_ea857 td {
   border-bottom: 1px solid #e8e1ed;
 }
 </style>
-<table id="T_c92f9">
+<table id="T_ea857">
 <thead>
 <tr>
-<th class="col_heading level0 col0" id="T_c92f9_level0_col0">Structure ID</th>
-<th class="col_heading level0 col1" id="T_c92f9_level0_col1">Parties</th>
-<th class="col_heading level0 col2" id="T_c92f9_level0_col2">Issues</th>
-<th class="col_heading level0 col3" id="T_c92f9_level0_col3">Runs</th>
-<th class="col_heading level0 col4" id="T_c92f9_level0_col4">Agreements</th>
+<th class="col_heading level0 col0" id="T_ea857_level0_col0">Structure ID</th>
+<th class="col_heading level0 col1" id="T_ea857_level0_col1">Parties</th>
+<th class="col_heading level0 col2" id="T_ea857_level0_col2">Issues</th>
+<th class="col_heading level0 col3" id="T_ea857_level0_col3">Runs</th>
+<th class="col_heading level0 col4" id="T_ea857_level0_col4">Agreements</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td class="data row0 col0" id="T_c92f9_row0_col0">random_01_M=10_N=2</td>
-<td class="data row0 col1" id="T_c92f9_row0_col1">2</td>
-<td class="data row0 col2" id="T_c92f9_row0_col2">10</td>
-<td class="data row0 col3" id="T_c92f9_row0_col3">1000</td>
-<td class="data row0 col4" id="T_c92f9_row0_col4">1000</td>
+<td class="data row0 col0" id="T_ea857_row0_col0">random_01_M=10_N=2</td>
+<td class="data row0 col1" id="T_ea857_row0_col1">2</td>
+<td class="data row0 col2" id="T_ea857_row0_col2">10</td>
+<td class="data row0 col3" id="T_ea857_row0_col3">1000</td>
+<td class="data row0 col4" id="T_ea857_row0_col4">1000</td>
 </tr>
 <tr>
-<td class="data row1 col0" id="T_c92f9_row1_col0">random_02_M=10_N=2</td>
-<td class="data row1 col1" id="T_c92f9_row1_col1">2</td>
-<td class="data row1 col2" id="T_c92f9_row1_col2">10</td>
-<td class="data row1 col3" id="T_c92f9_row1_col3">1000</td>
-<td class="data row1 col4" id="T_c92f9_row1_col4">1000</td>
+<td class="data row1 col0" id="T_ea857_row1_col0">random_02_M=10_N=2</td>
+<td class="data row1 col1" id="T_ea857_row1_col1">2</td>
+<td class="data row1 col2" id="T_ea857_row1_col2">10</td>
+<td class="data row1 col3" id="T_ea857_row1_col3">1000</td>
+<td class="data row1 col4" id="T_ea857_row1_col4">1000</td>
 </tr>
 <tr>
-<td class="data row2 col0" id="T_c92f9_row2_col0">random_03_M=10_N=2</td>
-<td class="data row2 col1" id="T_c92f9_row2_col1">2</td>
-<td class="data row2 col2" id="T_c92f9_row2_col2">10</td>
-<td class="data row2 col3" id="T_c92f9_row2_col3">1000</td>
-<td class="data row2 col4" id="T_c92f9_row2_col4">1000</td>
+<td class="data row2 col0" id="T_ea857_row2_col0">random_03_M=10_N=2</td>
+<td class="data row2 col1" id="T_ea857_row2_col1">2</td>
+<td class="data row2 col2" id="T_ea857_row2_col2">10</td>
+<td class="data row2 col3" id="T_ea857_row2_col3">1000</td>
+<td class="data row2 col4" id="T_ea857_row2_col4">1000</td>
 </tr>
 </tbody>
 </table>
@@ -7498,7 +7498,7 @@ a.anchor-link {
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p><a id="grid"></a></p>
 <h1 id="Part-2.-Calculate-search-complexity">Part 2. Calculate search complexity<a class="anchor-link" href="#Part-2.-Calculate-search-complexity">¶</a></h1><p>How does search complexity change as we add parties or issues? We generate 1,000 payoff tables for each combination of 2 to 11 parties and 2 to 11 issues. We score each table and use the resulting 100,000 rows for the figures in this part. Part 3 uses the separate set of structures with agreement counts from Part 1.</p>
-<h2 id="2.1.-Measure-the-bargaining-zone-and-improving-paths">2.1. Measure the bargaining zone and improving paths<a class="anchor-link" href="#2.1.-Measure-the-bargaining-zone-and-improving-paths">¶</a></h2><h3 id="2.1.1.-Build-the-payoff-grid">2.1.1. Build the payoff grid<a class="anchor-link" href="#2.1.1.-Build-the-payoff-grid">¶</a></h3><p>For each possible offer, <code>grid.py</code> counts how many parties would accept. It then checks whether we can get to the bargaining zone by changing one issue at a time. A change must increase the number of approvals or, if the number stays the same, increase the number of choices that everyone prefers. The code saves one row per payoff table in <code>data/processed/scenario_grid.csv</code>. Section 2.2 uses these rows to make the figures. <a href="METHODS.md#score-the-payoff-tables">Measure definitions and formulas</a></p>
+<h2 id="2.1.-Measure-the-bargaining-zone-and-improving-paths">2.1. Measure the bargaining zone and improving paths<a class="anchor-link" href="#2.1.-Measure-the-bargaining-zone-and-improving-paths">¶</a></h2><h3 id="2.1.1.-Build-the-payoff-grid">2.1.1. Build the payoff grid<a class="anchor-link" href="#2.1.1.-Build-the-payoff-grid">¶</a></h3><p>For each possible offer, we add up each party’s points across the chosen options. A party would accept if they receive at least as much as they would get without an agreement. An offer enters the bargaining zone when everyone would accept. It then checks whether we can get to the bargaining zone by changing one issue at a time. A change must increase the number of approvals or, if the number stays the same, increase the number of issues on which everyone gets their preferred choice. Search complexity is the fraction of starting offers from which no such path reaches the zone. The code saves one row per payoff table in <code>data/processed/scenario_grid.csv</code>. Section 2.2 uses these rows to make the figures.</p>
 </div>
 </div>
 </div>
@@ -7663,62 +7663,62 @@ a.anchor-link {
 <div class="jp-OutputArea-child">
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
 <style type="text/css">
-#T_cc42d th {
+#T_3850c th {
   background: #f4eff7;
   color: #32174f;
 }
-#T_cc42d td {
+#T_3850c td {
   border-bottom: 1px solid #e8e1ed;
 }
 </style>
-<table id="T_cc42d">
+<table id="T_3850c">
 <thead>
 <tr>
-<th class="col_heading level0 col0" id="T_cc42d_level0_col0">Example</th>
-<th class="col_heading level0 col1" id="T_cc42d_level0_col1">People</th>
-<th class="col_heading level0 col2" id="T_cc42d_level0_col2">Issues</th>
-<th class="col_heading level0 col3" id="T_cc42d_level0_col3">Acceptable offers</th>
-<th class="col_heading level0 col4" id="T_cc42d_level0_col4">Zone share</th>
-<th class="col_heading level0 col5" id="T_cc42d_level0_col5">Search complexity</th>
-<th class="col_heading level0 col6" id="T_cc42d_level0_col6">Agreements / runs</th>
+<th class="col_heading level0 col0" id="T_3850c_level0_col0">Example</th>
+<th class="col_heading level0 col1" id="T_3850c_level0_col1">People</th>
+<th class="col_heading level0 col2" id="T_3850c_level0_col2">Issues</th>
+<th class="col_heading level0 col3" id="T_3850c_level0_col3">Acceptable offers</th>
+<th class="col_heading level0 col4" id="T_3850c_level0_col4">Zone share</th>
+<th class="col_heading level0 col5" id="T_3850c_level0_col5">Search complexity</th>
+<th class="col_heading level0 col6" id="T_3850c_level0_col6">Agreements / runs</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td class="data row0 col0" id="T_cc42d_row0_col0">Fillmore Lawns</td>
-<td class="data row0 col1" id="T_cc42d_row0_col1">6</td>
-<td class="data row0 col2" id="T_cc42d_row0_col2">5</td>
-<td class="data row0 col3" id="T_cc42d_row0_col3">1</td>
-<td class="data row0 col4" id="T_cc42d_row0_col4">0.08%</td>
-<td class="data row0 col5" id="T_cc42d_row0_col5">74.2%</td>
-<td class="data row0 col6" id="T_cc42d_row0_col6">24/100</td>
+<td class="data row0 col0" id="T_3850c_row0_col0">Fillmore Lawns</td>
+<td class="data row0 col1" id="T_3850c_row0_col1">6</td>
+<td class="data row0 col2" id="T_3850c_row0_col2">5</td>
+<td class="data row0 col3" id="T_3850c_row0_col3">1</td>
+<td class="data row0 col4" id="T_3850c_row0_col4">0.08%</td>
+<td class="data row0 col5" id="T_3850c_row0_col5">74.2%</td>
+<td class="data row0 col6" id="T_3850c_row0_col6">24/100</td>
 </tr>
 <tr>
-<td class="data row1 col0" id="T_cc42d_row1_col0">Fillmore Lawns, alternative reservations</td>
-<td class="data row1 col1" id="T_cc42d_row1_col1">6</td>
-<td class="data row1 col2" id="T_cc42d_row1_col2">5</td>
-<td class="data row1 col3" id="T_cc42d_row1_col3">20</td>
-<td class="data row1 col4" id="T_cc42d_row1_col4">1.67%</td>
-<td class="data row1 col5" id="T_cc42d_row1_col5">28.4%</td>
-<td class="data row1 col6" id="T_cc42d_row1_col6">98/100</td>
+<td class="data row1 col0" id="T_3850c_row1_col0">Fillmore Lawns, alternative reservations</td>
+<td class="data row1 col1" id="T_3850c_row1_col1">6</td>
+<td class="data row1 col2" id="T_3850c_row1_col2">5</td>
+<td class="data row1 col3" id="T_3850c_row1_col3">20</td>
+<td class="data row1 col4" id="T_3850c_row1_col4">1.67%</td>
+<td class="data row1 col5" id="T_3850c_row1_col5">28.4%</td>
+<td class="data row1 col6" id="T_3850c_row1_col6">98/100</td>
 </tr>
 <tr>
-<td class="data row2 col0" id="T_cc42d_row2_col0">Harborco</td>
-<td class="data row2 col1" id="T_cc42d_row2_col1">6</td>
-<td class="data row2 col2" id="T_cc42d_row2_col2">5</td>
-<td class="data row2 col3" id="T_cc42d_row2_col3">12</td>
-<td class="data row2 col4" id="T_cc42d_row2_col4">1.67%</td>
-<td class="data row2 col5" id="T_cc42d_row2_col5">31.2%</td>
-<td class="data row2 col6" id="T_cc42d_row2_col6">97/100</td>
+<td class="data row2 col0" id="T_3850c_row2_col0">Harborco</td>
+<td class="data row2 col1" id="T_3850c_row2_col1">6</td>
+<td class="data row2 col2" id="T_3850c_row2_col2">5</td>
+<td class="data row2 col3" id="T_3850c_row2_col3">12</td>
+<td class="data row2 col4" id="T_3850c_row2_col4">1.67%</td>
+<td class="data row2 col5" id="T_3850c_row2_col5">31.2%</td>
+<td class="data row2 col6" id="T_3850c_row2_col6">97/100</td>
 </tr>
 <tr>
-<td class="data row3 col0" id="T_cc42d_row3_col0">New Recruit</td>
-<td class="data row3 col1" id="T_cc42d_row3_col1">2</td>
-<td class="data row3 col2" id="T_cc42d_row3_col2">8</td>
-<td class="data row3 col3" id="T_cc42d_row3_col3">2552</td>
-<td class="data row3 col4" id="T_cc42d_row3_col4">0.65%</td>
-<td class="data row3 col5" id="T_cc42d_row3_col5">34.1%</td>
-<td class="data row3 col6" id="T_cc42d_row3_col6">100/100</td>
+<td class="data row3 col0" id="T_3850c_row3_col0">New Recruit</td>
+<td class="data row3 col1" id="T_3850c_row3_col1">2</td>
+<td class="data row3 col2" id="T_3850c_row3_col2">8</td>
+<td class="data row3 col3" id="T_3850c_row3_col3">2552</td>
+<td class="data row3 col4" id="T_3850c_row3_col4">0.65%</td>
+<td class="data row3 col5" id="T_3850c_row3_col5">34.1%</td>
+<td class="data row3 col6" id="T_3850c_row3_col6">100/100</td>
 </tr>
 </tbody>
 </table>
@@ -7732,7 +7732,12 @@ a.anchor-link {
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2 id="3.2.-Estimate-the-relationship-with-search-complexity">3.2. Estimate the relationship with search complexity<a class="anchor-link" href="#3.2.-Estimate-the-relationship-with-search-complexity">¶</a></h2><h3 id="3.2.1.-Compare-the-two-estimates">3.2.1. Compare the two estimates<a class="anchor-link" href="#3.2.1.-Compare-the-two-estimates">¶</a></h3><p>The first estimate uses all generated structures in the agreement analysis. The second uses only six-party, ten-issue structures with exactly two acceptable offers. Each estimate gives the change in agreement rate in percentage points for a one-standard-deviation increase in search complexity. <a href="METHODS.md#compare-agreement-rates">Models and confidence intervals</a></p>
+<h2 id="3.2.-Estimate-the-relationship-with-search-complexity">3.2. Estimate the relationship with search complexity<a class="anchor-link" href="#3.2.-Estimate-the-relationship-with-search-complexity">¶</a></h2><h3 id="3.2.1.-Compare-the-two-estimates">3.2.1. Compare the two estimates<a class="anchor-link" href="#3.2.1.-Compare-the-two-estimates">¶</a></h3><p>The first estimate uses all generated structures in the agreement analysis. The second uses only six-party, ten-issue structures with exactly two acceptable offers. Each estimate gives the change in agreement rate in percentage points for a one-standard-deviation increase in search complexity.</p>
+<details>
+<summary><strong>How the two estimates are calculated</strong></summary>
+<p>Each row supplies an agreement percentage, search complexity, and the share of possible offers in the bargaining zone. The pooled regression compares structures within combinations of party and issue counts. Each combination has its own starting rate and its own relationship between bargaining zone share and agreement. The estimate for search complexity is shared across combinations.</p>
+<p>For the comparison with exactly two acceptable offers, we regress agreement percentage on search complexity alone. In both models, a standard deviation is calculated within the group of structures being compared. The pooled intervals account for structures drawn from the same base payoff table. The fixed-zone intervals allow for unequal variability across structures using HC3 standard errors.</p>
+</details>
 </div>
 </div>
 </div>
@@ -7765,38 +7770,38 @@ a.anchor-link {
 <div class="jp-OutputArea-child">
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
 <style type="text/css">
-#T_9165f th {
+#T_cdaa0 th {
   background: #f4eff7;
   color: #32174f;
 }
-#T_9165f td {
+#T_cdaa0 td {
   border-bottom: 1px solid #e8e1ed;
 }
 </style>
-<table id="T_9165f">
+<table id="T_cdaa0">
 <thead>
 <tr>
-<th class="col_heading level0 col0" id="T_9165f_level0_col0">Sample</th>
-<th class="col_heading level0 col1" id="T_9165f_level0_col1">Configurations</th>
-<th class="col_heading level0 col2" id="T_9165f_level0_col2">Change in agreement (pp)</th>
-<th class="col_heading level0 col3" id="T_9165f_level0_col3">95% CI (pp)</th>
-<th class="col_heading level0 col4" id="T_9165f_level0_col4">p</th>
+<th class="col_heading level0 col0" id="T_cdaa0_level0_col0">Sample</th>
+<th class="col_heading level0 col1" id="T_cdaa0_level0_col1">Configurations</th>
+<th class="col_heading level0 col2" id="T_cdaa0_level0_col2">Change in agreement (pp)</th>
+<th class="col_heading level0 col3" id="T_cdaa0_level0_col3">95% CI (pp)</th>
+<th class="col_heading level0 col4" id="T_cdaa0_level0_col4">p</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td class="data row0 col0" id="T_9165f_row0_col0">Pooled across 17 party and issue combinations</td>
-<td class="data row0 col1" id="T_9165f_row0_col1">17,000</td>
-<td class="data row0 col2" id="T_9165f_row0_col2">-22.87</td>
-<td class="data row0 col3" id="T_9165f_row0_col3">-23.49 to -22.24</td>
-<td class="data row0 col4" id="T_9165f_row0_col4">&lt; .001</td>
+<td class="data row0 col0" id="T_cdaa0_row0_col0">Pooled across 17 party and issue combinations</td>
+<td class="data row0 col1" id="T_cdaa0_row0_col1">17,000</td>
+<td class="data row0 col2" id="T_cdaa0_row0_col2">-22.87</td>
+<td class="data row0 col3" id="T_cdaa0_row0_col3">-23.49 to -22.24</td>
+<td class="data row0 col4" id="T_cdaa0_row0_col4">&lt; .001</td>
 </tr>
 <tr>
-<td class="data row1 col0" id="T_9165f_row1_col0">Six parties and ten issues, exactly two acceptable packages</td>
-<td class="data row1 col1" id="T_9165f_row1_col1">96</td>
-<td class="data row1 col2" id="T_9165f_row1_col2">-14.40</td>
-<td class="data row1 col3" id="T_9165f_row1_col3">-18.42 to -10.38</td>
-<td class="data row1 col4" id="T_9165f_row1_col4">&lt; .001</td>
+<td class="data row1 col0" id="T_cdaa0_row1_col0">Six parties and ten issues, exactly two acceptable packages</td>
+<td class="data row1 col1" id="T_cdaa0_row1_col1">96</td>
+<td class="data row1 col2" id="T_cdaa0_row1_col2">-14.40</td>
+<td class="data row1 col3" id="T_cdaa0_row1_col3">-18.42 to -10.38</td>
+<td class="data row1 col4" id="T_cdaa0_row1_col4">&lt; .001</td>
 </tr>
 </tbody>
 </table>
@@ -7882,36 +7887,36 @@ a.anchor-link {
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
 <style type="text/css">
 </style>
-<table id="T_4cc81">
+<table id="T_dec00">
 <thead>
 <tr>
-<th class="col_heading level0 col0" id="T_4cc81_level0_col0">Comparison</th>
-<th class="col_heading level0 col1" id="T_4cc81_level0_col1">Scenario</th>
-<th class="col_heading level0 col2" id="T_4cc81_level0_col2">Zone size</th>
-<th class="col_heading level0 col3" id="T_4cc81_level0_col3">Complexity</th>
-<th class="col_heading level0 col4" id="T_4cc81_level0_col4">Agreements</th>
-<th class="col_heading level0 col5" id="T_4cc81_level0_col5">Runs</th>
-<th class="col_heading level0 col6" id="T_4cc81_level0_col6">Agreement</th>
+<th class="col_heading level0 col0" id="T_dec00_level0_col0">Comparison</th>
+<th class="col_heading level0 col1" id="T_dec00_level0_col1">Scenario</th>
+<th class="col_heading level0 col2" id="T_dec00_level0_col2">Zone size</th>
+<th class="col_heading level0 col3" id="T_dec00_level0_col3">Complexity</th>
+<th class="col_heading level0 col4" id="T_dec00_level0_col4">Agreements</th>
+<th class="col_heading level0 col5" id="T_dec00_level0_col5">Runs</th>
+<th class="col_heading level0 col6" id="T_dec00_level0_col6">Agreement</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td class="data row0 col0" id="T_4cc81_row0_col0">Smaller zone</td>
-<td class="data row0 col1" id="T_4cc81_row0_col1">random_740_M=10_N=6</td>
-<td class="data row0 col2" id="T_4cc81_row0_col2">6</td>
-<td class="data row0 col3" id="T_4cc81_row0_col3">50.0%</td>
-<td class="data row0 col4" id="T_4cc81_row0_col4">1000</td>
-<td class="data row0 col5" id="T_4cc81_row0_col5">1000</td>
-<td class="data row0 col6" id="T_4cc81_row0_col6">100.0%</td>
+<td class="data row0 col0" id="T_dec00_row0_col0">Smaller zone</td>
+<td class="data row0 col1" id="T_dec00_row0_col1">random_740_M=10_N=6</td>
+<td class="data row0 col2" id="T_dec00_row0_col2">6</td>
+<td class="data row0 col3" id="T_dec00_row0_col3">50.0%</td>
+<td class="data row0 col4" id="T_dec00_row0_col4">1000</td>
+<td class="data row0 col5" id="T_dec00_row0_col5">1000</td>
+<td class="data row0 col6" id="T_dec00_row0_col6">100.0%</td>
 </tr>
 <tr>
-<td class="data row1 col0" id="T_4cc81_row1_col0">Larger zone</td>
-<td class="data row1 col1" id="T_4cc81_row1_col1">random_313_M=10_N=6</td>
-<td class="data row1 col2" id="T_4cc81_row1_col2">9</td>
-<td class="data row1 col3" id="T_4cc81_row1_col3">68.0%</td>
-<td class="data row1 col4" id="T_4cc81_row1_col4">334</td>
-<td class="data row1 col5" id="T_4cc81_row1_col5">1000</td>
-<td class="data row1 col6" id="T_4cc81_row1_col6">33.4%</td>
+<td class="data row1 col0" id="T_dec00_row1_col0">Larger zone</td>
+<td class="data row1 col1" id="T_dec00_row1_col1">random_313_M=10_N=6</td>
+<td class="data row1 col2" id="T_dec00_row1_col2">9</td>
+<td class="data row1 col3" id="T_dec00_row1_col3">68.0%</td>
+<td class="data row1 col4" id="T_dec00_row1_col4">334</td>
+<td class="data row1 col5" id="T_dec00_row1_col5">1000</td>
+<td class="data row1 col6" id="T_dec00_row1_col6">33.4%</td>
 </tr>
 </tbody>
 </table>
@@ -7926,7 +7931,7 @@ a.anchor-link {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p><a id="files"></a></p>
-<h2 id="Files-saved">Files saved<a class="anchor-link" href="#Files-saved">¶</a></h2><p>The <a href="data/README.md">data guide</a> identifies the input and analysis files. The <a href="outputs/agreement">estimates</a> and <a href="outputs/figures">figures</a> contain the results shown above.</p>
+<h2 id="Files-saved">Files saved<a class="anchor-link" href="#Files-saved">¶</a></h2><p>The analysis saves one row per negotiation structure in <code>data/processed/</code>. The estimates are in <code>outputs/agreement/</code>, and the figures are in <code>outputs/figures/</code>.</p>
 </div>
 </div>
 </div>

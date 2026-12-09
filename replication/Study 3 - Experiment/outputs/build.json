@@ -133,9 +133,9 @@
     "scripts/prepare_trials.py": "ba825973d6550ac67b23f575ee02b69e0158fdd49c94b1e2d7d544ad797cc764",
     "scripts/replication_cache.py": "dcae19cddc21e85e2ddfa27166b388ebe4cde58a960d8e47054ee1aa153f5188",
     "scripts/review_agreements.py": "73ba6c4e09a5a88a37435de8b9014ba7f83f6cdf66c7f4a169ba21ee531811cf",
-    "scripts/run.py": "945bfd885fa03fef71fd51e76e739687a63c2a0ea13fbeaef486b02c2b107f27",
+    "scripts/run.py": "5bc8d8b51edb900caea2a74948dbb5bce2efd74d62f921f21820b1b9e7a58058",
     "scripts/run_notebook.py": "5d3a8aa7f107a889f9eaff1d1bb3f8f5e020ea5de0485220d73a5a544a931475",
-    "scripts/score_offers.py": "441e0f912bf0d718b69dc6681b1e46941fb47f25b86bba9912ba9aaf10f2c45f",
+    "scripts/score_offers.py": "47f420bb58ca6dfd13559c0582632ea17547f6afb943d90a2ddbc5fb96646ea6",
     "scripts/validate_materials.py": "c487c83ce5cc6ea89e2108d1fde966c8010b945ee4238079f2d36af6cd17e8f9",
     "software": {
       "python": "3.12.14",
