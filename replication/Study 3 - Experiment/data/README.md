@@ -18,7 +18,7 @@ Start with the [replication notebook](../03_experiment_replication.ipynb). [Part
 
 The folder dates are the UTC export times. We keep each export's rows in its own folder. The [de-identification script](../scripts/deidentify_empirica.py) replaces IDs, removes fields with personal text, media links and private server data, and shifts saved times by the same amount. Time intervals are preserved.
 
-The [merge script](../scripts/empirica_exports.py) uses the latest saved row for each ID. One backup is marked as excluded during collection. Its groups only enter the merge if they also appear in an included backup. The script then selects the two experimental treatments from the start of Study 3. The notebook applies the group eligibility rules and writes the group CSV after this step.
+The [merge script](../scripts/empirica_exports.py) uses the latest saved row for each ID. The script then selects the two experimental treatments from the start of Study 3. The notebook applies the group eligibility rules and writes the group CSV after this step.
 
 The [saved vote evidence](agreement_review_evidence.json) gives vote updates from the Empirica event log used to check agreement. The [participant reports](participant_reports.csv) describe the technical problems.
 

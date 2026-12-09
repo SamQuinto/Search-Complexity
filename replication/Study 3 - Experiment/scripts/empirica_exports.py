@@ -24,24 +24,14 @@ def read_folder(folder):
 def combine_exports(raw, manifest):
     """Keep the last saved version of each row across overlapping exports."""
     merged = {table: {} for table in TABLES}
-    omitted = set()
     counts = []
     for export in manifest['exports']:
         folder, use = export['folder'], export['use']
         tables = read_folder(Path(raw) / folder)
         counts.append({'Export (UTC)': folder, 'Group rows in export': len(tables['game']),
-                       'Use': {'include': 'Collection', 'closeout': 'Final download',
-                               'exclude': 'Excluded during collection'}[use]})
-        if use == 'exclude':
-            omitted.update(row['id'] for row in tables['game'])
-            continue
-        if use == 'closeout':
-            # If an included backup already contained a group, retain the group.
-            omitted.difference_update(merged['game'])
+                       'Use': {'include': 'Collection', 'closeout': 'Final download'}[use]})
         for table, rows in tables.items():
             merged[table].update((row['id'], row) for row in rows)
-    for group in omitted:
-        merged['game'].pop(group, None)
     return {table: list(rows.values()) for table, rows in merged.items()}, counts
 
 
