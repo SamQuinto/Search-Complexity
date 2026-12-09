@@ -13,7 +13,7 @@ The *'design.py'* script ([`scripts/design.py`](scripts/design.py)) scores the g
 
 ## Score the experimental outcomes
 
-The *'score_offers.py'* script ([`scripts/score_offers.py`](scripts/score_offers.py)) scores every submitted offer using the group's assigned payoff table. Bargaining zone discovery is 1 if any submitted offer lies in `Z`. The *'review_agreements.py'* script ([`scripts/review_agreements.py`](scripts/review_agreements.py)) checks disputes between the saved app outcome and the votes using the rule in [Section 2.3](03_experiment_replication.ipynb#review).
+We score each submitted offer using the payoff table assigned to its group. Bargaining zone discovery is 1 if any submitted offer lies in the bargaining zone, including an offer verified in the saved vote events. The agreement outcome uses the rule in Section 2.3 of the notebook. Three participants must have accepted the same offer proposed during their negotiation, and that offer must give every participant positive points. The code assigns the outcome from the offer and vote history and compares it with the result saved by Empirica afterward.
 
 ## Compare rates and calculate uncertainty
 

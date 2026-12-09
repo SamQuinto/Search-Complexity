@@ -123,6 +123,7 @@
     "data/raw/20261201T122643Z/playerStage.csv": "9a00e9bcd501e5b61fdb3c28fa537b1c6b256df71401d69f159a0ae1840fdf28",
     "data/raw/20261201T122643Z/round.csv": "1ba14c7e71747577b9f02e8c8c16f22a1ea44f53c698ea441d0bd9a1bcbc93b1",
     "data/raw/20261201T122643Z/stage.csv": "ddc07fb261bded5311787b796b9de0ee0fdf6af140f11de0e907f4af9ea41744",
+    "data/vote_timing_evidence.json": "dac185acab237ef3ff5c403a9e0c65de8f3b5a5879fc3cc6c04b455df2234927",
     "materials/payoff_inputs.json": "43a1799e323655af6e738cdb3bef7b020ca33038e5a3ae1d9e954739dcb99340",
     "scripts/__init__.py": "e07cb9b1f53d77628e2a042a644a1eec6003dc668ea7cd1ba0c1e3c31e2400d1",
     "scripts/deidentify_empirica.py": "da2ebbcdaf31f3633fc231eaaf63722a9e9ab8d9759a31e56923ecd8360f4ac6",
@@ -133,10 +134,11 @@
     "scripts/prepare_trials.py": "ba825973d6550ac67b23f575ee02b69e0158fdd49c94b1e2d7d544ad797cc764",
     "scripts/replication_cache.py": "dcae19cddc21e85e2ddfa27166b388ebe4cde58a960d8e47054ee1aa153f5188",
     "scripts/review_agreements.py": "73ba6c4e09a5a88a37435de8b9014ba7f83f6cdf66c7f4a169ba21ee531811cf",
-    "scripts/run.py": "5bc8d8b51edb900caea2a74948dbb5bce2efd74d62f921f21820b1b9e7a58058",
+    "scripts/run.py": "d6b8917b04ac47cfb3188a9cb32562a449a18424efa84847f1578ade0b108f0b",
     "scripts/run_notebook.py": "5d3a8aa7f107a889f9eaff1d1bb3f8f5e020ea5de0485220d73a5a544a931475",
-    "scripts/score_offers.py": "47f420bb58ca6dfd13559c0582632ea17547f6afb943d90a2ddbc5fb96646ea6",
+    "scripts/score_offers.py": "487892add99e2704bcf7af9ae4d207c7f14f8383302f44f8f41617a9d558775a",
     "scripts/validate_materials.py": "c487c83ce5cc6ea89e2108d1fde966c8010b945ee4238079f2d36af6cd17e8f9",
+    "scripts/vote_audit.py": "7097041d937694fc86eced7d8b5624707caa0c1ce3e29d52f9a3c3f8a441af7c",
     "software": {
       "python": "3.12.14",
       "pandas": "3.0.1",
@@ -146,11 +148,11 @@
   },
   "outputs": {
     "trials_unscored.csv": "dd875cad17230e641996b4f21fb51fcf3df3c70788d7a67853d1210684edca26",
-    "trials.csv": "3ab1f9fe24ec468993581afdcaa85955976bdcad901afa718150f808506ddfb8",
+    "trials.csv": "fcb8907e165904871fa8fe107b1655c72d2db0e881c6acf268c091fe82bc1555",
     "joint_payoffs.csv": "c9b9a1d9bb88021be22a8784a9496024a64332af4419313b7073219b0efb4edf",
     "geometry.csv": "2b34d2f36e6d85ff850baa949fa3eecfd6e8969bd457e7a78c22067d7fe87bb1",
-    "agreement_review.csv": "9c0d8c6ec05269370f9bb67de57bfaa742e1f7bbf304be06afa22065b4d0e34c",
-    "comparisons.csv": "6208e81adc387b3a5de924e7f33c233b92501c4239ab98028bd56670d53185c3",
+    "agreement_review.csv": "e0988970220d4b52df1bee5b2a35ea6b959feb59dfc88934dade5f6d820d4793",
+    "comparisons.csv": "2b0472d2f8ec1955631ad630b63c346ed1a8e305e9409721b87c075ad620ed2b",
     "group_checks.csv": "79733d4e6293b9a92e9da7e47ee2247eb4285e8e0abc4a1167c0a9dd4e173ce2"
   }
 }

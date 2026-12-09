@@ -1,7 +1,6 @@
-trial,condition,package,package_in_zone,timely_acceptances,seconds_from_deadline,opposing_action,timely_stage_submissions,recovered_agreement,decision
-T064,high,011101011,True,3,,True,0,False,Saved rejection or decision to continue
-T239,low,011001010,True,0,5.9,False,0,False,Fewer than three timely acceptances
-T242,low,111001100,True,3,-20.0,False,3,True,Unanimous offer overwritten
-T255,low,011001010,True,3,-365.6,False,3,True,Agreement saved with three stage submissions
-T258,low,111101101,True,3,-27.0,False,0,True,Votes split across identical offers
-T268,high,011101011,True,0,6.3,False,0,False,Fewer than three timely acceptances
+trial,vote_agreement,app_agreement,offer,seconds_after_close,decision
+T239,True,False,011001010,5.194909023925781,"Offer made during negotiation, last acceptance saved after it closed"
+T242,True,False,111001100,,Vote history recovered an offer missing from the final list
+T255,True,False,011001010,,Saved vote events
+T258,True,False,111101101,,Votes on two offers with identical terms
+T268,True,False,011101011,6.266173023925782,"Offer made during negotiation, last acceptance saved after it closed"

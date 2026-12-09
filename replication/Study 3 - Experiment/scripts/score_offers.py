@@ -54,14 +54,16 @@ def payoff_spaces(source):
 
 def group_outcomes(frame):
     """Combine saved and verified agreements into the group-level outcome."""
-    frame = frame.assign(agreement=frame.app_agreement.eq(True) | frame.outcome_review.notna())
+    votes = (frame.vote_agreement if 'vote_agreement' in frame
+             else frame.app_agreement.eq(True) | frame.outcome_review.notna())
+    frame = frame.assign(agreement=votes)
     if (frame.agreement & ~frame.bargaining_zone_reached).any():
         raise ValueError('A reviewed or app agreement is missing qualifying offer evidence.')
     return frame
 
 
 def score_trials(source, input_payoffs, output_trials, output_payoffs, output_geometry,
-                 *, review_evidence=EVIDENCE, output_review=None):
+                 *, review_evidence=EVIDENCE, output_review=None, vote_decisions=None):
     size, spaces = payoff_spaces(input_payoffs)
     payoff_rows, geometry = [], []
     for condition, (packages, votes, zone, reachable, unified) in spaces.items():
@@ -77,7 +79,8 @@ def score_trials(source, input_payoffs, output_trials, output_payoffs, output_ge
 
     with Path(source).open(encoding='utf-8', newline='') as handle:
         trials = list(csv.DictReader(handle))
-    evidence = load_evidence(review_evidence)
+    verified = None if vote_decisions is None else {row['trial']: row for row in vote_decisions}
+    evidence = load_evidence(review_evidence) if verified is None else {}
     scored, audit = [], []
     for trial in trials:
         zone = spaces[trial['condition']][2]
@@ -102,9 +105,22 @@ def score_trials(source, input_payoffs, output_trials, output_payoffs, output_ge
                 settlement = package
                 if package not in proposals:
                     recovered = package
+        vote_fields = {}
+        if verified is not None:
+            vote = verified[trial['trial']]
+            saved_agreement = trial['app_agreement'] == 'True'
+            settlement = vote['vote_agreement_offer']
+            vote_fields = {'vote_agreement': vote['vote_agreement']}
+            if vote['vote_agreement'] != saved_agreement:
+                correction = vote['vote_evidence']
+                audit.append(dict(trial=trial['trial'], vote_agreement=vote['vote_agreement'],
+                                  app_agreement=saved_agreement, offer=settlement,
+                                  seconds_after_close=vote['seconds_after_close'], decision=correction))
+            if settlement and settlement not in proposals:
+                recovered = settlement
         if settlement and int(settlement, 2) not in zone:
             raise ValueError('The settled offer must be mutually beneficial.')
-        scored.append({**trial, 'outcome_review': correction, 'agreement_offer': settlement,
+        scored.append({**trial, **vote_fields, 'outcome_review': correction, 'agreement_offer': settlement,
                        'recovered_offer': recovered,
                        'offer_count': len(proposals), 'distinct_offers': len(set(proposals)),
                        'bargaining_zone_reached_in_log': raw_reached,
@@ -113,7 +129,8 @@ def score_trials(source, input_payoffs, output_trials, output_payoffs, output_ge
     if evidence:
         raise ValueError('The review evidence includes unknown trials.')
     if output_review is not None:
-        write_rows(output_review, audit, REVIEW_FIELDS)
+        vote_fields = ('trial', 'vote_agreement', 'app_agreement', 'offer', 'seconds_after_close', 'decision')
+        write_rows(output_review, audit, REVIEW_FIELDS if verified is None else vote_fields)
     write_rows(output_trials, scored)
     write_rows(output_payoffs, payoff_rows)
     write_rows(output_geometry, geometry)

@@ -7399,7 +7399,7 @@ a.anchor-link {
 <span class="kn">import</span><span class="w"> </span><span class="nn">sys</span>
 
 <span class="kn">import</span><span class="w"> </span><span class="nn">pandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pd</span>
-<span class="kn">from</span><span class="w"> </span><span class="nn">IPython.display</span><span class="w"> </span><span class="kn">import</span> <span class="n">display</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">IPython.display</span><span class="w"> </span><span class="kn">import</span> <span class="n">Markdown</span><span class="p">,</span> <span class="n">display</span>
 
 <span class="n">root</span> <span class="o">=</span> <span class="n">Path</span><span class="o">.</span><span class="n">cwd</span><span class="p">()</span>
 <span class="k">if</span> <span class="ow">not</span> <span class="p">(</span><span class="n">root</span> <span class="o">/</span> <span class="s1">'scripts'</span> <span class="o">/</span> <span class="s1">'replication_cache.py'</span><span class="p">)</span><span class="o">.</span><span class="n">is_file</span><span class="p">():</span>
@@ -7424,6 +7424,17 @@ a.anchor-link {
         <span class="p">{</span><span class="s1">'selector'</span><span class="p">:</span> <span class="s1">'td'</span><span class="p">,</span> <span class="s1">'props'</span><span class="p">:</span> <span class="p">[(</span><span class="s1">'border-bottom'</span><span class="p">,</span> <span class="s1">'1px solid #e8e1ed'</span><span class="p">)]},</span>
     <span class="p">])</span>
     <span class="n">display</span><span class="p">({</span><span class="s1">'text/html'</span><span class="p">:</span> <span class="n">view</span><span class="o">.</span><span class="n">to_html</span><span class="p">(),</span> <span class="s1">'text/plain'</span><span class="p">:</span> <span class="n">frame</span><span class="o">.</span><span class="n">to_string</span><span class="p">(</span><span class="n">index</span><span class="o">=</span><span class="kc">False</span><span class="p">)},</span> <span class="n">raw</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">show_preview</span><span class="p">(</span><span class="n">frame</span><span class="p">,</span> <span class="n">description</span><span class="p">,</span> <span class="n">formats</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">rows</span><span class="o">=</span><span class="mi">5</span><span class="p">):</span>
+    <span class="k">if</span> <span class="nb">len</span><span class="p">(</span><span class="n">frame</span><span class="p">)</span> <span class="o">&gt;</span> <span class="mi">2</span> <span class="o">*</span> <span class="n">rows</span><span class="p">:</span>
+        <span class="n">selection</span> <span class="o">=</span> <span class="sa">f</span><span class="s1">'first </span><span class="si">{</span><span class="n">rows</span><span class="si">}</span><span class="s1"> and last </span><span class="si">{</span><span class="n">rows</span><span class="si">}</span><span class="s1"> of </span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">frame</span><span class="p">)</span><span class="si">:</span><span class="s1">,</span><span class="si">}</span><span class="s1"> rows'</span>
+        <span class="n">preview</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">concat</span><span class="p">([</span><span class="n">frame</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="n">rows</span><span class="p">),</span> <span class="n">frame</span><span class="o">.</span><span class="n">tail</span><span class="p">(</span><span class="n">rows</span><span class="p">)])</span>
+    <span class="k">else</span><span class="p">:</span>
+        <span class="n">selection</span> <span class="o">=</span> <span class="sa">f</span><span class="s1">'all </span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">frame</span><span class="p">)</span><span class="si">:</span><span class="s1">,</span><span class="si">}</span><span class="s1"> rows'</span>
+        <span class="n">preview</span> <span class="o">=</span> <span class="n">frame</span>
+    <span class="n">display</span><span class="p">(</span><span class="n">Markdown</span><span class="p">(</span><span class="sa">f</span><span class="s1">'**Data Preview** · </span><span class="si">{</span><span class="n">description</span><span class="si">}</span><span class="s1"> (</span><span class="si">{</span><span class="n">selection</span><span class="si">}</span><span class="s1">).'</span><span class="p">))</span>
+    <span class="n">show_table</span><span class="p">(</span><span class="n">preview</span><span class="p">,</span> <span class="n">formats</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -7513,65 +7524,65 @@ a.anchor-link {
 <div class="jp-OutputArea-child">
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
 <style type="text/css">
-#T_521f3 th {
+#T_44089 th {
   background: #f4eff7;
   color: #32174f;
 }
-#T_521f3 td {
+#T_44089 td {
   border-bottom: 1px solid #e8e1ed;
 }
 </style>
-<table id="T_521f3">
+<table id="T_44089">
 <thead>
 <tr>
-<th class="col_heading level0 col0" id="T_521f3_level0_col0">Role</th>
-<th class="col_heading level0 col1" id="T_521f3_level0_col1">Issue 1</th>
-<th class="col_heading level0 col2" id="T_521f3_level0_col2">Issue 2</th>
-<th class="col_heading level0 col3" id="T_521f3_level0_col3">Issue 3</th>
-<th class="col_heading level0 col4" id="T_521f3_level0_col4">Issue 4</th>
-<th class="col_heading level0 col5" id="T_521f3_level0_col5">Issue 5</th>
-<th class="col_heading level0 col6" id="T_521f3_level0_col6">Issue 6</th>
-<th class="col_heading level0 col7" id="T_521f3_level0_col7">Issue 7</th>
-<th class="col_heading level0 col8" id="T_521f3_level0_col8">Issue 8</th>
-<th class="col_heading level0 col9" id="T_521f3_level0_col9">Issue 9</th>
+<th class="col_heading level0 col0" id="T_44089_level0_col0">Role</th>
+<th class="col_heading level0 col1" id="T_44089_level0_col1">Issue 1</th>
+<th class="col_heading level0 col2" id="T_44089_level0_col2">Issue 2</th>
+<th class="col_heading level0 col3" id="T_44089_level0_col3">Issue 3</th>
+<th class="col_heading level0 col4" id="T_44089_level0_col4">Issue 4</th>
+<th class="col_heading level0 col5" id="T_44089_level0_col5">Issue 5</th>
+<th class="col_heading level0 col6" id="T_44089_level0_col6">Issue 6</th>
+<th class="col_heading level0 col7" id="T_44089_level0_col7">Issue 7</th>
+<th class="col_heading level0 col8" id="T_44089_level0_col8">Issue 8</th>
+<th class="col_heading level0 col9" id="T_44089_level0_col9">Issue 9</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td class="data row0 col0" id="T_521f3_row0_col0">Role A</td>
-<td class="data row0 col1" id="T_521f3_row0_col1">Gain</td>
-<td class="data row0 col2" id="T_521f3_row0_col2">Gain</td>
-<td class="data row0 col3" id="T_521f3_row0_col3">Loss</td>
-<td class="data row0 col4" id="T_521f3_row0_col4">Gain</td>
-<td class="data row0 col5" id="T_521f3_row0_col5">Loss</td>
-<td class="data row0 col6" id="T_521f3_row0_col6">Gain</td>
-<td class="data row0 col7" id="T_521f3_row0_col7">Loss</td>
-<td class="data row0 col8" id="T_521f3_row0_col8">Gain</td>
-<td class="data row0 col9" id="T_521f3_row0_col9">Gain</td>
+<td class="data row0 col0" id="T_44089_row0_col0">Role A</td>
+<td class="data row0 col1" id="T_44089_row0_col1">Gain</td>
+<td class="data row0 col2" id="T_44089_row0_col2">Gain</td>
+<td class="data row0 col3" id="T_44089_row0_col3">Loss</td>
+<td class="data row0 col4" id="T_44089_row0_col4">Gain</td>
+<td class="data row0 col5" id="T_44089_row0_col5">Loss</td>
+<td class="data row0 col6" id="T_44089_row0_col6">Gain</td>
+<td class="data row0 col7" id="T_44089_row0_col7">Loss</td>
+<td class="data row0 col8" id="T_44089_row0_col8">Gain</td>
+<td class="data row0 col9" id="T_44089_row0_col9">Gain</td>
 </tr>
 <tr>
-<td class="data row1 col0" id="T_521f3_row1_col0">Role B</td>
-<td class="data row1 col1" id="T_521f3_row1_col1">Gain</td>
-<td class="data row1 col2" id="T_521f3_row1_col2">Loss</td>
-<td class="data row1 col3" id="T_521f3_row1_col3">Gain</td>
-<td class="data row1 col4" id="T_521f3_row1_col4">Loss</td>
-<td class="data row1 col5" id="T_521f3_row1_col5">Gain</td>
-<td class="data row1 col6" id="T_521f3_row1_col6">Gain</td>
-<td class="data row1 col7" id="T_521f3_row1_col7">Gain</td>
-<td class="data row1 col8" id="T_521f3_row1_col8">Loss</td>
-<td class="data row1 col9" id="T_521f3_row1_col9">Gain</td>
+<td class="data row1 col0" id="T_44089_row1_col0">Role B</td>
+<td class="data row1 col1" id="T_44089_row1_col1">Gain</td>
+<td class="data row1 col2" id="T_44089_row1_col2">Loss</td>
+<td class="data row1 col3" id="T_44089_row1_col3">Gain</td>
+<td class="data row1 col4" id="T_44089_row1_col4">Loss</td>
+<td class="data row1 col5" id="T_44089_row1_col5">Gain</td>
+<td class="data row1 col6" id="T_44089_row1_col6">Gain</td>
+<td class="data row1 col7" id="T_44089_row1_col7">Gain</td>
+<td class="data row1 col8" id="T_44089_row1_col8">Loss</td>
+<td class="data row1 col9" id="T_44089_row1_col9">Gain</td>
 </tr>
 <tr>
-<td class="data row2 col0" id="T_521f3_row2_col0">Role C</td>
-<td class="data row2 col1" id="T_521f3_row2_col1">Loss</td>
-<td class="data row2 col2" id="T_521f3_row2_col2">Gain</td>
-<td class="data row2 col3" id="T_521f3_row2_col3">Gain</td>
-<td class="data row2 col4" id="T_521f3_row2_col4">Gain</td>
-<td class="data row2 col5" id="T_521f3_row2_col5">Gain</td>
-<td class="data row2 col6" id="T_521f3_row2_col6">Loss</td>
-<td class="data row2 col7" id="T_521f3_row2_col7">Gain</td>
-<td class="data row2 col8" id="T_521f3_row2_col8">Gain</td>
-<td class="data row2 col9" id="T_521f3_row2_col9">Loss</td>
+<td class="data row2 col0" id="T_44089_row2_col0">Role C</td>
+<td class="data row2 col1" id="T_44089_row2_col1">Loss</td>
+<td class="data row2 col2" id="T_44089_row2_col2">Gain</td>
+<td class="data row2 col3" id="T_44089_row2_col3">Gain</td>
+<td class="data row2 col4" id="T_44089_row2_col4">Gain</td>
+<td class="data row2 col5" id="T_44089_row2_col5">Gain</td>
+<td class="data row2 col6" id="T_44089_row2_col6">Loss</td>
+<td class="data row2 col7" id="T_44089_row2_col7">Gain</td>
+<td class="data row2 col8" id="T_44089_row2_col8">Gain</td>
+<td class="data row2 col9" id="T_44089_row2_col9">Loss</td>
 </tr>
 </tbody>
 </table>
@@ -7580,29 +7591,29 @@ a.anchor-link {
 <div class="jp-OutputArea-child">
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
 <style type="text/css">
-#T_10b66 th {
+#T_7c041 th {
   background: #f4eff7;
   color: #32174f;
 }
-#T_10b66 td {
+#T_7c041 td {
   border-bottom: 1px solid #e8e1ed;
 }
 </style>
-<table id="T_10b66">
+<table id="T_7c041">
 <thead>
 <tr>
-<th class="col_heading level0 col0" id="T_10b66_level0_col0">Criterion</th>
-<th class="col_heading level0 col1" id="T_10b66_level0_col1">Count</th>
+<th class="col_heading level0 col0" id="T_7c041_level0_col0">Criterion</th>
+<th class="col_heading level0 col1" id="T_7c041_level0_col1">Count</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td class="data row0 col0" id="T_10b66_row0_col0">All negotiation structures</td>
-<td class="data row0 col1" id="T_10b66_row0_col1">10,000</td>
+<td class="data row0 col0" id="T_7c041_row0_col0">All negotiation structures</td>
+<td class="data row0 col1" id="T_7c041_row0_col1">10,000</td>
 </tr>
 <tr>
-<td class="data row1 col0" id="T_10b66_row1_col0">Structures with bargaining zone size = 4</td>
-<td class="data row1 col1" id="T_10b66_row1_col1">1,681</td>
+<td class="data row1 col0" id="T_7c041_row1_col0">Structures with bargaining zone size = 4</td>
+<td class="data row1 col1" id="T_7c041_row1_col1">1,681</td>
 </tr>
 </tbody>
 </table>
@@ -7623,7 +7634,7 @@ a.anchor-link {
 <li>The low-complexity structure must have a higher simulated agreement rate in each of three comparisons. The first uses runs allowing one issue change per offer. The second adds runs allowing a change to two issues. The third adds runs allowing three.</li>
 <li>For each pair, compare how often the simulations reached agreement in the two structures. Keep the smallest of the three differences for that pair. Then choose the pair whose smallest difference is the largest. This picks a difference that remains large even in the comparison where the two rates are closest.</li>
 </ol>
-<p>The code below reads the candidate pairs and their simulated agreement rates from <code>design_pair_candidates.csv</code>. It matches both structures to the scores from Section 1.1, applies the rules above, and sorts the pairs by the smallest difference in agreement rates across the three comparisons. The table shows the top three. The code checks that the first pair is the one used in the experiment and passes it to the next step.</p>
+<p>The code below reads the candidate pairs and their simulated agreement rates from <code>design_pair_candidates.csv</code>. It matches both structures to the scores from Section 1.1, applies the rules above, and sorts the pairs by the smallest difference in agreement rates across the three comparisons. The preview shows the ranked pairs that meet these rules. The code checks that the first pair is the one used in the experiment and passes it to the next step.</p>
 </div>
 </div>
 </div>
@@ -7642,7 +7653,7 @@ a.anchor-link {
 <span class="n">recorded_choice</span> <span class="o">=</span> <span class="n">design</span><span class="p">[</span><span class="s1">'selected'</span><span class="p">]</span>
 <span class="k">assert</span> <span class="n">selected_pair</span> <span class="o">==</span> <span class="n">recorded_choice</span>
 
-<span class="n">preview</span> <span class="o">=</span> <span class="n">ranking</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="mi">3</span><span class="p">)</span><span class="o">.</span><span class="n">reset_index</span><span class="p">(</span><span class="n">drop</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="n">preview</span> <span class="o">=</span> <span class="n">ranking</span><span class="o">.</span><span class="n">reset_index</span><span class="p">(</span><span class="n">drop</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
 <span class="n">ranking_table</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">({</span>
     <span class="s1">'Rank'</span><span class="p">:</span> <span class="n">preview</span><span class="o">.</span><span class="n">index</span> <span class="o">+</span> <span class="mi">1</span><span class="p">,</span>
     <span class="s1">'Low complexity ID'</span><span class="p">:</span> <span class="n">preview</span><span class="o">.</span><span class="n">low_id</span><span class="o">.</span><span class="n">str</span><span class="p">[</span><span class="o">-</span><span class="mi">12</span><span class="p">:],</span>
@@ -7652,8 +7663,8 @@ a.anchor-link {
     <span class="s1">'Selected by rule'</span><span class="p">:</span> <span class="p">(</span><span class="n">preview</span><span class="o">.</span><span class="n">low_id</span><span class="o">.</span><span class="n">eq</span><span class="p">(</span><span class="n">selected_pair</span><span class="p">[</span><span class="s1">'low'</span><span class="p">])</span> <span class="o">&amp;</span> <span class="n">preview</span><span class="o">.</span><span class="n">high_id</span><span class="o">.</span><span class="n">eq</span><span class="p">(</span><span class="n">selected_pair</span><span class="p">[</span><span class="s1">'high'</span><span class="p">]))</span><span class="o">.</span><span class="n">map</span><span class="p">({</span><span class="kc">True</span><span class="p">:</span> <span class="s1">'Yes'</span><span class="p">,</span> <span class="kc">False</span><span class="p">:</span> <span class="s1">'No'</span><span class="p">}),</span>
 <span class="p">})</span>
 <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'</span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">ranking</span><span class="p">)</span><span class="si">:</span><span class="s1">,</span><span class="si">}</span><span class="s1"> pairs meet these criteria.'</span><span class="p">)</span>
-<span class="n">show_table</span><span class="p">(</span><span class="n">ranking_table</span><span class="p">,</span> <span class="p">{</span><span class="s1">'Smallest simulated gap (pp)'</span><span class="p">:</span> <span class="s1">'</span><span class="si">{:+.2f}</span><span class="s1">'</span><span class="p">,</span>
-                           <span class="s1">'Gap across all runs (pp)'</span><span class="p">:</span> <span class="s1">'</span><span class="si">{:+.2f}</span><span class="s1">'</span><span class="p">})</span>
+<span class="n">show_preview</span><span class="p">(</span><span class="n">ranking_table</span><span class="p">,</span> <span class="s1">'Pairs that meet the selection rules'</span><span class="p">,</span>
+             <span class="p">{</span><span class="s1">'Smallest simulated gap (pp)'</span><span class="p">:</span> <span class="s1">'</span><span class="si">{:+.2f}</span><span class="s1">'</span><span class="p">,</span> <span class="s1">'Gap across all runs (pp)'</span><span class="p">:</span> <span class="s1">'</span><span class="si">{:+.2f}</span><span class="s1">'</span><span class="p">})</span>
 </pre></div>
 </div>
 </div>
@@ -7670,51 +7681,112 @@ a.anchor-link {
 </div>
 </div>
 <div class="jp-OutputArea-child">
+<div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-OutputArea-output" data-mime-type="text/markdown" tabindex="0">
+<p><strong>Data Preview</strong> · Pairs that meet the selection rules (first 5 and last 5 of 490 rows).</p>
+</div>
+</div>
+<div class="jp-OutputArea-child">
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
 <style type="text/css">
-#T_d364d th {
+#T_d2641 th {
   background: #f4eff7;
   color: #32174f;
 }
-#T_d364d td {
+#T_d2641 td {
   border-bottom: 1px solid #e8e1ed;
 }
 </style>
-<table id="T_d364d">
+<table id="T_d2641">
 <thead>
 <tr>
-<th class="col_heading level0 col0" id="T_d364d_level0_col0">Rank</th>
-<th class="col_heading level0 col1" id="T_d364d_level0_col1">Low complexity ID</th>
-<th class="col_heading level0 col2" id="T_d364d_level0_col2">High complexity ID</th>
-<th class="col_heading level0 col3" id="T_d364d_level0_col3">Smallest simulated gap (pp)</th>
-<th class="col_heading level0 col4" id="T_d364d_level0_col4">Gap across all runs (pp)</th>
-<th class="col_heading level0 col5" id="T_d364d_level0_col5">Selected by rule</th>
+<th class="col_heading level0 col0" id="T_d2641_level0_col0">Rank</th>
+<th class="col_heading level0 col1" id="T_d2641_level0_col1">Low complexity ID</th>
+<th class="col_heading level0 col2" id="T_d2641_level0_col2">High complexity ID</th>
+<th class="col_heading level0 col3" id="T_d2641_level0_col3">Smallest simulated gap (pp)</th>
+<th class="col_heading level0 col4" id="T_d2641_level0_col4">Gap across all runs (pp)</th>
+<th class="col_heading level0 col5" id="T_d2641_level0_col5">Selected by rule</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td class="data row0 col0" id="T_d364d_row0_col0">1</td>
-<td class="data row0 col1" id="T_d364d_row0_col1">4a93c0a77674</td>
-<td class="data row0 col2" id="T_d364d_row0_col2">61024eb53d22</td>
-<td class="data row0 col3" id="T_d364d_row0_col3">+61.04</td>
-<td class="data row0 col4" id="T_d364d_row0_col4">+61.04</td>
-<td class="data row0 col5" id="T_d364d_row0_col5">Yes</td>
+<td class="data row0 col0" id="T_d2641_row0_col0">1</td>
+<td class="data row0 col1" id="T_d2641_row0_col1">4a93c0a77674</td>
+<td class="data row0 col2" id="T_d2641_row0_col2">61024eb53d22</td>
+<td class="data row0 col3" id="T_d2641_row0_col3">+61.04</td>
+<td class="data row0 col4" id="T_d2641_row0_col4">+61.04</td>
+<td class="data row0 col5" id="T_d2641_row0_col5">Yes</td>
 </tr>
 <tr>
-<td class="data row1 col0" id="T_d364d_row1_col0">2</td>
-<td class="data row1 col1" id="T_d364d_row1_col1">4a93c0a77674</td>
-<td class="data row1 col2" id="T_d364d_row1_col2">8686a2ab298b</td>
-<td class="data row1 col3" id="T_d364d_row1_col3">+58.74</td>
-<td class="data row1 col4" id="T_d364d_row1_col4">+58.74</td>
-<td class="data row1 col5" id="T_d364d_row1_col5">No</td>
+<td class="data row1 col0" id="T_d2641_row1_col0">2</td>
+<td class="data row1 col1" id="T_d2641_row1_col1">4a93c0a77674</td>
+<td class="data row1 col2" id="T_d2641_row1_col2">8686a2ab298b</td>
+<td class="data row1 col3" id="T_d2641_row1_col3">+58.74</td>
+<td class="data row1 col4" id="T_d2641_row1_col4">+58.74</td>
+<td class="data row1 col5" id="T_d2641_row1_col5">No</td>
 </tr>
 <tr>
-<td class="data row2 col0" id="T_d364d_row2_col0">3</td>
-<td class="data row2 col1" id="T_d364d_row2_col1">d8b5f86a8b81</td>
-<td class="data row2 col2" id="T_d364d_row2_col2">18671ff78c7a</td>
-<td class="data row2 col3" id="T_d364d_row2_col3">+57.30</td>
-<td class="data row2 col4" id="T_d364d_row2_col4">+57.30</td>
-<td class="data row2 col5" id="T_d364d_row2_col5">No</td>
+<td class="data row2 col0" id="T_d2641_row2_col0">3</td>
+<td class="data row2 col1" id="T_d2641_row2_col1">d8b5f86a8b81</td>
+<td class="data row2 col2" id="T_d2641_row2_col2">18671ff78c7a</td>
+<td class="data row2 col3" id="T_d2641_row2_col3">+57.30</td>
+<td class="data row2 col4" id="T_d2641_row2_col4">+57.30</td>
+<td class="data row2 col5" id="T_d2641_row2_col5">No</td>
+</tr>
+<tr>
+<td class="data row3 col0" id="T_d2641_row3_col0">4</td>
+<td class="data row3 col1" id="T_d2641_row3_col1">fbb543385863</td>
+<td class="data row3 col2" id="T_d2641_row3_col2">61024eb53d22</td>
+<td class="data row3 col3" id="T_d2641_row3_col3">+57.11</td>
+<td class="data row3 col4" id="T_d2641_row3_col4">+57.11</td>
+<td class="data row3 col5" id="T_d2641_row3_col5">No</td>
+</tr>
+<tr>
+<td class="data row4 col0" id="T_d2641_row4_col0">5</td>
+<td class="data row4 col1" id="T_d2641_row4_col1">daf8550eebb0</td>
+<td class="data row4 col2" id="T_d2641_row4_col2">61024eb53d22</td>
+<td class="data row4 col3" id="T_d2641_row4_col3">+56.63</td>
+<td class="data row4 col4" id="T_d2641_row4_col4">+56.63</td>
+<td class="data row4 col5" id="T_d2641_row4_col5">No</td>
+</tr>
+<tr>
+<td class="data row5 col0" id="T_d2641_row5_col0">486</td>
+<td class="data row5 col1" id="T_d2641_row5_col1">53d77a82a7d0</td>
+<td class="data row5 col2" id="T_d2641_row5_col2">b8afc31154fa</td>
+<td class="data row5 col3" id="T_d2641_row5_col3">+0.50</td>
+<td class="data row5 col4" id="T_d2641_row5_col4">+0.67</td>
+<td class="data row5 col5" id="T_d2641_row5_col5">No</td>
+</tr>
+<tr>
+<td class="data row6 col0" id="T_d2641_row6_col0">487</td>
+<td class="data row6 col1" id="T_d2641_row6_col1">61cc058414c6</td>
+<td class="data row6 col2" id="T_d2641_row6_col2">f2cb336348cf</td>
+<td class="data row6 col3" id="T_d2641_row6_col3">+0.44</td>
+<td class="data row6 col4" id="T_d2641_row6_col4">+0.44</td>
+<td class="data row6 col5" id="T_d2641_row6_col5">No</td>
+</tr>
+<tr>
+<td class="data row7 col0" id="T_d2641_row7_col0">488</td>
+<td class="data row7 col1" id="T_d2641_row7_col1">7ee0183d1f57</td>
+<td class="data row7 col2" id="T_d2641_row7_col2">5fef048e9ae6</td>
+<td class="data row7 col3" id="T_d2641_row7_col3">+0.11</td>
+<td class="data row7 col4" id="T_d2641_row7_col4">+5.04</td>
+<td class="data row7 col5" id="T_d2641_row7_col5">No</td>
+</tr>
+<tr>
+<td class="data row8 col0" id="T_d2641_row8_col0">489</td>
+<td class="data row8 col1" id="T_d2641_row8_col1">677ee15520ba</td>
+<td class="data row8 col2" id="T_d2641_row8_col2">f2cb336348cf</td>
+<td class="data row8 col3" id="T_d2641_row8_col3">+0.07</td>
+<td class="data row8 col4" id="T_d2641_row8_col4">+0.07</td>
+<td class="data row8 col5" id="T_d2641_row8_col5">No</td>
+</tr>
+<tr>
+<td class="data row9 col0" id="T_d2641_row9_col0">490</td>
+<td class="data row9 col1" id="T_d2641_row9_col1">0eb919025d45</td>
+<td class="data row9 col2" id="T_d2641_row9_col2">23b7fe0a36d8</td>
+<td class="data row9 col3" id="T_d2641_row9_col3">+0.07</td>
+<td class="data row9 col4" id="T_d2641_row9_col4">+0.07</td>
+<td class="data row9 col5" id="T_d2641_row9_col5">No</td>
 </tr>
 </tbody>
 </table>
@@ -7780,45 +7852,45 @@ a.anchor-link {
 <div class="jp-OutputArea-child">
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
 <style type="text/css">
-#T_3e07d th {
+#T_8756c th {
   background: #f4eff7;
   color: #32174f;
 }
-#T_3e07d td {
+#T_8756c td {
   border-bottom: 1px solid #e8e1ed;
 }
 </style>
-<table id="T_3e07d">
+<table id="T_8756c">
 <thead>
 <tr>
-<th class="col_heading level0 col0" id="T_3e07d_level0_col0">Measure</th>
-<th class="col_heading level0 col1" id="T_3e07d_level0_col1">Low complexity before</th>
-<th class="col_heading level0 col2" id="T_3e07d_level0_col2">Low complexity after</th>
-<th class="col_heading level0 col3" id="T_3e07d_level0_col3">High complexity before</th>
-<th class="col_heading level0 col4" id="T_3e07d_level0_col4">High complexity after</th>
+<th class="col_heading level0 col0" id="T_8756c_level0_col0">Measure</th>
+<th class="col_heading level0 col1" id="T_8756c_level0_col1">Low complexity before</th>
+<th class="col_heading level0 col2" id="T_8756c_level0_col2">Low complexity after</th>
+<th class="col_heading level0 col3" id="T_8756c_level0_col3">High complexity before</th>
+<th class="col_heading level0 col4" id="T_8756c_level0_col4">High complexity after</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td class="data row0 col0" id="T_3e07d_row0_col0">Bargaining zone size</td>
-<td class="data row0 col1" id="T_3e07d_row0_col1">4</td>
-<td class="data row0 col2" id="T_3e07d_row0_col2">4</td>
-<td class="data row0 col3" id="T_3e07d_row0_col3">4</td>
-<td class="data row0 col4" id="T_3e07d_row0_col4">4</td>
+<td class="data row0 col0" id="T_8756c_row0_col0">Bargaining zone size</td>
+<td class="data row0 col1" id="T_8756c_row0_col1">4</td>
+<td class="data row0 col2" id="T_8756c_row0_col2">4</td>
+<td class="data row0 col3" id="T_8756c_row0_col3">4</td>
+<td class="data row0 col4" id="T_8756c_row0_col4">4</td>
 </tr>
 <tr>
-<td class="data row1 col0" id="T_3e07d_row1_col0">Search complexity</td>
-<td class="data row1 col1" id="T_3e07d_row1_col1">82.23%</td>
-<td class="data row1 col2" id="T_3e07d_row1_col2">82.23%</td>
-<td class="data row1 col3" id="T_3e07d_row1_col3">86.72%</td>
-<td class="data row1 col4" id="T_3e07d_row1_col4">86.72%</td>
+<td class="data row1 col0" id="T_8756c_row1_col0">Search complexity</td>
+<td class="data row1 col1" id="T_8756c_row1_col1">82.23%</td>
+<td class="data row1 col2" id="T_8756c_row1_col2">82.23%</td>
+<td class="data row1 col3" id="T_8756c_row1_col3">86.72%</td>
+<td class="data row1 col4" id="T_8756c_row1_col4">86.72%</td>
 </tr>
 <tr>
-<td class="data row2 col0" id="T_3e07d_row2_col0">Simulated agreement rate</td>
-<td class="data row2 col1" id="T_3e07d_row2_col1">93.4%</td>
-<td class="data row2 col2" id="T_3e07d_row2_col2">93.4%</td>
-<td class="data row2 col3" id="T_3e07d_row2_col3">32.4%</td>
-<td class="data row2 col4" id="T_3e07d_row2_col4">32.4%</td>
+<td class="data row2 col0" id="T_8756c_row2_col0">Simulated agreement rate</td>
+<td class="data row2 col1" id="T_8756c_row2_col1">93.4%</td>
+<td class="data row2 col2" id="T_8756c_row2_col2">93.4%</td>
+<td class="data row2 col3" id="T_8756c_row2_col3">32.4%</td>
+<td class="data row2 col4" id="T_8756c_row2_col4">32.4%</td>
 </tr>
 </tbody>
 </table>
@@ -7872,92 +7944,92 @@ a.anchor-link {
 <div class="jp-OutputArea-child">
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
 <style type="text/css">
-#T_5041a th {
+#T_a9744 th {
   background: #f4eff7;
   color: #32174f;
 }
-#T_5041a td {
+#T_a9744 td {
   border-bottom: 1px solid #e8e1ed;
 }
 </style>
-<table id="T_5041a">
+<table id="T_a9744">
 <thead>
 <tr>
-<th class="col_heading level0 col0" id="T_5041a_level0_col0">Export (UTC)</th>
-<th class="col_heading level0 col1" id="T_5041a_level0_col1">Group rows in export</th>
-<th class="col_heading level0 col2" id="T_5041a_level0_col2">Use</th>
+<th class="col_heading level0 col0" id="T_a9744_level0_col0">Export (UTC)</th>
+<th class="col_heading level0 col1" id="T_a9744_level0_col1">Group rows in export</th>
+<th class="col_heading level0 col2" id="T_a9744_level0_col2">Use</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td class="data row0 col0" id="T_5041a_row0_col0">20261124T202614Z</td>
-<td class="data row0 col1" id="T_5041a_row0_col1">144</td>
-<td class="data row0 col2" id="T_5041a_row0_col2">Collection</td>
+<td class="data row0 col0" id="T_a9744_row0_col0">20261124T202614Z</td>
+<td class="data row0 col1" id="T_a9744_row0_col1">144</td>
+<td class="data row0 col2" id="T_a9744_row0_col2">Collection</td>
 </tr>
 <tr>
-<td class="data row1 col0" id="T_5041a_row1_col0">20261124T222323Z</td>
-<td class="data row1 col1" id="T_5041a_row1_col1">136</td>
-<td class="data row1 col2" id="T_5041a_row1_col2">Collection</td>
+<td class="data row1 col0" id="T_a9744_row1_col0">20261124T222323Z</td>
+<td class="data row1 col1" id="T_a9744_row1_col1">136</td>
+<td class="data row1 col2" id="T_a9744_row1_col2">Collection</td>
 </tr>
 <tr>
-<td class="data row2 col0" id="T_5041a_row2_col0">20261125T155446Z</td>
-<td class="data row2 col1" id="T_5041a_row2_col1">126</td>
-<td class="data row2 col2" id="T_5041a_row2_col2">Collection</td>
+<td class="data row2 col0" id="T_a9744_row2_col0">20261125T155446Z</td>
+<td class="data row2 col1" id="T_a9744_row2_col1">126</td>
+<td class="data row2 col2" id="T_a9744_row2_col2">Collection</td>
 </tr>
 <tr>
-<td class="data row3 col0" id="T_5041a_row3_col0">20261126T061235Z</td>
-<td class="data row3 col1" id="T_5041a_row3_col1">328</td>
-<td class="data row3 col2" id="T_5041a_row3_col2">Collection</td>
+<td class="data row3 col0" id="T_a9744_row3_col0">20261126T061235Z</td>
+<td class="data row3 col1" id="T_a9744_row3_col1">328</td>
+<td class="data row3 col2" id="T_a9744_row3_col2">Collection</td>
 </tr>
 <tr>
-<td class="data row4 col0" id="T_5041a_row4_col0">20261126T123451Z</td>
-<td class="data row4 col1" id="T_5041a_row4_col1">93</td>
-<td class="data row4 col2" id="T_5041a_row4_col2">Collection</td>
+<td class="data row4 col0" id="T_a9744_row4_col0">20261126T123451Z</td>
+<td class="data row4 col1" id="T_a9744_row4_col1">93</td>
+<td class="data row4 col2" id="T_a9744_row4_col2">Collection</td>
 </tr>
 <tr>
-<td class="data row5 col0" id="T_5041a_row5_col0">20261126T185210Z</td>
-<td class="data row5 col1" id="T_5041a_row5_col1">169</td>
-<td class="data row5 col2" id="T_5041a_row5_col2">Excluded during collection</td>
+<td class="data row5 col0" id="T_a9744_row5_col0">20261126T185210Z</td>
+<td class="data row5 col1" id="T_a9744_row5_col1">169</td>
+<td class="data row5 col2" id="T_a9744_row5_col2">Excluded during collection</td>
 </tr>
 <tr>
-<td class="data row6 col0" id="T_5041a_row6_col0">20261126T185453Z</td>
-<td class="data row6 col1" id="T_5041a_row6_col1">172</td>
-<td class="data row6 col2" id="T_5041a_row6_col2">Collection</td>
+<td class="data row6 col0" id="T_a9744_row6_col0">20261126T185453Z</td>
+<td class="data row6 col1" id="T_a9744_row6_col1">172</td>
+<td class="data row6 col2" id="T_a9744_row6_col2">Collection</td>
 </tr>
 <tr>
-<td class="data row7 col0" id="T_5041a_row7_col0">20261127T121441Z</td>
-<td class="data row7 col1" id="T_5041a_row7_col1">160</td>
-<td class="data row7 col2" id="T_5041a_row7_col2">Collection</td>
+<td class="data row7 col0" id="T_a9744_row7_col0">20261127T121441Z</td>
+<td class="data row7 col1" id="T_a9744_row7_col1">160</td>
+<td class="data row7 col2" id="T_a9744_row7_col2">Collection</td>
 </tr>
 <tr>
-<td class="data row8 col0" id="T_5041a_row8_col0">20261127T142108Z</td>
-<td class="data row8 col1" id="T_5041a_row8_col1">94</td>
-<td class="data row8 col2" id="T_5041a_row8_col2">Collection</td>
+<td class="data row8 col0" id="T_a9744_row8_col0">20261127T142108Z</td>
+<td class="data row8 col1" id="T_a9744_row8_col1">94</td>
+<td class="data row8 col2" id="T_a9744_row8_col2">Collection</td>
 </tr>
 <tr>
-<td class="data row9 col0" id="T_5041a_row9_col0">20261128T120521Z</td>
-<td class="data row9 col1" id="T_5041a_row9_col1">220</td>
-<td class="data row9 col2" id="T_5041a_row9_col2">Collection</td>
+<td class="data row9 col0" id="T_a9744_row9_col0">20261128T120521Z</td>
+<td class="data row9 col1" id="T_a9744_row9_col1">220</td>
+<td class="data row9 col2" id="T_a9744_row9_col2">Collection</td>
 </tr>
 <tr>
-<td class="data row10 col0" id="T_5041a_row10_col0">20261128T160746Z</td>
-<td class="data row10 col1" id="T_5041a_row10_col1">91</td>
-<td class="data row10 col2" id="T_5041a_row10_col2">Collection</td>
+<td class="data row10 col0" id="T_a9744_row10_col0">20261128T160746Z</td>
+<td class="data row10 col1" id="T_a9744_row10_col1">91</td>
+<td class="data row10 col2" id="T_a9744_row10_col2">Collection</td>
 </tr>
 <tr>
-<td class="data row11 col0" id="T_5041a_row11_col0">20261128T162148Z</td>
-<td class="data row11 col1" id="T_5041a_row11_col1">91</td>
-<td class="data row11 col2" id="T_5041a_row11_col2">Collection</td>
+<td class="data row11 col0" id="T_a9744_row11_col0">20261128T162148Z</td>
+<td class="data row11 col1" id="T_a9744_row11_col1">91</td>
+<td class="data row11 col2" id="T_a9744_row11_col2">Collection</td>
 </tr>
 <tr>
-<td class="data row12 col0" id="T_5041a_row12_col0">20261128T224229Z</td>
-<td class="data row12 col1" id="T_5041a_row12_col1">87</td>
-<td class="data row12 col2" id="T_5041a_row12_col2">Collection</td>
+<td class="data row12 col0" id="T_a9744_row12_col0">20261128T224229Z</td>
+<td class="data row12 col1" id="T_a9744_row12_col1">87</td>
+<td class="data row12 col2" id="T_a9744_row12_col2">Collection</td>
 </tr>
 <tr>
-<td class="data row13 col0" id="T_5041a_row13_col0">20261201T122643Z</td>
-<td class="data row13 col1" id="T_5041a_row13_col1">61</td>
-<td class="data row13 col2" id="T_5041a_row13_col2">Final download</td>
+<td class="data row13 col0" id="T_a9744_row13_col0">20261201T122643Z</td>
+<td class="data row13 col1" id="T_a9744_row13_col1">61</td>
+<td class="data row13 col2" id="T_a9744_row13_col2">Final download</td>
 </tr>
 </tbody>
 </table>
@@ -7987,7 +8059,7 @@ a.anchor-link {
 <p>A participant counts as previously exposed if they opened their role materials in an earlier session of the main experiment, submitted an offer or voted in an earlier round of data collection, or opened their role materials in a pilot and later checked in during live negotiation. <code>data/analysis_evidence.json</code> saves the result of these checks for the earlier sessions we could link to current participants.</p>
 </details>
 <p><strong>Which groups actively negotiated?</strong> A group enters this second analysis if it meets the ITT rules and each of its three members said a sentence, made an offer, or responded to an offer during the negotiation. The function combines the offers and responses saved by Empirica with the activity confirmed in the separate review and counts how many members took part.</p>
-<p>The block saves two tables. <code>group_checks.csv</code> gives one row for each group it checks, including whether that group enters each analysis. The second table, <code>trials_unscored.csv</code>, gives Section 2.3 the groups and offers it needs to score. For each offer, it saves nine digits, one for the option picked on each issue. The previews show the number of groups that enter each analysis and three example groups.</p>
+<p>The block saves two tables. <code>group_checks.csv</code> gives one row for each group it checks, including whether that group enters each analysis. The second table, <code>trials_unscored.csv</code>, gives Section 2.3 the groups and offers it needs to score. For each offer, it saves nine digits, one for the option picked on each issue. The previews show the number of groups that enter each analysis and the first and last five groups in the table used for scoring.</p>
 </div>
 </div>
 </div>
@@ -8023,15 +8095,16 @@ a.anchor-link {
 
 <span class="n">groups</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="n">group_csv</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="p">{</span><span class="s1">'proposal_history'</span><span class="p">:</span> <span class="s1">'string'</span><span class="p">})</span>
 <span class="n">columns</span> <span class="o">=</span> <span class="p">[</span><span class="s1">'trial'</span><span class="p">,</span> <span class="s1">'condition'</span><span class="p">,</span> <span class="s1">'role_materials_opened'</span><span class="p">,</span> <span class="s1">'negotiating_members'</span><span class="p">]</span>
-<span class="n">preview</span> <span class="o">=</span> <span class="n">groups</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">groups</span><span class="o">.</span><span class="n">proposal_history</span><span class="o">.</span><span class="n">notna</span><span class="p">(),</span> <span class="n">columns</span><span class="p">]</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="mi">3</span><span class="p">)</span><span class="o">.</span><span class="n">copy</span><span class="p">()</span>
+<span class="n">preview</span> <span class="o">=</span> <span class="n">groups</span><span class="p">[</span><span class="n">columns</span><span class="p">]</span><span class="o">.</span><span class="n">copy</span><span class="p">()</span>
 <span class="n">preview</span><span class="p">[</span><span class="s1">'First two offers'</span><span class="p">]</span> <span class="o">=</span> <span class="n">groups</span><span class="o">.</span><span class="n">proposal_history</span><span class="o">.</span><span class="n">str</span><span class="o">.</span><span class="n">split</span><span class="p">(</span><span class="s1">','</span><span class="p">)</span><span class="o">.</span><span class="n">str</span><span class="p">[:</span><span class="mi">2</span><span class="p">]</span><span class="o">.</span><span class="n">str</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="s1">', '</span><span class="p">)</span>
 <span class="n">preview</span><span class="p">[</span><span class="s1">'condition'</span><span class="p">]</span> <span class="o">=</span> <span class="n">preview</span><span class="o">.</span><span class="n">condition</span><span class="o">.</span><span class="n">map</span><span class="p">(</span><span class="n">complexity_names</span><span class="p">)</span>
 <span class="n">checks_by_group</span> <span class="o">=</span> <span class="n">group_checks</span><span class="o">.</span><span class="n">set_index</span><span class="p">(</span><span class="s1">'group'</span><span class="p">)</span>
 <span class="n">preview</span><span class="p">[</span><span class="s1">'ITT'</span><span class="p">]</span> <span class="o">=</span> <span class="n">preview</span><span class="o">.</span><span class="n">trial</span><span class="o">.</span><span class="n">map</span><span class="p">(</span><span class="n">checks_by_group</span><span class="o">.</span><span class="n">role_opening_itt</span><span class="p">)</span><span class="o">.</span><span class="n">map</span><span class="p">({</span><span class="kc">True</span><span class="p">:</span> <span class="s1">'Yes'</span><span class="p">,</span> <span class="kc">False</span><span class="p">:</span> <span class="s1">'No'</span><span class="p">})</span>
 <span class="n">preview</span><span class="p">[</span><span class="s1">'Negotiation active'</span><span class="p">]</span> <span class="o">=</span> <span class="n">preview</span><span class="o">.</span><span class="n">trial</span><span class="o">.</span><span class="n">map</span><span class="p">(</span><span class="n">checks_by_group</span><span class="o">.</span><span class="n">negotiation_active</span><span class="p">)</span><span class="o">.</span><span class="n">map</span><span class="p">({</span><span class="kc">True</span><span class="p">:</span> <span class="s1">'Yes'</span><span class="p">,</span> <span class="kc">False</span><span class="p">:</span> <span class="s1">'No'</span><span class="p">})</span>
-<span class="n">show_table</span><span class="p">(</span><span class="n">preview</span><span class="o">.</span><span class="n">rename</span><span class="p">(</span><span class="n">columns</span><span class="o">=</span><span class="p">{</span><span class="s1">'trial'</span><span class="p">:</span> <span class="s1">'Group'</span><span class="p">,</span> <span class="s1">'condition'</span><span class="p">:</span> <span class="s1">'Condition'</span><span class="p">,</span>
-                                   <span class="s1">'role_materials_opened'</span><span class="p">:</span> <span class="s1">'Members who opened materials'</span><span class="p">,</span>
-                                   <span class="s1">'negotiating_members'</span><span class="p">:</span> <span class="s1">'Members who took part'</span><span class="p">}))</span>
+<span class="n">preview</span> <span class="o">=</span> <span class="n">preview</span><span class="o">.</span><span class="n">rename</span><span class="p">(</span><span class="n">columns</span><span class="o">=</span><span class="p">{</span><span class="s1">'trial'</span><span class="p">:</span> <span class="s1">'Group'</span><span class="p">,</span> <span class="s1">'condition'</span><span class="p">:</span> <span class="s1">'Condition'</span><span class="p">,</span>
+                                  <span class="s1">'role_materials_opened'</span><span class="p">:</span> <span class="s1">'Members who opened materials'</span><span class="p">,</span>
+                                  <span class="s1">'negotiating_members'</span><span class="p">:</span> <span class="s1">'Members who took part'</span><span class="p">})</span>
+<span class="n">show_preview</span><span class="p">(</span><span class="n">preview</span><span class="p">,</span> <span class="s1">'Group membership, offers, and which analysis each group enters'</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -8044,90 +8117,158 @@ a.anchor-link {
 <div class="jp-OutputArea-child">
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
 <style type="text/css">
-#T_8208c th {
+#T_cd29b th {
   background: #f4eff7;
   color: #32174f;
 }
-#T_8208c td {
+#T_cd29b td {
   border-bottom: 1px solid #e8e1ed;
 }
 </style>
-<table id="T_8208c">
+<table id="T_cd29b">
 <thead>
 <tr>
-<th class="col_heading level0 col0" id="T_8208c_level0_col0">Version</th>
-<th class="col_heading level0 col1" id="T_8208c_level0_col1">Groups in Empirica data</th>
-<th class="col_heading level0 col2" id="T_8208c_level0_col2">ITT</th>
-<th class="col_heading level0 col3" id="T_8208c_level0_col3">Negotiation active</th>
+<th class="col_heading level0 col0" id="T_cd29b_level0_col0">Version</th>
+<th class="col_heading level0 col1" id="T_cd29b_level0_col1">Groups in Empirica data</th>
+<th class="col_heading level0 col2" id="T_cd29b_level0_col2">ITT</th>
+<th class="col_heading level0 col3" id="T_cd29b_level0_col3">Negotiation active</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td class="data row0 col0" id="T_8208c_row0_col0">Low complexity</td>
-<td class="data row0 col1" id="T_8208c_row0_col1">825</td>
-<td class="data row0 col2" id="T_8208c_row0_col2">173</td>
-<td class="data row0 col3" id="T_8208c_row0_col3">136</td>
+<td class="data row0 col0" id="T_cd29b_row0_col0">Low complexity</td>
+<td class="data row0 col1" id="T_cd29b_row0_col1">825</td>
+<td class="data row0 col2" id="T_cd29b_row0_col2">173</td>
+<td class="data row0 col3" id="T_cd29b_row0_col3">136</td>
 </tr>
 <tr>
-<td class="data row1 col0" id="T_8208c_row1_col0">High complexity</td>
-<td class="data row1 col1" id="T_8208c_row1_col1">755</td>
-<td class="data row1 col2" id="T_8208c_row1_col2">168</td>
-<td class="data row1 col3" id="T_8208c_row1_col3">134</td>
+<td class="data row1 col0" id="T_cd29b_row1_col0">High complexity</td>
+<td class="data row1 col1" id="T_cd29b_row1_col1">755</td>
+<td class="data row1 col2" id="T_cd29b_row1_col2">168</td>
+<td class="data row1 col3" id="T_cd29b_row1_col3">134</td>
 </tr>
 </tbody>
 </table>
 </div>
 </div>
 <div class="jp-OutputArea-child">
+<div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-OutputArea-output" data-mime-type="text/markdown" tabindex="0">
+<p><strong>Data Preview</strong> · Group membership, offers, and which analysis each group enters (first 5 and last 5 of 357 rows).</p>
+</div>
+</div>
+<div class="jp-OutputArea-child">
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
 <style type="text/css">
-#T_63b5e th {
+#T_2d4c9 th {
   background: #f4eff7;
   color: #32174f;
 }
-#T_63b5e td {
+#T_2d4c9 td {
   border-bottom: 1px solid #e8e1ed;
 }
 </style>
-<table id="T_63b5e">
+<table id="T_2d4c9">
 <thead>
 <tr>
-<th class="col_heading level0 col0" id="T_63b5e_level0_col0">Group</th>
-<th class="col_heading level0 col1" id="T_63b5e_level0_col1">Condition</th>
-<th class="col_heading level0 col2" id="T_63b5e_level0_col2">Members who opened materials</th>
-<th class="col_heading level0 col3" id="T_63b5e_level0_col3">Members who took part</th>
-<th class="col_heading level0 col4" id="T_63b5e_level0_col4">First two offers</th>
-<th class="col_heading level0 col5" id="T_63b5e_level0_col5">ITT</th>
-<th class="col_heading level0 col6" id="T_63b5e_level0_col6">Negotiation active</th>
+<th class="col_heading level0 col0" id="T_2d4c9_level0_col0">Group</th>
+<th class="col_heading level0 col1" id="T_2d4c9_level0_col1">Condition</th>
+<th class="col_heading level0 col2" id="T_2d4c9_level0_col2">Members who opened materials</th>
+<th class="col_heading level0 col3" id="T_2d4c9_level0_col3">Members who took part</th>
+<th class="col_heading level0 col4" id="T_2d4c9_level0_col4">First two offers</th>
+<th class="col_heading level0 col5" id="T_2d4c9_level0_col5">ITT</th>
+<th class="col_heading level0 col6" id="T_2d4c9_level0_col6">Negotiation active</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td class="data row0 col0" id="T_63b5e_row0_col0">T001</td>
-<td class="data row0 col1" id="T_63b5e_row0_col1">High complexity</td>
-<td class="data row0 col2" id="T_63b5e_row0_col2">3</td>
-<td class="data row0 col3" id="T_63b5e_row0_col3">3</td>
-<td class="data row0 col4" id="T_63b5e_row0_col4">111000000, 000011000</td>
-<td class="data row0 col5" id="T_63b5e_row0_col5">Yes</td>
-<td class="data row0 col6" id="T_63b5e_row0_col6">Yes</td>
+<td class="data row0 col0" id="T_2d4c9_row0_col0">T001</td>
+<td class="data row0 col1" id="T_2d4c9_row0_col1">High complexity</td>
+<td class="data row0 col2" id="T_2d4c9_row0_col2">3</td>
+<td class="data row0 col3" id="T_2d4c9_row0_col3">3</td>
+<td class="data row0 col4" id="T_2d4c9_row0_col4">111000000, 000011000</td>
+<td class="data row0 col5" id="T_2d4c9_row0_col5">Yes</td>
+<td class="data row0 col6" id="T_2d4c9_row0_col6">Yes</td>
 </tr>
 <tr>
-<td class="data row1 col0" id="T_63b5e_row1_col0">T002</td>
-<td class="data row1 col1" id="T_63b5e_row1_col1">High complexity</td>
-<td class="data row1 col2" id="T_63b5e_row1_col2">3</td>
-<td class="data row1 col3" id="T_63b5e_row1_col3">3</td>
-<td class="data row1 col4" id="T_63b5e_row1_col4">000000111, 000111111</td>
-<td class="data row1 col5" id="T_63b5e_row1_col5">Yes</td>
-<td class="data row1 col6" id="T_63b5e_row1_col6">Yes</td>
+<td class="data row1 col0" id="T_2d4c9_row1_col0">T002</td>
+<td class="data row1 col1" id="T_2d4c9_row1_col1">High complexity</td>
+<td class="data row1 col2" id="T_2d4c9_row1_col2">3</td>
+<td class="data row1 col3" id="T_2d4c9_row1_col3">3</td>
+<td class="data row1 col4" id="T_2d4c9_row1_col4">000000111, 000111111</td>
+<td class="data row1 col5" id="T_2d4c9_row1_col5">Yes</td>
+<td class="data row1 col6" id="T_2d4c9_row1_col6">Yes</td>
 </tr>
 <tr>
-<td class="data row2 col0" id="T_63b5e_row2_col0">T003</td>
-<td class="data row2 col1" id="T_63b5e_row2_col1">Low complexity</td>
-<td class="data row2 col2" id="T_63b5e_row2_col2">3</td>
-<td class="data row2 col3" id="T_63b5e_row2_col3">3</td>
-<td class="data row2 col4" id="T_63b5e_row2_col4">000000111, 001001111</td>
-<td class="data row2 col5" id="T_63b5e_row2_col5">Yes</td>
-<td class="data row2 col6" id="T_63b5e_row2_col6">Yes</td>
+<td class="data row2 col0" id="T_2d4c9_row2_col0">T003</td>
+<td class="data row2 col1" id="T_2d4c9_row2_col1">Low complexity</td>
+<td class="data row2 col2" id="T_2d4c9_row2_col2">3</td>
+<td class="data row2 col3" id="T_2d4c9_row2_col3">3</td>
+<td class="data row2 col4" id="T_2d4c9_row2_col4">000000111, 001001111</td>
+<td class="data row2 col5" id="T_2d4c9_row2_col5">Yes</td>
+<td class="data row2 col6" id="T_2d4c9_row2_col6">Yes</td>
+</tr>
+<tr>
+<td class="data row3 col0" id="T_2d4c9_row3_col0">T004</td>
+<td class="data row3 col1" id="T_2d4c9_row3_col1">High complexity</td>
+<td class="data row3 col2" id="T_2d4c9_row3_col2">3</td>
+<td class="data row3 col3" id="T_2d4c9_row3_col3">3</td>
+<td class="data row3 col4" id="T_2d4c9_row3_col4">010101000, 000101011</td>
+<td class="data row3 col5" id="T_2d4c9_row3_col5">Yes</td>
+<td class="data row3 col6" id="T_2d4c9_row3_col6">Yes</td>
+</tr>
+<tr>
+<td class="data row4 col0" id="T_2d4c9_row4_col0">T005</td>
+<td class="data row4 col1" id="T_2d4c9_row4_col1">Low complexity</td>
+<td class="data row4 col2" id="T_2d4c9_row4_col2">3</td>
+<td class="data row4 col3" id="T_2d4c9_row4_col3">3</td>
+<td class="data row4 col4" id="T_2d4c9_row4_col4">000111000, 111000000</td>
+<td class="data row4 col5" id="T_2d4c9_row4_col5">Yes</td>
+<td class="data row4 col6" id="T_2d4c9_row4_col6">Yes</td>
+</tr>
+<tr>
+<td class="data row5 col0" id="T_2d4c9_row5_col0">T353</td>
+<td class="data row5 col1" id="T_2d4c9_row5_col1">Low complexity</td>
+<td class="data row5 col2" id="T_2d4c9_row5_col2">3</td>
+<td class="data row5 col3" id="T_2d4c9_row5_col3">0</td>
+<td class="data row5 col4" id="T_2d4c9_row5_col4">—</td>
+<td class="data row5 col5" id="T_2d4c9_row5_col5">No</td>
+<td class="data row5 col6" id="T_2d4c9_row5_col6">No</td>
+</tr>
+<tr>
+<td class="data row6 col0" id="T_2d4c9_row6_col0">T354</td>
+<td class="data row6 col1" id="T_2d4c9_row6_col1">Low complexity</td>
+<td class="data row6 col2" id="T_2d4c9_row6_col2">3</td>
+<td class="data row6 col3" id="T_2d4c9_row6_col3">3</td>
+<td class="data row6 col4" id="T_2d4c9_row6_col4">101011111, 101101111</td>
+<td class="data row6 col5" id="T_2d4c9_row6_col5">Yes</td>
+<td class="data row6 col6" id="T_2d4c9_row6_col6">Yes</td>
+</tr>
+<tr>
+<td class="data row7 col0" id="T_2d4c9_row7_col0">T355</td>
+<td class="data row7 col1" id="T_2d4c9_row7_col1">Low complexity</td>
+<td class="data row7 col2" id="T_2d4c9_row7_col2">3</td>
+<td class="data row7 col3" id="T_2d4c9_row7_col3">3</td>
+<td class="data row7 col4" id="T_2d4c9_row7_col4">111011010, 101010111</td>
+<td class="data row7 col5" id="T_2d4c9_row7_col5">Yes</td>
+<td class="data row7 col6" id="T_2d4c9_row7_col6">Yes</td>
+</tr>
+<tr>
+<td class="data row8 col0" id="T_2d4c9_row8_col0">T356</td>
+<td class="data row8 col1" id="T_2d4c9_row8_col1">High complexity</td>
+<td class="data row8 col2" id="T_2d4c9_row8_col2">3</td>
+<td class="data row8 col3" id="T_2d4c9_row8_col3">3</td>
+<td class="data row8 col4" id="T_2d4c9_row8_col4">001111111, 010111000</td>
+<td class="data row8 col5" id="T_2d4c9_row8_col5">Yes</td>
+<td class="data row8 col6" id="T_2d4c9_row8_col6">Yes</td>
+</tr>
+<tr>
+<td class="data row9 col0" id="T_2d4c9_row9_col0">T357</td>
+<td class="data row9 col1" id="T_2d4c9_row9_col1">Low complexity</td>
+<td class="data row9 col2" id="T_2d4c9_row9_col2">3</td>
+<td class="data row9 col3" id="T_2d4c9_row9_col3">3</td>
+<td class="data row9 col4" id="T_2d4c9_row9_col4">000111000, 000011010</td>
+<td class="data row9 col5" id="T_2d4c9_row9_col5">Yes</td>
+<td class="data row9 col6" id="T_2d4c9_row9_col6">Yes</td>
 </tr>
 </tbody>
 </table>
@@ -8142,12 +8283,41 @@ a.anchor-link {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p><a id="review"></a></p>
-<h2 id="2.3.-Work-out-what-happened-in-each-group">2.3. Work out what happened in each group<a class="anchor-link" href="#2.3.-Work-out-what-happened-in-each-group">¶</a></h2><h3 id="2.3.1.-Check-whether-the-group-found-the-bargaining-zone-and-reached-agreement">2.3.1. Check whether the group found the bargaining zone and reached agreement<a class="anchor-link" href="#2.3.1.-Check-whether-the-group-found-the-bargaining-zone-and-reached-agreement">¶</a></h3><p>The code below takes the offers saved in Section 2.2. For each offer, it looks up the points in the group’s assigned payoff table and adds them across the nine issues for each participant. It then checks those totals and the saved votes to give each group two outcomes.</p>
-<ul>
-<li><strong>Bargaining zone discovery.</strong> A group has discovered the bargaining zone if it submitted at least one offer that gave all three participants more than zero points. We give it a <code>1</code> if it did and a <code>0</code> if it did not.</li>
-<li><strong>Agreement.</strong> A group has reached agreement if Empirica saved a finalized agreement, or if the saved votes confirm that all three participants accepted the same mutually beneficial terms by the deadline with no saved rejection or decision to keep negotiating. We give it a <code>1</code> if it reached agreement and a <code>0</code> otherwise.</li>
-</ul>
-<p>We apply the same vote checks in both conditions. If the votes confirm that the group submitted an offer that is missing from the final offer list, we also use that offer when checking whether the group found the bargaining zone. The block saves the information needed to score the outcomes in <code>data/processed/trials.csv</code>. It reads that file back and displays the two <code>1</code> or <code>0</code> values for real examples from the ITT analysis. In Part 3, we average the <code>1</code>s and <code>0</code>s within each condition to calculate the two rates.</p>
+<h2 id="2.3.-Work-out-what-happened-in-each-group">2.3. Work out what happened in each group<a class="anchor-link" href="#2.3.-Work-out-what-happened-in-each-group">¶</a></h2><h3 id="2.3.1.-Check-the-votes-for-agreement">2.3.1. Check the votes for agreement<a class="anchor-link" href="#2.3.1.-Check-the-votes-for-agreement">¶</a></h3><p>We count a group as reaching agreement when both of these things happened.</p>
+<ol>
+<li>All three participants accepted the same offer, and it had been proposed while their negotiation was open.</li>
+<li>The offer gave every participant more than zero points.</li>
+</ol>
+<p>The code checks when each offer was made and looks up the points in the payoff table the group used. It then gives the vote check only the group ID, the offer, the number of acceptances, and the results of those two checks. We use the offer history and the de-identified vote events in <code>vote_timing_evidence.json</code> and <code>agreement_review_evidence.json</code>. The vote check sets agreement to <code>1</code> when both criteria are met and <code>0</code> otherwise. We compare with Empirica’s saved result after making that decision.</p>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=ccfa7ee4">
+<details class="jp-CodePreview"><summary>Show code</summary><div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">scripts.vote_audit</span><span class="w"> </span><span class="kn">import</span> <span class="n">app_decisions</span><span class="p">,</span> <span class="n">score_votes</span><span class="p">,</span> <span class="n">vote_inputs</span>
+
+<span class="n">timing</span> <span class="o">=</span> <span class="n">read_json</span><span class="p">(</span><span class="n">root</span> <span class="o">/</span> <span class="s1">'data/vote_timing_evidence.json'</span><span class="p">)[</span><span class="s1">'groups'</span><span class="p">]</span>
+<span class="n">assignments</span> <span class="o">=</span> <span class="n">group_data</span><span class="o">.</span><span class="n">set_index</span><span class="p">(</span><span class="s1">'trial'</span><span class="p">)</span><span class="o">.</span><span class="n">condition</span><span class="o">.</span><span class="n">to_dict</span><span class="p">()</span>
+<span class="n">evidence_for_votes</span> <span class="o">=</span> <span class="n">vote_inputs</span><span class="p">(</span><span class="n">app</span><span class="p">,</span> <span class="n">assignments</span><span class="p">,</span> <span class="n">spaces</span><span class="p">,</span> <span class="n">points</span><span class="p">[</span><span class="s1">'issues'</span><span class="p">],</span> <span class="n">timing</span><span class="p">,</span> <span class="n">vote_cases</span><span class="p">,</span> <span class="n">evidence</span><span class="p">)</span>
+<span class="n">vote_decisions</span> <span class="o">=</span> <span class="n">score_votes</span><span class="p">(</span><span class="n">evidence_for_votes</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div></details>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=1e057b0d">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h3 id="2.3.2.-Compare-the-vote-check-with-Empirica-and-save-the-outcomes">2.3.2. Compare the vote check with Empirica and save the outcomes<a class="anchor-link" href="#2.3.2.-Compare-the-vote-check-with-Empirica-and-save-the-outcomes">¶</a></h3><p>We use the votes to decide whether a group reached agreement. A technical problem can prevent Empirica from saving an agreement after everyone has accepted. We compare the decision from the votes with the result Empirica saved, using the same groups for both rates. We found discrepancies in both the low- and high-complexity conditions.</p>
+<p>The code below also checks whether a group discovered the bargaining zone. A group gets a <code>1</code> if it submitted an offer that gave everyone more than zero points and a <code>0</code> otherwise. If saved votes confirm that the group proposed an offer missing from the final offer list, we check that offer too. The code saves both outcomes for Part 3. The data preview shows whether each group enters the ITT or negotiation-active analysis.</p>
 </div>
 </div>
 </div>
@@ -8163,21 +8333,54 @@ a.anchor-link {
 <span class="n">scored_csv</span> <span class="o">=</span> <span class="n">processed</span> <span class="o">/</span> <span class="s1">'trials.csv'</span>
 <span class="n">vote_check_csv</span> <span class="o">=</span> <span class="n">output</span> <span class="o">/</span> <span class="s1">'agreement_review.csv'</span>
 <span class="n">score_trials</span><span class="p">(</span><span class="n">group_csv</span><span class="p">,</span> <span class="n">points_file</span><span class="p">,</span> <span class="n">scored_csv</span><span class="p">,</span> <span class="n">processed</span> <span class="o">/</span> <span class="s1">'joint_payoffs.csv'</span><span class="p">,</span>
-             <span class="n">processed</span> <span class="o">/</span> <span class="s1">'geometry.csv'</span><span class="p">,</span> <span class="n">review_evidence</span><span class="o">=</span><span class="n">votes_file</span><span class="p">,</span> <span class="n">output_review</span><span class="o">=</span><span class="n">vote_check_csv</span><span class="p">)</span>
+             <span class="n">processed</span> <span class="o">/</span> <span class="s1">'geometry.csv'</span><span class="p">,</span> <span class="n">review_evidence</span><span class="o">=</span><span class="n">votes_file</span><span class="p">,</span> <span class="n">output_review</span><span class="o">=</span><span class="n">vote_check_csv</span><span class="p">,</span> <span class="n">vote_decisions</span><span class="o">=</span><span class="n">vote_decisions</span><span class="p">)</span>
 
 <span class="n">analysis_rows</span> <span class="o">=</span> <span class="n">group_outcomes</span><span class="p">(</span><span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="n">scored_csv</span><span class="p">))</span>
-<span class="n">itt_groups</span> <span class="o">=</span> <span class="n">group_checks</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">group_checks</span><span class="o">.</span><span class="n">role_opening_itt</span><span class="p">,</span> <span class="s1">'group'</span><span class="p">]</span>
-<span class="n">columns</span> <span class="o">=</span> <span class="p">{</span>
-    <span class="s1">'trial'</span><span class="p">:</span> <span class="s1">'Group'</span><span class="p">,</span> <span class="s1">'condition'</span><span class="p">:</span> <span class="s1">'Condition'</span><span class="p">,</span>
-    <span class="s1">'bargaining_zone_reached'</span><span class="p">:</span> <span class="s1">'Bargaining zone discovery'</span><span class="p">,</span> <span class="s1">'agreement'</span><span class="p">:</span> <span class="s1">'Agreement'</span><span class="p">,</span>
-<span class="p">}</span>
-<span class="n">preview</span> <span class="o">=</span> <span class="p">(</span><span class="n">analysis_rows</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">analysis_rows</span><span class="o">.</span><span class="n">trial</span><span class="o">.</span><span class="n">isin</span><span class="p">(</span><span class="n">itt_groups</span><span class="p">),</span> <span class="nb">list</span><span class="p">(</span><span class="n">columns</span><span class="p">)]</span>
-           <span class="o">.</span><span class="n">drop_duplicates</span><span class="p">([</span><span class="s1">'bargaining_zone_reached'</span><span class="p">,</span> <span class="s1">'agreement'</span><span class="p">])</span><span class="o">.</span><span class="n">rename</span><span class="p">(</span><span class="n">columns</span><span class="o">=</span><span class="n">columns</span><span class="p">))</span>
+<span class="n">sample_flags</span> <span class="o">=</span> <span class="p">(</span><span class="n">group_checks</span><span class="p">[[</span><span class="s1">'group'</span><span class="p">,</span> <span class="s1">'role_opening_itt'</span><span class="p">,</span> <span class="s1">'negotiation_active'</span><span class="p">]]</span>
+                <span class="o">.</span><span class="n">rename</span><span class="p">(</span><span class="n">columns</span><span class="o">=</span><span class="p">{</span><span class="s1">'group'</span><span class="p">:</span> <span class="s1">'trial'</span><span class="p">}))</span>
+<span class="n">audit</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">(</span><span class="n">vote_decisions</span><span class="p">)</span>
+<span class="n">app_outcomes</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">Series</span><span class="p">(</span><span class="n">app_decisions</span><span class="p">(</span><span class="n">app</span><span class="p">,</span> <span class="n">audit</span><span class="o">.</span><span class="n">trial</span><span class="p">))</span>
+<span class="n">audit</span> <span class="o">=</span> <span class="n">audit</span><span class="o">.</span><span class="n">assign</span><span class="p">(</span><span class="n">app_agreement</span><span class="o">=</span><span class="n">audit</span><span class="o">.</span><span class="n">trial</span><span class="o">.</span><span class="n">map</span><span class="p">(</span><span class="n">app_outcomes</span><span class="p">))</span><span class="o">.</span><span class="n">merge</span><span class="p">(</span><span class="n">sample_flags</span><span class="p">,</span> <span class="n">on</span><span class="o">=</span><span class="s1">'trial'</span><span class="p">,</span> <span class="n">validate</span><span class="o">=</span><span class="s1">'one_to_one'</span><span class="p">)</span>
+<span class="n">audit</span><span class="p">[</span><span class="s1">'discrepancy'</span><span class="p">]</span> <span class="o">=</span> <span class="n">audit</span><span class="o">.</span><span class="n">vote_agreement</span><span class="o">.</span><span class="n">ne</span><span class="p">(</span><span class="n">audit</span><span class="o">.</span><span class="n">app_agreement</span><span class="p">)</span>
+<span class="n">audit</span><span class="o">.</span><span class="n">to_csv</span><span class="p">(</span><span class="n">output</span> <span class="o">/</span> <span class="s1">'agreement_vote_checks.csv'</span><span class="p">,</span> <span class="n">index</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">lineterminator</span><span class="o">=</span><span class="s1">'</span><span class="se">\n</span><span class="s1">'</span><span class="p">)</span>
+
+<span class="n">rate_rows</span> <span class="o">=</span> <span class="p">[]</span>
+<span class="k">for</span> <span class="n">sample</span><span class="p">,</span> <span class="n">flag</span> <span class="ow">in</span> <span class="p">[(</span><span class="s1">'ITT'</span><span class="p">,</span> <span class="s1">'role_opening_itt'</span><span class="p">),</span> <span class="p">(</span><span class="s1">'Negotiation active'</span><span class="p">,</span> <span class="s1">'negotiation_active'</span><span class="p">)]:</span>
+    <span class="n">rows</span> <span class="o">=</span> <span class="n">audit</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">audit</span><span class="p">[</span><span class="n">flag</span><span class="p">]]</span>
+    <span class="n">n</span> <span class="o">=</span> <span class="nb">len</span><span class="p">(</span><span class="n">rows</span><span class="p">)</span>
+    <span class="n">votes</span><span class="p">,</span> <span class="n">app_count</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">rows</span><span class="o">.</span><span class="n">vote_agreement</span><span class="o">.</span><span class="n">sum</span><span class="p">()),</span> <span class="nb">int</span><span class="p">(</span><span class="n">rows</span><span class="o">.</span><span class="n">app_agreement</span><span class="o">.</span><span class="n">sum</span><span class="p">())</span>
+    <span class="n">rate_rows</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="nb">dict</span><span class="p">(</span><span class="n">sample</span><span class="o">=</span><span class="n">sample</span><span class="p">,</span> <span class="n">groups</span><span class="o">=</span><span class="n">n</span><span class="p">,</span> <span class="n">vote_agreements</span><span class="o">=</span><span class="n">votes</span><span class="p">,</span> <span class="n">app_agreements</span><span class="o">=</span><span class="n">app_count</span><span class="p">,</span>
+                          <span class="n">vote_minus_app_pp</span><span class="o">=</span><span class="mi">100</span> <span class="o">*</span> <span class="p">(</span><span class="n">votes</span> <span class="o">-</span> <span class="n">app_count</span><span class="p">)</span> <span class="o">/</span> <span class="n">n</span><span class="p">))</span>
+<span class="n">rate_comparison</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">(</span><span class="n">rate_rows</span><span class="p">)</span>
+<span class="n">rate_comparison</span><span class="o">.</span><span class="n">to_csv</span><span class="p">(</span><span class="n">output</span> <span class="o">/</span> <span class="s1">'agreement_vote_rate_comparison.csv'</span><span class="p">,</span> <span class="n">index</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">lineterminator</span><span class="o">=</span><span class="s1">'</span><span class="se">\n</span><span class="s1">'</span><span class="p">)</span>
+<span class="n">rate_table</span> <span class="o">=</span> <span class="n">rate_comparison</span><span class="p">[[</span><span class="s1">'sample'</span><span class="p">,</span> <span class="s1">'groups'</span><span class="p">,</span> <span class="s1">'vote_minus_app_pp'</span><span class="p">]]</span><span class="o">.</span><span class="n">copy</span><span class="p">()</span>
+<span class="k">for</span> <span class="n">key</span><span class="p">,</span> <span class="n">label</span> <span class="ow">in</span> <span class="p">[(</span><span class="s1">'vote_agreements'</span><span class="p">,</span> <span class="s1">'Supported by votes'</span><span class="p">),</span> <span class="p">(</span><span class="s1">'app_agreements'</span><span class="p">,</span> <span class="s1">'Saved by Empirica'</span><span class="p">)]:</span>
+    <span class="n">rate_table</span><span class="p">[</span><span class="n">label</span><span class="p">]</span> <span class="o">=</span> <span class="p">[</span><span class="sa">f</span><span class="s1">'</span><span class="si">{</span><span class="n">count</span><span class="si">}</span><span class="s1">/</span><span class="si">{</span><span class="n">n</span><span class="si">}</span><span class="s1"> (</span><span class="si">{</span><span class="n">count</span><span class="o">/</span><span class="n">n</span><span class="si">:</span><span class="s1">.1%</span><span class="si">}</span><span class="s1">)'</span>
+                         <span class="k">for</span> <span class="n">count</span><span class="p">,</span> <span class="n">n</span> <span class="ow">in</span> <span class="nb">zip</span><span class="p">(</span><span class="n">rate_comparison</span><span class="p">[</span><span class="n">key</span><span class="p">],</span> <span class="n">rate_comparison</span><span class="o">.</span><span class="n">groups</span><span class="p">)]</span>
+<span class="n">rate_table</span> <span class="o">=</span> <span class="n">rate_table</span><span class="o">.</span><span class="n">rename</span><span class="p">(</span><span class="n">columns</span><span class="o">=</span><span class="p">{</span><span class="s1">'sample'</span><span class="p">:</span> <span class="s1">'Groups'</span><span class="p">,</span> <span class="s1">'groups'</span><span class="p">:</span> <span class="s1">'Number of groups'</span><span class="p">,</span>
+                                       <span class="s1">'vote_minus_app_pp'</span><span class="p">:</span> <span class="s1">'Votes minus app (pp)'</span><span class="p">})</span>
+<span class="n">display</span><span class="p">(</span><span class="n">Markdown</span><span class="p">(</span><span class="s1">'**Overall agreement rates from the vote check and Empirica**'</span><span class="p">))</span>
+<span class="n">show_table</span><span class="p">(</span><span class="n">rate_table</span><span class="p">[[</span><span class="s1">'Groups'</span><span class="p">,</span> <span class="s1">'Number of groups'</span><span class="p">,</span> <span class="s1">'Supported by votes'</span><span class="p">,</span> <span class="s1">'Saved by Empirica'</span><span class="p">,</span>
+                      <span class="s1">'Votes minus app (pp)'</span><span class="p">]],</span> <span class="p">{</span><span class="s1">'Votes minus app (pp)'</span><span class="p">:</span> <span class="s1">'</span><span class="si">{:+.2f}</span><span class="s1">'</span><span class="p">})</span>
+
+<span class="n">display</span><span class="p">(</span><span class="n">Markdown</span><span class="p">(</span><span class="s1">'**Groups where the vote check and Empirica differ**'</span><span class="p">))</span>
+<span class="n">discrepancies</span> <span class="o">=</span> <span class="n">audit</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">audit</span><span class="o">.</span><span class="n">discrepancy</span><span class="p">,</span> <span class="p">[</span><span class="s1">'trial'</span><span class="p">,</span> <span class="s1">'vote_agreement'</span><span class="p">,</span> <span class="s1">'app_agreement'</span><span class="p">,</span>
+                                             <span class="s1">'seconds_after_close'</span><span class="p">,</span> <span class="s1">'vote_evidence'</span><span class="p">]]</span><span class="o">.</span><span class="n">copy</span><span class="p">()</span>
+<span class="n">discrepancies</span><span class="p">[[</span><span class="s1">'vote_agreement'</span><span class="p">,</span> <span class="s1">'app_agreement'</span><span class="p">]]</span> <span class="o">=</span> <span class="n">discrepancies</span><span class="p">[[</span><span class="s1">'vote_agreement'</span><span class="p">,</span> <span class="s1">'app_agreement'</span><span class="p">]]</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="nb">int</span><span class="p">)</span>
+<span class="n">show_table</span><span class="p">(</span><span class="n">discrepancies</span><span class="o">.</span><span class="n">set_axis</span><span class="p">([</span><span class="s1">'Group'</span><span class="p">,</span> <span class="s1">'Supported by votes'</span><span class="p">,</span> <span class="s1">'Saved by Empirica'</span><span class="p">,</span>
+                                 <span class="s1">'Seconds after session closed'</span><span class="p">,</span> <span class="s1">'Evidence'</span><span class="p">],</span> <span class="n">axis</span><span class="o">=</span><span class="mi">1</span><span class="p">),</span>
+           <span class="p">{</span><span class="s1">'Seconds after session closed'</span><span class="p">:</span> <span class="s1">'</span><span class="si">{:+.1f}</span><span class="s1">'</span><span class="p">})</span>
+
+<span class="n">columns</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'trial'</span><span class="p">:</span> <span class="s1">'Group'</span><span class="p">,</span> <span class="s1">'condition'</span><span class="p">:</span> <span class="s1">'Condition'</span><span class="p">,</span> <span class="s1">'role_opening_itt'</span><span class="p">:</span> <span class="s1">'ITT'</span><span class="p">,</span>
+           <span class="s1">'negotiation_active'</span><span class="p">:</span> <span class="s1">'Negotiation active'</span><span class="p">,</span> <span class="s1">'bargaining_zone_reached'</span><span class="p">:</span> <span class="s1">'Bargaining zone discovery'</span><span class="p">,</span>
+           <span class="s1">'agreement'</span><span class="p">:</span> <span class="s1">'Agreement'</span><span class="p">}</span>
+<span class="n">preview</span> <span class="o">=</span> <span class="n">analysis_rows</span><span class="o">.</span><span class="n">merge</span><span class="p">(</span><span class="n">sample_flags</span><span class="p">,</span> <span class="n">on</span><span class="o">=</span><span class="s1">'trial'</span><span class="p">,</span> <span class="n">validate</span><span class="o">=</span><span class="s1">'one_to_one'</span><span class="p">)[</span><span class="nb">list</span><span class="p">(</span><span class="n">columns</span><span class="p">)]</span><span class="o">.</span><span class="n">rename</span><span class="p">(</span><span class="n">columns</span><span class="o">=</span><span class="n">columns</span><span class="p">)</span>
 <span class="n">preview</span><span class="p">[</span><span class="s1">'Condition'</span><span class="p">]</span> <span class="o">=</span> <span class="n">preview</span><span class="o">.</span><span class="n">Condition</span><span class="o">.</span><span class="n">map</span><span class="p">(</span><span class="n">complexity_names</span><span class="p">)</span>
-<span class="n">outcomes</span> <span class="o">=</span> <span class="p">[</span><span class="s1">'Bargaining zone discovery'</span><span class="p">,</span> <span class="s1">'Agreement'</span><span class="p">]</span>
-<span class="n">preview</span><span class="p">[</span><span class="n">outcomes</span><span class="p">]</span> <span class="o">=</span> <span class="n">preview</span><span class="p">[</span><span class="n">outcomes</span><span class="p">]</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="nb">int</span><span class="p">)</span>
-<span class="n">show_table</span><span class="p">(</span><span class="n">preview</span><span class="o">.</span><span class="n">sort_values</span><span class="p">(</span><span class="n">outcomes</span><span class="p">))</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'Saved </span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">analysis_rows</span><span class="p">)</span><span class="si">:</span><span class="s1">,</span><span class="si">}</span><span class="s1"> group rows for analysis to </span><span class="si">{</span><span class="n">scored_csv</span><span class="o">.</span><span class="n">relative_to</span><span class="p">(</span><span class="n">root</span><span class="p">)</span><span class="o">.</span><span class="n">as_posix</span><span class="p">()</span><span class="si">}</span><span class="s1">.'</span><span class="p">)</span>
+<span class="k">for</span> <span class="n">label</span> <span class="ow">in</span> <span class="p">(</span><span class="s1">'ITT'</span><span class="p">,</span> <span class="s1">'Negotiation active'</span><span class="p">):</span>
+    <span class="n">preview</span><span class="p">[</span><span class="n">label</span><span class="p">]</span> <span class="o">=</span> <span class="n">preview</span><span class="p">[</span><span class="n">label</span><span class="p">]</span><span class="o">.</span><span class="n">map</span><span class="p">({</span><span class="kc">True</span><span class="p">:</span> <span class="s1">'Yes'</span><span class="p">,</span> <span class="kc">False</span><span class="p">:</span> <span class="s1">'No'</span><span class="p">})</span>
+<span class="k">for</span> <span class="n">label</span> <span class="ow">in</span> <span class="p">(</span><span class="s1">'Bargaining zone discovery'</span><span class="p">,</span> <span class="s1">'Agreement'</span><span class="p">):</span>
+    <span class="n">preview</span><span class="p">[</span><span class="n">label</span><span class="p">]</span> <span class="o">=</span> <span class="n">preview</span><span class="p">[</span><span class="n">label</span><span class="p">]</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="nb">int</span><span class="p">)</span>
+<span class="n">show_preview</span><span class="p">(</span><span class="n">preview</span><span class="p">,</span> <span class="s1">'Group outcomes used in the analysis and whether the group enters each sample'</span><span class="p">,</span> <span class="n">rows</span><span class="o">=</span><span class="mi">10</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -8188,53 +8391,345 @@ a.anchor-link {
 </div>
 <div class="jp-OutputArea jp-Cell-outputArea">
 <div class="jp-OutputArea-child">
+<div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-OutputArea-output" data-mime-type="text/markdown" tabindex="0">
+<p><strong>Overall agreement rates from the vote check and Empirica</strong></p>
+</div>
+</div>
+<div class="jp-OutputArea-child">
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
 <style type="text/css">
-#T_fe403 th {
+#T_81b0e th {
   background: #f4eff7;
   color: #32174f;
 }
-#T_fe403 td {
+#T_81b0e td {
   border-bottom: 1px solid #e8e1ed;
 }
 </style>
-<table id="T_fe403">
+<table id="T_81b0e">
 <thead>
 <tr>
-<th class="col_heading level0 col0" id="T_fe403_level0_col0">Group</th>
-<th class="col_heading level0 col1" id="T_fe403_level0_col1">Condition</th>
-<th class="col_heading level0 col2" id="T_fe403_level0_col2">Bargaining zone discovery</th>
-<th class="col_heading level0 col3" id="T_fe403_level0_col3">Agreement</th>
+<th class="col_heading level0 col0" id="T_81b0e_level0_col0">Groups</th>
+<th class="col_heading level0 col1" id="T_81b0e_level0_col1">Number of groups</th>
+<th class="col_heading level0 col2" id="T_81b0e_level0_col2">Supported by votes</th>
+<th class="col_heading level0 col3" id="T_81b0e_level0_col3">Saved by Empirica</th>
+<th class="col_heading level0 col4" id="T_81b0e_level0_col4">Votes minus app (pp)</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td class="data row0 col0" id="T_fe403_row0_col0">T003</td>
-<td class="data row0 col1" id="T_fe403_row0_col1">Low complexity</td>
-<td class="data row0 col2" id="T_fe403_row0_col2">0</td>
-<td class="data row0 col3" id="T_fe403_row0_col3">0</td>
+<td class="data row0 col0" id="T_81b0e_row0_col0">ITT</td>
+<td class="data row0 col1" id="T_81b0e_row0_col1">341</td>
+<td class="data row0 col2" id="T_81b0e_row0_col2">101/341 (29.6%)</td>
+<td class="data row0 col3" id="T_81b0e_row0_col3">96/341 (28.2%)</td>
+<td class="data row0 col4" id="T_81b0e_row0_col4">+1.47</td>
 </tr>
 <tr>
-<td class="data row1 col0" id="T_fe403_row1_col0">T040</td>
-<td class="data row1 col1" id="T_fe403_row1_col1">Low complexity</td>
-<td class="data row1 col2" id="T_fe403_row1_col2">1</td>
-<td class="data row1 col3" id="T_fe403_row1_col3">0</td>
-</tr>
-<tr>
-<td class="data row2 col0" id="T_fe403_row2_col0">T001</td>
-<td class="data row2 col1" id="T_fe403_row2_col1">High complexity</td>
-<td class="data row2 col2" id="T_fe403_row2_col2">1</td>
-<td class="data row2 col3" id="T_fe403_row2_col3">1</td>
+<td class="data row1 col0" id="T_81b0e_row1_col0">Negotiation active</td>
+<td class="data row1 col1" id="T_81b0e_row1_col1">270</td>
+<td class="data row1 col2" id="T_81b0e_row1_col2">101/270 (37.4%)</td>
+<td class="data row1 col3" id="T_81b0e_row1_col3">96/270 (35.6%)</td>
+<td class="data row1 col4" id="T_81b0e_row1_col4">+1.85</td>
 </tr>
 </tbody>
 </table>
 </div>
 </div>
 <div class="jp-OutputArea-child">
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>Saved 357 group rows for analysis to data/processed/trials.csv.
-</pre>
+<div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-OutputArea-output" data-mime-type="text/markdown" tabindex="0">
+<p><strong>Groups where the vote check and Empirica differ</strong></p>
 </div>
+</div>
+<div class="jp-OutputArea-child">
+<div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
+<style type="text/css">
+#T_b3852 th {
+  background: #f4eff7;
+  color: #32174f;
+}
+#T_b3852 td {
+  border-bottom: 1px solid #e8e1ed;
+}
+</style>
+<table id="T_b3852">
+<thead>
+<tr>
+<th class="col_heading level0 col0" id="T_b3852_level0_col0">Group</th>
+<th class="col_heading level0 col1" id="T_b3852_level0_col1">Supported by votes</th>
+<th class="col_heading level0 col2" id="T_b3852_level0_col2">Saved by Empirica</th>
+<th class="col_heading level0 col3" id="T_b3852_level0_col3">Seconds after session closed</th>
+<th class="col_heading level0 col4" id="T_b3852_level0_col4">Evidence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="data row0 col0" id="T_b3852_row0_col0">T239</td>
+<td class="data row0 col1" id="T_b3852_row0_col1">1</td>
+<td class="data row0 col2" id="T_b3852_row0_col2">0</td>
+<td class="data row0 col3" id="T_b3852_row0_col3">+5.2</td>
+<td class="data row0 col4" id="T_b3852_row0_col4">Offer made during negotiation, last acceptance saved after it closed</td>
+</tr>
+<tr>
+<td class="data row1 col0" id="T_b3852_row1_col0">T242</td>
+<td class="data row1 col1" id="T_b3852_row1_col1">1</td>
+<td class="data row1 col2" id="T_b3852_row1_col2">0</td>
+<td class="data row1 col3" id="T_b3852_row1_col3">—</td>
+<td class="data row1 col4" id="T_b3852_row1_col4">Vote history recovered an offer missing from the final list</td>
+</tr>
+<tr>
+<td class="data row2 col0" id="T_b3852_row2_col0">T255</td>
+<td class="data row2 col1" id="T_b3852_row2_col1">1</td>
+<td class="data row2 col2" id="T_b3852_row2_col2">0</td>
+<td class="data row2 col3" id="T_b3852_row2_col3">—</td>
+<td class="data row2 col4" id="T_b3852_row2_col4">Saved vote events</td>
+</tr>
+<tr>
+<td class="data row3 col0" id="T_b3852_row3_col0">T258</td>
+<td class="data row3 col1" id="T_b3852_row3_col1">1</td>
+<td class="data row3 col2" id="T_b3852_row3_col2">0</td>
+<td class="data row3 col3" id="T_b3852_row3_col3">—</td>
+<td class="data row3 col4" id="T_b3852_row3_col4">Votes on two offers with identical terms</td>
+</tr>
+<tr>
+<td class="data row4 col0" id="T_b3852_row4_col0">T268</td>
+<td class="data row4 col1" id="T_b3852_row4_col1">1</td>
+<td class="data row4 col2" id="T_b3852_row4_col2">0</td>
+<td class="data row4 col3" id="T_b3852_row4_col3">+6.3</td>
+<td class="data row4 col4" id="T_b3852_row4_col4">Offer made during negotiation, last acceptance saved after it closed</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="jp-OutputArea-child">
+<div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-OutputArea-output" data-mime-type="text/markdown" tabindex="0">
+<p><strong>Data Preview</strong> · Group outcomes used in the analysis and whether the group enters each sample (first 10 and last 10 of 357 rows).</p>
+</div>
+</div>
+<div class="jp-OutputArea-child">
+<div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
+<style type="text/css">
+#T_f9ec6 th {
+  background: #f4eff7;
+  color: #32174f;
+}
+#T_f9ec6 td {
+  border-bottom: 1px solid #e8e1ed;
+}
+</style>
+<table id="T_f9ec6">
+<thead>
+<tr>
+<th class="col_heading level0 col0" id="T_f9ec6_level0_col0">Group</th>
+<th class="col_heading level0 col1" id="T_f9ec6_level0_col1">Condition</th>
+<th class="col_heading level0 col2" id="T_f9ec6_level0_col2">ITT</th>
+<th class="col_heading level0 col3" id="T_f9ec6_level0_col3">Negotiation active</th>
+<th class="col_heading level0 col4" id="T_f9ec6_level0_col4">Bargaining zone discovery</th>
+<th class="col_heading level0 col5" id="T_f9ec6_level0_col5">Agreement</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="data row0 col0" id="T_f9ec6_row0_col0">T001</td>
+<td class="data row0 col1" id="T_f9ec6_row0_col1">High complexity</td>
+<td class="data row0 col2" id="T_f9ec6_row0_col2">Yes</td>
+<td class="data row0 col3" id="T_f9ec6_row0_col3">Yes</td>
+<td class="data row0 col4" id="T_f9ec6_row0_col4">1</td>
+<td class="data row0 col5" id="T_f9ec6_row0_col5">1</td>
+</tr>
+<tr>
+<td class="data row1 col0" id="T_f9ec6_row1_col0">T002</td>
+<td class="data row1 col1" id="T_f9ec6_row1_col1">High complexity</td>
+<td class="data row1 col2" id="T_f9ec6_row1_col2">Yes</td>
+<td class="data row1 col3" id="T_f9ec6_row1_col3">Yes</td>
+<td class="data row1 col4" id="T_f9ec6_row1_col4">1</td>
+<td class="data row1 col5" id="T_f9ec6_row1_col5">1</td>
+</tr>
+<tr>
+<td class="data row2 col0" id="T_f9ec6_row2_col0">T003</td>
+<td class="data row2 col1" id="T_f9ec6_row2_col1">Low complexity</td>
+<td class="data row2 col2" id="T_f9ec6_row2_col2">Yes</td>
+<td class="data row2 col3" id="T_f9ec6_row2_col3">Yes</td>
+<td class="data row2 col4" id="T_f9ec6_row2_col4">0</td>
+<td class="data row2 col5" id="T_f9ec6_row2_col5">0</td>
+</tr>
+<tr>
+<td class="data row3 col0" id="T_f9ec6_row3_col0">T004</td>
+<td class="data row3 col1" id="T_f9ec6_row3_col1">High complexity</td>
+<td class="data row3 col2" id="T_f9ec6_row3_col2">Yes</td>
+<td class="data row3 col3" id="T_f9ec6_row3_col3">Yes</td>
+<td class="data row3 col4" id="T_f9ec6_row3_col4">1</td>
+<td class="data row3 col5" id="T_f9ec6_row3_col5">1</td>
+</tr>
+<tr>
+<td class="data row4 col0" id="T_f9ec6_row4_col0">T005</td>
+<td class="data row4 col1" id="T_f9ec6_row4_col1">Low complexity</td>
+<td class="data row4 col2" id="T_f9ec6_row4_col2">Yes</td>
+<td class="data row4 col3" id="T_f9ec6_row4_col3">Yes</td>
+<td class="data row4 col4" id="T_f9ec6_row4_col4">1</td>
+<td class="data row4 col5" id="T_f9ec6_row4_col5">1</td>
+</tr>
+<tr>
+<td class="data row5 col0" id="T_f9ec6_row5_col0">T006</td>
+<td class="data row5 col1" id="T_f9ec6_row5_col1">High complexity</td>
+<td class="data row5 col2" id="T_f9ec6_row5_col2">Yes</td>
+<td class="data row5 col3" id="T_f9ec6_row5_col3">Yes</td>
+<td class="data row5 col4" id="T_f9ec6_row5_col4">0</td>
+<td class="data row5 col5" id="T_f9ec6_row5_col5">0</td>
+</tr>
+<tr>
+<td class="data row6 col0" id="T_f9ec6_row6_col0">T007</td>
+<td class="data row6 col1" id="T_f9ec6_row6_col1">Low complexity</td>
+<td class="data row6 col2" id="T_f9ec6_row6_col2">Yes</td>
+<td class="data row6 col3" id="T_f9ec6_row6_col3">Yes</td>
+<td class="data row6 col4" id="T_f9ec6_row6_col4">0</td>
+<td class="data row6 col5" id="T_f9ec6_row6_col5">0</td>
+</tr>
+<tr>
+<td class="data row7 col0" id="T_f9ec6_row7_col0">T008</td>
+<td class="data row7 col1" id="T_f9ec6_row7_col1">High complexity</td>
+<td class="data row7 col2" id="T_f9ec6_row7_col2">Yes</td>
+<td class="data row7 col3" id="T_f9ec6_row7_col3">Yes</td>
+<td class="data row7 col4" id="T_f9ec6_row7_col4">1</td>
+<td class="data row7 col5" id="T_f9ec6_row7_col5">1</td>
+</tr>
+<tr>
+<td class="data row8 col0" id="T_f9ec6_row8_col0">T009</td>
+<td class="data row8 col1" id="T_f9ec6_row8_col1">Low complexity</td>
+<td class="data row8 col2" id="T_f9ec6_row8_col2">Yes</td>
+<td class="data row8 col3" id="T_f9ec6_row8_col3">Yes</td>
+<td class="data row8 col4" id="T_f9ec6_row8_col4">0</td>
+<td class="data row8 col5" id="T_f9ec6_row8_col5">0</td>
+</tr>
+<tr>
+<td class="data row9 col0" id="T_f9ec6_row9_col0">T010</td>
+<td class="data row9 col1" id="T_f9ec6_row9_col1">High complexity</td>
+<td class="data row9 col2" id="T_f9ec6_row9_col2">Yes</td>
+<td class="data row9 col3" id="T_f9ec6_row9_col3">Yes</td>
+<td class="data row9 col4" id="T_f9ec6_row9_col4">1</td>
+<td class="data row9 col5" id="T_f9ec6_row9_col5">1</td>
+</tr>
+<tr>
+<td class="data row10 col0" id="T_f9ec6_row10_col0">T348</td>
+<td class="data row10 col1" id="T_f9ec6_row10_col1">Low complexity</td>
+<td class="data row10 col2" id="T_f9ec6_row10_col2">Yes</td>
+<td class="data row10 col3" id="T_f9ec6_row10_col3">Yes</td>
+<td class="data row10 col4" id="T_f9ec6_row10_col4">1</td>
+<td class="data row10 col5" id="T_f9ec6_row10_col5">0</td>
+</tr>
+<tr>
+<td class="data row11 col0" id="T_f9ec6_row11_col0">T349</td>
+<td class="data row11 col1" id="T_f9ec6_row11_col1">High complexity</td>
+<td class="data row11 col2" id="T_f9ec6_row11_col2">Yes</td>
+<td class="data row11 col3" id="T_f9ec6_row11_col3">No</td>
+<td class="data row11 col4" id="T_f9ec6_row11_col4">0</td>
+<td class="data row11 col5" id="T_f9ec6_row11_col5">0</td>
+</tr>
+<tr>
+<td class="data row12 col0" id="T_f9ec6_row12_col0">T350</td>
+<td class="data row12 col1" id="T_f9ec6_row12_col1">High complexity</td>
+<td class="data row12 col2" id="T_f9ec6_row12_col2">Yes</td>
+<td class="data row12 col3" id="T_f9ec6_row12_col3">Yes</td>
+<td class="data row12 col4" id="T_f9ec6_row12_col4">0</td>
+<td class="data row12 col5" id="T_f9ec6_row12_col5">0</td>
+</tr>
+<tr>
+<td class="data row13 col0" id="T_f9ec6_row13_col0">T351</td>
+<td class="data row13 col1" id="T_f9ec6_row13_col1">Low complexity</td>
+<td class="data row13 col2" id="T_f9ec6_row13_col2">Yes</td>
+<td class="data row13 col3" id="T_f9ec6_row13_col3">No</td>
+<td class="data row13 col4" id="T_f9ec6_row13_col4">0</td>
+<td class="data row13 col5" id="T_f9ec6_row13_col5">0</td>
+</tr>
+<tr>
+<td class="data row14 col0" id="T_f9ec6_row14_col0">T352</td>
+<td class="data row14 col1" id="T_f9ec6_row14_col1">Low complexity</td>
+<td class="data row14 col2" id="T_f9ec6_row14_col2">Yes</td>
+<td class="data row14 col3" id="T_f9ec6_row14_col3">Yes</td>
+<td class="data row14 col4" id="T_f9ec6_row14_col4">1</td>
+<td class="data row14 col5" id="T_f9ec6_row14_col5">1</td>
+</tr>
+<tr>
+<td class="data row15 col0" id="T_f9ec6_row15_col0">T353</td>
+<td class="data row15 col1" id="T_f9ec6_row15_col1">Low complexity</td>
+<td class="data row15 col2" id="T_f9ec6_row15_col2">No</td>
+<td class="data row15 col3" id="T_f9ec6_row15_col3">No</td>
+<td class="data row15 col4" id="T_f9ec6_row15_col4">0</td>
+<td class="data row15 col5" id="T_f9ec6_row15_col5">0</td>
+</tr>
+<tr>
+<td class="data row16 col0" id="T_f9ec6_row16_col0">T354</td>
+<td class="data row16 col1" id="T_f9ec6_row16_col1">Low complexity</td>
+<td class="data row16 col2" id="T_f9ec6_row16_col2">Yes</td>
+<td class="data row16 col3" id="T_f9ec6_row16_col3">Yes</td>
+<td class="data row16 col4" id="T_f9ec6_row16_col4">1</td>
+<td class="data row16 col5" id="T_f9ec6_row16_col5">0</td>
+</tr>
+<tr>
+<td class="data row17 col0" id="T_f9ec6_row17_col0">T355</td>
+<td class="data row17 col1" id="T_f9ec6_row17_col1">Low complexity</td>
+<td class="data row17 col2" id="T_f9ec6_row17_col2">Yes</td>
+<td class="data row17 col3" id="T_f9ec6_row17_col3">Yes</td>
+<td class="data row17 col4" id="T_f9ec6_row17_col4">1</td>
+<td class="data row17 col5" id="T_f9ec6_row17_col5">1</td>
+</tr>
+<tr>
+<td class="data row18 col0" id="T_f9ec6_row18_col0">T356</td>
+<td class="data row18 col1" id="T_f9ec6_row18_col1">High complexity</td>
+<td class="data row18 col2" id="T_f9ec6_row18_col2">Yes</td>
+<td class="data row18 col3" id="T_f9ec6_row18_col3">Yes</td>
+<td class="data row18 col4" id="T_f9ec6_row18_col4">1</td>
+<td class="data row18 col5" id="T_f9ec6_row18_col5">1</td>
+</tr>
+<tr>
+<td class="data row19 col0" id="T_f9ec6_row19_col0">T357</td>
+<td class="data row19 col1" id="T_f9ec6_row19_col1">Low complexity</td>
+<td class="data row19 col2" id="T_f9ec6_row19_col2">Yes</td>
+<td class="data row19 col3" id="T_f9ec6_row19_col3">Yes</td>
+<td class="data row19 col4" id="T_f9ec6_row19_col4">0</td>
+<td class="data row19 col5" id="T_f9ec6_row19_col5">0</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=da1814ed">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h3 id="2.3.3.-Read-the-participant-reports">2.3.3. Read the participant reports<a class="anchor-link" href="#2.3.3.-Read-the-participant-reports">¶</a></h3><p>We checked the offer and vote histories for the discrepancies above. Participant reports are available for three of the cases. The messages below are quoted verbatim, with Prolific IDs masked. The decision and evidence for each group are saved in <code>outputs/agreement_vote_checks.csv</code>.</p>
+<details>
+<summary><strong>Group T242 · Participant report</strong></summary>
+<p>Reporting participant <code>S01469</code>, masked Prolific ID <code>6af0****************f284</code>. Groupmates <code>S00922</code>, <code>S01012</code>.</p>
+<p><strong>26 November 2026, 20:45 UK time (time in the saved case log)</strong></p>
+<blockquote>
+<p>My microphone worked in testing but did not work in the actual thing. It also popped up saying that we met an agreement 3/3 and that I'd be getting 10.02? Before going over to a page saying I got no reward. It would not let me submut that as a response and only let me skip at the end.</p>
+</blockquote>
+</details>
+<details>
+<summary><strong>Group T255 · Participant report</strong></summary>
+<p>Reporting participant <code>S00890</code>, masked Prolific ID <code>6ac7****************a6c0</code>. Groupmates <code>S00141</code>, <code>S01342</code>.</p>
+<p><strong>27 November 2026, after 14:36 UK time (the archive gives the payment time preceding the message)</strong></p>
+<blockquote>
+<p>We completed it , the issue came during the submission page, i think thats good.</p>
+</blockquote>
+</details>
+<details>
+<summary><strong>Group T258 · Participant report</strong></summary>
+<p>Reporting participant <code>S01683</code>, masked Prolific ID <code>6aeb****************7765</code>. Groupmates <code>S01015</code>, <code>S01539</code>.</p>
+<p><strong>24 November 2026, 19:12 UK time</strong></p>
+<blockquote>
+<p>The screen has just gone blank, I was midway through the first proposal vote</p>
+</blockquote>
+<p><strong>24 November 2026, 19:41 UK time</strong></p>
+<blockquote>
+<p>Hi, I did the study and was on it for about an hour, there kept being glitches were the screen went fully blank for about 4 minutes at a time. At the end we did verbally come to an agreement and 2 of us had put in the proposal but it wasn't showing for us all to vote. Then the screen went blank and there was no ending - I just want to check that my participation has been recorded. I do still have the screen open now in case something comes up</p>
+</blockquote>
+</details>
 </div>
 </div>
 </div>
@@ -8326,59 +8821,59 @@ a.anchor-link {
 <div class="jp-OutputArea-child">
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
 <style type="text/css">
-#T_2c16e_row0_col0, #T_2c16e_row0_col1, #T_2c16e_row0_col2, #T_2c16e_row0_col3, #T_2c16e_row0_col4, #T_2c16e_row0_col5, #T_2c16e_row0_col6 {
+#T_33be8_row0_col0, #T_33be8_row0_col1, #T_33be8_row0_col2, #T_33be8_row0_col3, #T_33be8_row0_col4, #T_33be8_row0_col5, #T_33be8_row0_col6 {
   background-color: #f0e9f6;
   font-weight: bold;
 }
 </style>
-<table id="T_2c16e">
+<table id="T_33be8">
 <thead>
 <tr>
-<th class="col_heading level0 col0" id="T_2c16e_level0_col0">Groups</th>
-<th class="col_heading level0 col1" id="T_2c16e_level0_col1">Outcome</th>
-<th class="col_heading level0 col2" id="T_2c16e_level0_col2">Low complexity</th>
-<th class="col_heading level0 col3" id="T_2c16e_level0_col3">High complexity</th>
-<th class="col_heading level0 col4" id="T_2c16e_level0_col4">Difference (pp)</th>
-<th class="col_heading level0 col5" id="T_2c16e_level0_col5">95% CI (pp)</th>
-<th class="col_heading level0 col6" id="T_2c16e_level0_col6">p</th>
+<th class="col_heading level0 col0" id="T_33be8_level0_col0">Groups</th>
+<th class="col_heading level0 col1" id="T_33be8_level0_col1">Outcome</th>
+<th class="col_heading level0 col2" id="T_33be8_level0_col2">Low complexity</th>
+<th class="col_heading level0 col3" id="T_33be8_level0_col3">High complexity</th>
+<th class="col_heading level0 col4" id="T_33be8_level0_col4">Difference (pp)</th>
+<th class="col_heading level0 col5" id="T_33be8_level0_col5">95% CI (pp)</th>
+<th class="col_heading level0 col6" id="T_33be8_level0_col6">p</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td class="data row0 col0" id="T_2c16e_row0_col0">ITT</td>
-<td class="data row0 col1" id="T_2c16e_row0_col1">Agreement</td>
-<td class="data row0 col2" id="T_2c16e_row0_col2">59/173 (34.1%)</td>
-<td class="data row0 col3" id="T_2c16e_row0_col3">40/168 (23.8%)</td>
-<td class="data row0 col4" id="T_2c16e_row0_col4">+10.29*</td>
-<td class="data row0 col5" id="T_2c16e_row0_col5">+0.65 to +19.66</td>
-<td class="data row0 col6" id="T_2c16e_row0_col6">0.0363</td>
+<td class="data row0 col0" id="T_33be8_row0_col0">ITT</td>
+<td class="data row0 col1" id="T_33be8_row0_col1">Agreement</td>
+<td class="data row0 col2" id="T_33be8_row0_col2">60/173 (34.7%)</td>
+<td class="data row0 col3" id="T_33be8_row0_col3">41/168 (24.4%)</td>
+<td class="data row0 col4" id="T_33be8_row0_col4">+10.28*</td>
+<td class="data row0 col5" id="T_33be8_row0_col5">+0.58 to +19.69</td>
+<td class="data row0 col6" id="T_33be8_row0_col6">0.0377</td>
 </tr>
 <tr>
-<td class="data row1 col0" id="T_2c16e_row1_col0">ITT</td>
-<td class="data row1 col1" id="T_2c16e_row1_col1">Found the bargaining zone</td>
-<td class="data row1 col2" id="T_2c16e_row1_col2">68/173 (39.3%)</td>
-<td class="data row1 col3" id="T_2c16e_row1_col3">45/168 (26.8%)</td>
-<td class="data row1 col4" id="T_2c16e_row1_col4">+12.52*</td>
-<td class="data row1 col5" id="T_2c16e_row1_col5">+2.53 to +22.15</td>
-<td class="data row1 col6" id="T_2c16e_row1_col6">0.0141</td>
+<td class="data row1 col0" id="T_33be8_row1_col0">ITT</td>
+<td class="data row1 col1" id="T_33be8_row1_col1">Found the bargaining zone</td>
+<td class="data row1 col2" id="T_33be8_row1_col2">68/173 (39.3%)</td>
+<td class="data row1 col3" id="T_33be8_row1_col3">45/168 (26.8%)</td>
+<td class="data row1 col4" id="T_33be8_row1_col4">+12.52*</td>
+<td class="data row1 col5" id="T_33be8_row1_col5">+2.53 to +22.15</td>
+<td class="data row1 col6" id="T_33be8_row1_col6">0.0141</td>
 </tr>
 <tr>
-<td class="data row2 col0" id="T_2c16e_row2_col0">Negotiation active</td>
-<td class="data row2 col1" id="T_2c16e_row2_col1">Agreement</td>
-<td class="data row2 col2" id="T_2c16e_row2_col2">59/136 (43.4%)</td>
-<td class="data row2 col3" id="T_2c16e_row2_col3">40/134 (29.9%)</td>
-<td class="data row2 col4" id="T_2c16e_row2_col4">+13.53*</td>
-<td class="data row2 col5" id="T_2c16e_row2_col5">+2.04 to +24.53</td>
-<td class="data row2 col6" id="T_2c16e_row2_col6">0.0211</td>
+<td class="data row2 col0" id="T_33be8_row2_col0">Negotiation active</td>
+<td class="data row2 col1" id="T_33be8_row2_col1">Agreement</td>
+<td class="data row2 col2" id="T_33be8_row2_col2">60/136 (44.1%)</td>
+<td class="data row2 col3" id="T_33be8_row2_col3">41/134 (30.6%)</td>
+<td class="data row2 col4" id="T_33be8_row2_col4">+13.52*</td>
+<td class="data row2 col5" id="T_33be8_row2_col5">+1.98 to +24.56</td>
+<td class="data row2 col6" id="T_33be8_row2_col6">0.0217</td>
 </tr>
 <tr>
-<td class="data row3 col0" id="T_2c16e_row3_col0">Negotiation active</td>
-<td class="data row3 col1" id="T_2c16e_row3_col1">Found the bargaining zone</td>
-<td class="data row3 col2" id="T_2c16e_row3_col2">68/136 (50.0%)</td>
-<td class="data row3 col3" id="T_2c16e_row3_col3">45/134 (33.6%)</td>
-<td class="data row3 col4" id="T_2c16e_row3_col4">+16.42**</td>
-<td class="data row3 col5" id="T_2c16e_row3_col5">+4.65 to +27.55</td>
-<td class="data row3 col6" id="T_2c16e_row3_col6">0.0063</td>
+<td class="data row3 col0" id="T_33be8_row3_col0">Negotiation active</td>
+<td class="data row3 col1" id="T_33be8_row3_col1">Found the bargaining zone</td>
+<td class="data row3 col2" id="T_33be8_row3_col2">68/136 (50.0%)</td>
+<td class="data row3 col3" id="T_33be8_row3_col3">45/134 (33.6%)</td>
+<td class="data row3 col4" id="T_33be8_row3_col4">+16.42**</td>
+<td class="data row3 col5" id="T_33be8_row3_col5">+4.65 to +27.55</td>
+<td class="data row3 col6" id="T_33be8_row3_col6">0.0063</td>
 </tr>
 </tbody>
 </table>
@@ -8416,6 +8911,10 @@ a.anchor-link {
 <tr>
 <td><code>outputs/comparisons.csv</code></td>
 <td>Counts, rates, differences, and tests</td>
+</tr>
+<tr>
+<td><code>outputs/agreement_vote_checks.csv</code> and <code>outputs/agreement_vote_rate_comparison.csv</code></td>
+<td>Where the vote check and Empirica agree, and how their rates compare</td>
 </tr>
 </tbody>
 </table>

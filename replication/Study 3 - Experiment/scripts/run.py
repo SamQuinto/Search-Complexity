@@ -14,6 +14,7 @@ from .prepare_trials import HERE, write_trial_rows
 from .prepare_experiment import prepare_groups
 from .review_agreements import EVIDENCE
 from .score_offers import MATERIALS, group_outcomes, payoff_spaces, score_trials
+from .vote_audit import VOTE_TIMING, score_votes, vote_inputs
 
 ROOT = HERE.parent
 RAW = ROOT / 'data/raw'
@@ -84,14 +85,18 @@ def run(output=CACHE, *, force=False):
         manifest = read(EXPORTS)
         combined, _ = combine_exports(RAW, manifest)
         tables = prepare_tables(combined, manifest)
-        groups, checks = prepare_groups(tables, read(ACTIVITY), read(EVIDENCE)['cases'],
-                                       materials['issues'], materials['roles'], spaces)
+        activity = read(ACTIVITY)
+        cases = read(EVIDENCE)['cases']
+        groups, checks = prepare_groups(tables, activity, cases, materials['issues'], materials['roles'], spaces)
+        inputs = vote_inputs(tables, {row['trial']: row['condition'] for row in groups}, spaces,
+                             materials['issues'], read(VOTE_TIMING)['groups'], cases, activity)
+        decisions = score_votes(inputs)
         pd.DataFrame(checks).to_csv(flags, index=False, lineterminator='\n')
         write_trial_rows(unscored, groups)
-        score_trials(unscored, MATERIALS, trials, payoffs, geometry, output_review=review)
+        score_trials(unscored, MATERIALS, trials, payoffs, geometry, output_review=review, vote_decisions=decisions)
         compare(pd.read_csv(trials)).to_csv(results, index=False, lineterminator='\n')
 
-    inputs = [*RAW.glob('*/*.csv'), EXPORTS, ACTIVITY, MATERIALS, EVIDENCE, *HERE.glob('*.py')]
+    inputs = [*RAW.glob('*/*.csv'), EXPORTS, ACTIVITY, MATERIALS, EVIDENCE, VOTE_TIMING, *HERE.glob('*.py')]
     return cached_build(output, inputs, FILES, build, force=force, packages=('pandas', 'scipy'),
                         processed=('trials_unscored.csv', 'trials.csv', 'joint_payoffs.csv', 'geometry.csv'))
 

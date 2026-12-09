@@ -9,7 +9,7 @@ The [notebook](../03_experiment_replication.ipynb) uses the scripts below. The t
 | Before 2.1 | [deidentify_empirica.py](deidentify_empirica.py) | Makes the de-identified CSVs from the private exports. |
 | 2.1 | [empirica_exports.py](empirica_exports.py) | Combines dated exports and selects the Study 3 sessions. |
 | 2.2 | [prepare_experiment.py](prepare_experiment.py) | Joins group members, offers, and timing and applies the sample rules. The notebook saves the group CSV. |
-| 2.3 | [score_offers.py](score_offers.py) and [review_agreements.py](review_agreements.py) | Calculate payoffs for all possible offers, identify those in the bargaining zone, score each group's outcomes, and check whether the saved outcome matches the votes. |
+| 2.3 | [vote_audit.py](vote_audit.py) and [score_offers.py](score_offers.py) | Check proposals, votes, and payoffs, then save whether each group reached agreement and found the bargaining zone. |
 | 3.1 | [run.py](run.py) | Computes rates, differences, confidence intervals, and p values for the two group samples. |
 
 ## How search complexity is scored

@@ -1,0 +1,976 @@
+{
+  "journal_exports_read": 25,
+  "groups_checked": 357,
+  "groups": {
+    "T001": [
+      {
+        "offer": "001011010",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -34.945887,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T002": [
+      {
+        "offer": "001011010",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -34.25496,
+        "within_window": true,
+        "opposing_action": false
+      },
+      {
+        "offer": "001011010",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -20.112782,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T004": [
+      {
+        "offer": "001101010",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -19.999177,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T005": [
+      {
+        "offer": "111101101",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -19.989984,
+        "within_window": true,
+        "opposing_action": false
+      },
+      {
+        "offer": "111101101",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -14.880848,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T008": [
+      {
+        "offer": "001101010",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -19.754127,
+        "within_window": true,
+        "opposing_action": false
+      },
+      {
+        "offer": "001101010",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -19.720191,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T010": [
+      {
+        "offer": "001101010",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -45.686632,
+        "within_window": true,
+        "opposing_action": false
+      },
+      {
+        "offer": "001101010",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -34.00136,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T012": [
+      {
+        "offer": "111101110",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -22.692178,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T013": [
+      {
+        "offer": "111001100",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -10.366035,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T018": [
+      {
+        "offer": "111101110",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -19.995774,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T020": [
+      {
+        "offer": "011101011",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -36.258953,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T031": [
+      {
+        "offer": "011101011",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -24.133428,
+        "within_window": true,
+        "opposing_action": false
+      },
+      {
+        "offer": "011101011",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -11.674978,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T034": [
+      {
+        "offer": "111001100",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -15.092266,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T037": [
+      {
+        "offer": "111001100",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -15.221195,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T041": [
+      {
+        "offer": "111001100",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -19.910255,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T048": [
+      {
+        "offer": "011101011",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -35.566297,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T060": [
+      {
+        "offer": "011101011",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -21.032424,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T062": [
+      {
+        "offer": "001101010",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -19.850507,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T065": [
+      {
+        "offer": "001011010",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -26.653493,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T067": [
+      {
+        "offer": "011101011",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -35.465958,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T074": [
+      {
+        "offer": "001101010",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -22.858928,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T076": [
+      {
+        "offer": "111101110",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -14.75682,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T082": [
+      {
+        "offer": "111101101",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -14.961144,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T083": [
+      {
+        "offer": "011101011",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -34.596137,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T086": [
+      {
+        "offer": "001011010",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -15.034303,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T088": [
+      {
+        "offer": "111101101",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -14.999309,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T090": [
+      {
+        "offer": "001101010",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -20.390295,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T091": [
+      {
+        "offer": "011001010",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -39.60136,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T098": [
+      {
+        "offer": "001101010",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -20.015464,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T104": [
+      {
+        "offer": "001101010",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -32.626213,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T105": [
+      {
+        "offer": "011001010",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -20.09745,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T106": [
+      {
+        "offer": "011101011",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -29.721382,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T114": [
+      {
+        "offer": "011001010",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -15.194574,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T124": [
+      {
+        "offer": "111101101",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -16.051704,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T127": [
+      {
+        "offer": "011001010",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -14.972518,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T128": [
+      {
+        "offer": "111101101",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": 1279.978821,
+        "within_window": false,
+        "opposing_action": false
+      }
+    ],
+    "T132": [
+      {
+        "offer": "111001100",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -35.593872,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T137": [
+      {
+        "offer": "111101110",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -34.826837,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T145": [
+      {
+        "offer": "011001010",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -33.792796,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T147": [
+      {
+        "offer": "001011010",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -35.138834,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T149": [
+      {
+        "offer": "111101110",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -40.996121,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T151": [
+      {
+        "offer": "111101101",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -20.201242,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T153": [
+      {
+        "offer": "011001010",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -15.067273,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T154": [
+      {
+        "offer": "111101101",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -19.617059,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T158": [
+      {
+        "offer": "001011010",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -19.787739,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T160": [
+      {
+        "offer": "111001100",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -14.830429,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T161": [
+      {
+        "offer": "001011010",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -31.859229,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T166": [
+      {
+        "offer": "111001100",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -23.390348,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T171": [
+      {
+        "offer": "111001100",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -34.701087,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T175": [
+      {
+        "offer": "111001100",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -15.604528,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T186": [
+      {
+        "offer": "011001010",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -15.266312,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T190": [
+      {
+        "offer": "011001010",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -28.254406,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T195": [
+      {
+        "offer": "011101011",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -49.719196,
+        "within_window": true,
+        "opposing_action": false
+      },
+      {
+        "offer": "011101011",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -35.241362,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T197": [
+      {
+        "offer": "011001010",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -21.187374,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T199": [
+      {
+        "offer": "011001010",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -14.869895,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T200": [
+      {
+        "offer": "111101110",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -14.880323,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T202": [
+      {
+        "offer": "001101010",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -19.847983,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T204": [
+      {
+        "offer": "001101010",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -16.077956,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T205": [
+      {
+        "offer": "011101011",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -17.108275,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T207": [
+      {
+        "offer": "111001100",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -22.755211,
+        "within_window": true,
+        "opposing_action": false
+      },
+      {
+        "offer": "111001100",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -19.976325,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T212": [
+      {
+        "offer": "011101011",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -28.745947,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T213": [
+      {
+        "offer": "111101101",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -35.12644,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T216": [
+      {
+        "offer": "111001100",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -14.924983,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T223": [
+      {
+        "offer": "111101110",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -173.0004,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T224": [
+      {
+        "offer": "111101101",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -15.108731,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T230": [
+      {
+        "offer": "011101011",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -14.909786,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T231": [
+      {
+        "offer": "001011010",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -20.302473,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T239": [
+      {
+        "offer": "011001010",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": 5.927897,
+        "within_window": false,
+        "opposing_action": false
+      }
+    ],
+    "T242": [
+      {
+        "offer": "111001100",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -20.03624,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T246": [
+      {
+        "offer": "011101011",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -30.913381,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T254": [
+      {
+        "offer": "111101101",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -15.063097,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T255": [
+      {
+        "offer": "011001010",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -365.630398,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T259": [
+      {
+        "offer": "001110010",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -15.17183,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T267": [
+      {
+        "offer": "011001010",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -25.604563,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T268": [
+      {
+        "offer": "011101011",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": 6.284536,
+        "within_window": false,
+        "opposing_action": false
+      }
+    ],
+    "T270": [
+      {
+        "offer": "111101101",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -19.833407,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T273": [
+      {
+        "offer": "111101101",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -15.056738,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T274": [
+      {
+        "offer": "111101101",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -15.098485,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T275": [
+      {
+        "offer": "011101011",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -20.050222,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T276": [
+      {
+        "offer": "111101101",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -19.770453,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T277": [
+      {
+        "offer": "001011010",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -145.685371,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T279": [
+      {
+        "offer": "111101101",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -16.814053,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T280": [
+      {
+        "offer": "001101010",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -35.926006,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T285": [
+      {
+        "offer": "111101110",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -35.362423,
+        "within_window": true,
+        "opposing_action": false
+      },
+      {
+        "offer": "111101110",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -19.805773,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T286": [
+      {
+        "offer": "011001010",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -15.024073,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T299": [
+      {
+        "offer": "111001100",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -34.851466,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T310": [
+      {
+        "offer": "011101011",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -21.003829,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T311": [
+      {
+        "offer": "111101101",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -15.273947,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T318": [
+      {
+        "offer": "001110010",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -49.465391,
+        "within_window": true,
+        "opposing_action": false
+      },
+      {
+        "offer": "001110010",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -34.721568,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T319": [
+      {
+        "offer": "111101101",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -23.375958,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T330": [
+      {
+        "offer": "011001010",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -16.3352,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T333": [
+      {
+        "offer": "111001100",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -56.480404,
+        "within_window": true,
+        "opposing_action": false
+      },
+      {
+        "offer": "111001100",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -34.348439,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T336": [
+      {
+        "offer": "011101011",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -16.692346,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T338": [
+      {
+        "offer": "111001100",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -41.620205,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T339": [
+      {
+        "offer": "011101011",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -19.997639,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T344": [
+      {
+        "offer": "011001010",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -14.850605,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T346": [
+      {
+        "offer": "111001100",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -34.945279,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T347": [
+      {
+        "offer": "001101010",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -15.864568,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T352": [
+      {
+        "offer": "111101101",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -15.183028,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T355": [
+      {
+        "offer": "011001010",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -16.879286,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ],
+    "T356": [
+      {
+        "offer": "001110010",
+        "acceptances": 3,
+        "saved_seconds_from_deadline": -25.536165,
+        "within_window": true,
+        "opposing_action": false
+      }
+    ]
+  }
+}
