@@ -7435,8 +7435,7 @@ a.anchor-link {
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="1.1.2.-Regenerate-the-payoff-tables">1.1.2. Regenerate the payoff tables<a class="anchor-link" href="#1.1.2.-Regenerate-the-payoff-tables">¶</a></h3><p>The last line of the code below repeats the random draws used when we built the experiment. It checks which offers are mutually beneficial and how they split the payoffs, then calculates bargaining zone size and search complexity for the 10,000 tables. It also repeats the simulations for the tables that made the shortlist.</p>
-<p>The notebook comes with the payoff measures already calculated. To calculate them again and repeat the simulations, remove the <code>#</code> at the start of the last line, then run the code below. Allow a few minutes. The next section reads those measures and uses them to find structures with exactly four offers in the bargaining zone.</p>
+<h3 id="1.1.2.-Regenerate-the-payoff-tables">1.1.2. Regenerate the payoff tables<a class="anchor-link" href="#1.1.2.-Regenerate-the-payoff-tables">¶</a></h3><p>Remove the <code>#</code> from the last line and run this block to rebuild the 10,000 payoff tables and recalculate their bargaining zone sizes and search complexity. The same line repeats the simulations for the tables we considered for the experiment. The next section can use the results from this run or the results already included with the notebook.</p>
 </div>
 </div>
 </div>
@@ -7478,7 +7477,8 @@ a.anchor-link {
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="1.1.3.-Load-the-payoff-template-and-scores">1.1.3. Load the payoff template and scores<a class="anchor-link" href="#1.1.3.-Load-the-payoff-template-and-scores">¶</a></h3><p>The code below reads <code>design_preference_template.csv</code> and displays which roles gain or lose when each feature is included. It then reads the scores for the 10,000 structures and counts the rows with exactly four mutually beneficial offers. Section 1.2 looks for a pair among those rows.</p>
+<h3 id="1.1.3.-Load-the-payoff-template-and-scores">1.1.3. Load the payoff template and scores<a class="anchor-link" href="#1.1.3.-Load-the-payoff-template-and-scores">¶</a></h3><p>Generating the payoff tables and running the simulations takes a few minutes, so we leave the last line above commented out. The code below loads the saved scores it produced in <code>design_pool_scores.csv</code>. There is one row per payoff table. We count the rows with exactly four mutually beneficial offers and look for a pair among them in Section 1.2.</p>
+<p>The code also reads <code>design_preference_template.csv</code> to show who gains or loses when each feature is included.</p>
 </div>
 </div>
 </div>
@@ -7513,65 +7513,65 @@ a.anchor-link {
 <div class="jp-OutputArea-child">
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
 <style type="text/css">
-#T_c6e22 th {
+#T_9924a th {
   background: #f4eff7;
   color: #32174f;
 }
-#T_c6e22 td {
+#T_9924a td {
   border-bottom: 1px solid #e8e1ed;
 }
 </style>
-<table id="T_c6e22">
+<table id="T_9924a">
 <thead>
 <tr>
-<th class="col_heading level0 col0" id="T_c6e22_level0_col0">Role</th>
-<th class="col_heading level0 col1" id="T_c6e22_level0_col1">Issue 1</th>
-<th class="col_heading level0 col2" id="T_c6e22_level0_col2">Issue 2</th>
-<th class="col_heading level0 col3" id="T_c6e22_level0_col3">Issue 3</th>
-<th class="col_heading level0 col4" id="T_c6e22_level0_col4">Issue 4</th>
-<th class="col_heading level0 col5" id="T_c6e22_level0_col5">Issue 5</th>
-<th class="col_heading level0 col6" id="T_c6e22_level0_col6">Issue 6</th>
-<th class="col_heading level0 col7" id="T_c6e22_level0_col7">Issue 7</th>
-<th class="col_heading level0 col8" id="T_c6e22_level0_col8">Issue 8</th>
-<th class="col_heading level0 col9" id="T_c6e22_level0_col9">Issue 9</th>
+<th class="col_heading level0 col0" id="T_9924a_level0_col0">Role</th>
+<th class="col_heading level0 col1" id="T_9924a_level0_col1">Issue 1</th>
+<th class="col_heading level0 col2" id="T_9924a_level0_col2">Issue 2</th>
+<th class="col_heading level0 col3" id="T_9924a_level0_col3">Issue 3</th>
+<th class="col_heading level0 col4" id="T_9924a_level0_col4">Issue 4</th>
+<th class="col_heading level0 col5" id="T_9924a_level0_col5">Issue 5</th>
+<th class="col_heading level0 col6" id="T_9924a_level0_col6">Issue 6</th>
+<th class="col_heading level0 col7" id="T_9924a_level0_col7">Issue 7</th>
+<th class="col_heading level0 col8" id="T_9924a_level0_col8">Issue 8</th>
+<th class="col_heading level0 col9" id="T_9924a_level0_col9">Issue 9</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td class="data row0 col0" id="T_c6e22_row0_col0">Role A</td>
-<td class="data row0 col1" id="T_c6e22_row0_col1">Gain</td>
-<td class="data row0 col2" id="T_c6e22_row0_col2">Gain</td>
-<td class="data row0 col3" id="T_c6e22_row0_col3">Loss</td>
-<td class="data row0 col4" id="T_c6e22_row0_col4">Gain</td>
-<td class="data row0 col5" id="T_c6e22_row0_col5">Loss</td>
-<td class="data row0 col6" id="T_c6e22_row0_col6">Gain</td>
-<td class="data row0 col7" id="T_c6e22_row0_col7">Loss</td>
-<td class="data row0 col8" id="T_c6e22_row0_col8">Gain</td>
-<td class="data row0 col9" id="T_c6e22_row0_col9">Gain</td>
+<td class="data row0 col0" id="T_9924a_row0_col0">Role A</td>
+<td class="data row0 col1" id="T_9924a_row0_col1">Gain</td>
+<td class="data row0 col2" id="T_9924a_row0_col2">Gain</td>
+<td class="data row0 col3" id="T_9924a_row0_col3">Loss</td>
+<td class="data row0 col4" id="T_9924a_row0_col4">Gain</td>
+<td class="data row0 col5" id="T_9924a_row0_col5">Loss</td>
+<td class="data row0 col6" id="T_9924a_row0_col6">Gain</td>
+<td class="data row0 col7" id="T_9924a_row0_col7">Loss</td>
+<td class="data row0 col8" id="T_9924a_row0_col8">Gain</td>
+<td class="data row0 col9" id="T_9924a_row0_col9">Gain</td>
 </tr>
 <tr>
-<td class="data row1 col0" id="T_c6e22_row1_col0">Role B</td>
-<td class="data row1 col1" id="T_c6e22_row1_col1">Gain</td>
-<td class="data row1 col2" id="T_c6e22_row1_col2">Loss</td>
-<td class="data row1 col3" id="T_c6e22_row1_col3">Gain</td>
-<td class="data row1 col4" id="T_c6e22_row1_col4">Loss</td>
-<td class="data row1 col5" id="T_c6e22_row1_col5">Gain</td>
-<td class="data row1 col6" id="T_c6e22_row1_col6">Gain</td>
-<td class="data row1 col7" id="T_c6e22_row1_col7">Gain</td>
-<td class="data row1 col8" id="T_c6e22_row1_col8">Loss</td>
-<td class="data row1 col9" id="T_c6e22_row1_col9">Gain</td>
+<td class="data row1 col0" id="T_9924a_row1_col0">Role B</td>
+<td class="data row1 col1" id="T_9924a_row1_col1">Gain</td>
+<td class="data row1 col2" id="T_9924a_row1_col2">Loss</td>
+<td class="data row1 col3" id="T_9924a_row1_col3">Gain</td>
+<td class="data row1 col4" id="T_9924a_row1_col4">Loss</td>
+<td class="data row1 col5" id="T_9924a_row1_col5">Gain</td>
+<td class="data row1 col6" id="T_9924a_row1_col6">Gain</td>
+<td class="data row1 col7" id="T_9924a_row1_col7">Gain</td>
+<td class="data row1 col8" id="T_9924a_row1_col8">Loss</td>
+<td class="data row1 col9" id="T_9924a_row1_col9">Gain</td>
 </tr>
 <tr>
-<td class="data row2 col0" id="T_c6e22_row2_col0">Role C</td>
-<td class="data row2 col1" id="T_c6e22_row2_col1">Loss</td>
-<td class="data row2 col2" id="T_c6e22_row2_col2">Gain</td>
-<td class="data row2 col3" id="T_c6e22_row2_col3">Gain</td>
-<td class="data row2 col4" id="T_c6e22_row2_col4">Gain</td>
-<td class="data row2 col5" id="T_c6e22_row2_col5">Gain</td>
-<td class="data row2 col6" id="T_c6e22_row2_col6">Loss</td>
-<td class="data row2 col7" id="T_c6e22_row2_col7">Gain</td>
-<td class="data row2 col8" id="T_c6e22_row2_col8">Gain</td>
-<td class="data row2 col9" id="T_c6e22_row2_col9">Loss</td>
+<td class="data row2 col0" id="T_9924a_row2_col0">Role C</td>
+<td class="data row2 col1" id="T_9924a_row2_col1">Loss</td>
+<td class="data row2 col2" id="T_9924a_row2_col2">Gain</td>
+<td class="data row2 col3" id="T_9924a_row2_col3">Gain</td>
+<td class="data row2 col4" id="T_9924a_row2_col4">Gain</td>
+<td class="data row2 col5" id="T_9924a_row2_col5">Gain</td>
+<td class="data row2 col6" id="T_9924a_row2_col6">Loss</td>
+<td class="data row2 col7" id="T_9924a_row2_col7">Gain</td>
+<td class="data row2 col8" id="T_9924a_row2_col8">Gain</td>
+<td class="data row2 col9" id="T_9924a_row2_col9">Loss</td>
 </tr>
 </tbody>
 </table>
@@ -7580,29 +7580,29 @@ a.anchor-link {
 <div class="jp-OutputArea-child">
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
 <style type="text/css">
-#T_121fa th {
+#T_a09ff th {
   background: #f4eff7;
   color: #32174f;
 }
-#T_121fa td {
+#T_a09ff td {
   border-bottom: 1px solid #e8e1ed;
 }
 </style>
-<table id="T_121fa">
+<table id="T_a09ff">
 <thead>
 <tr>
-<th class="col_heading level0 col0" id="T_121fa_level0_col0">Criterion</th>
-<th class="col_heading level0 col1" id="T_121fa_level0_col1">Count</th>
+<th class="col_heading level0 col0" id="T_a09ff_level0_col0">Criterion</th>
+<th class="col_heading level0 col1" id="T_a09ff_level0_col1">Count</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td class="data row0 col0" id="T_121fa_row0_col0">All negotiation structures</td>
-<td class="data row0 col1" id="T_121fa_row0_col1">10,000</td>
+<td class="data row0 col0" id="T_a09ff_row0_col0">All negotiation structures</td>
+<td class="data row0 col1" id="T_a09ff_row0_col1">10,000</td>
 </tr>
 <tr>
-<td class="data row1 col0" id="T_121fa_row1_col0">Structures with bargaining zone size = 4</td>
-<td class="data row1 col1" id="T_121fa_row1_col1">1,681</td>
+<td class="data row1 col0" id="T_a09ff_row1_col0">Structures with bargaining zone size = 4</td>
+<td class="data row1 col1" id="T_a09ff_row1_col1">1,681</td>
 </tr>
 </tbody>
 </table>
@@ -7672,49 +7672,49 @@ a.anchor-link {
 <div class="jp-OutputArea-child">
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
 <style type="text/css">
-#T_a5c75 th {
+#T_75991 th {
   background: #f4eff7;
   color: #32174f;
 }
-#T_a5c75 td {
+#T_75991 td {
   border-bottom: 1px solid #e8e1ed;
 }
 </style>
-<table id="T_a5c75">
+<table id="T_75991">
 <thead>
 <tr>
-<th class="col_heading level0 col0" id="T_a5c75_level0_col0">Rank</th>
-<th class="col_heading level0 col1" id="T_a5c75_level0_col1">Low complexity ID</th>
-<th class="col_heading level0 col2" id="T_a5c75_level0_col2">High complexity ID</th>
-<th class="col_heading level0 col3" id="T_a5c75_level0_col3">Smallest simulated gap (pp)</th>
-<th class="col_heading level0 col4" id="T_a5c75_level0_col4">Gap across all runs (pp)</th>
-<th class="col_heading level0 col5" id="T_a5c75_level0_col5">Selected by rule</th>
+<th class="col_heading level0 col0" id="T_75991_level0_col0">Rank</th>
+<th class="col_heading level0 col1" id="T_75991_level0_col1">Low complexity ID</th>
+<th class="col_heading level0 col2" id="T_75991_level0_col2">High complexity ID</th>
+<th class="col_heading level0 col3" id="T_75991_level0_col3">Smallest simulated gap (pp)</th>
+<th class="col_heading level0 col4" id="T_75991_level0_col4">Gap across all runs (pp)</th>
+<th class="col_heading level0 col5" id="T_75991_level0_col5">Selected by rule</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td class="data row0 col0" id="T_a5c75_row0_col0">1</td>
-<td class="data row0 col1" id="T_a5c75_row0_col1">4a93c0a77674</td>
-<td class="data row0 col2" id="T_a5c75_row0_col2">61024eb53d22</td>
-<td class="data row0 col3" id="T_a5c75_row0_col3">+61.04</td>
-<td class="data row0 col4" id="T_a5c75_row0_col4">+61.04</td>
-<td class="data row0 col5" id="T_a5c75_row0_col5">Yes</td>
+<td class="data row0 col0" id="T_75991_row0_col0">1</td>
+<td class="data row0 col1" id="T_75991_row0_col1">4a93c0a77674</td>
+<td class="data row0 col2" id="T_75991_row0_col2">61024eb53d22</td>
+<td class="data row0 col3" id="T_75991_row0_col3">+61.04</td>
+<td class="data row0 col4" id="T_75991_row0_col4">+61.04</td>
+<td class="data row0 col5" id="T_75991_row0_col5">Yes</td>
 </tr>
 <tr>
-<td class="data row1 col0" id="T_a5c75_row1_col0">2</td>
-<td class="data row1 col1" id="T_a5c75_row1_col1">4a93c0a77674</td>
-<td class="data row1 col2" id="T_a5c75_row1_col2">8686a2ab298b</td>
-<td class="data row1 col3" id="T_a5c75_row1_col3">+58.74</td>
-<td class="data row1 col4" id="T_a5c75_row1_col4">+58.74</td>
-<td class="data row1 col5" id="T_a5c75_row1_col5">No</td>
+<td class="data row1 col0" id="T_75991_row1_col0">2</td>
+<td class="data row1 col1" id="T_75991_row1_col1">4a93c0a77674</td>
+<td class="data row1 col2" id="T_75991_row1_col2">8686a2ab298b</td>
+<td class="data row1 col3" id="T_75991_row1_col3">+58.74</td>
+<td class="data row1 col4" id="T_75991_row1_col4">+58.74</td>
+<td class="data row1 col5" id="T_75991_row1_col5">No</td>
 </tr>
 <tr>
-<td class="data row2 col0" id="T_a5c75_row2_col0">3</td>
-<td class="data row2 col1" id="T_a5c75_row2_col1">d8b5f86a8b81</td>
-<td class="data row2 col2" id="T_a5c75_row2_col2">18671ff78c7a</td>
-<td class="data row2 col3" id="T_a5c75_row2_col3">+57.30</td>
-<td class="data row2 col4" id="T_a5c75_row2_col4">+57.30</td>
-<td class="data row2 col5" id="T_a5c75_row2_col5">No</td>
+<td class="data row2 col0" id="T_75991_row2_col0">3</td>
+<td class="data row2 col1" id="T_75991_row2_col1">d8b5f86a8b81</td>
+<td class="data row2 col2" id="T_75991_row2_col2">18671ff78c7a</td>
+<td class="data row2 col3" id="T_75991_row2_col3">+57.30</td>
+<td class="data row2 col4" id="T_75991_row2_col4">+57.30</td>
+<td class="data row2 col5" id="T_75991_row2_col5">No</td>
 </tr>
 </tbody>
 </table>
@@ -7780,45 +7780,45 @@ a.anchor-link {
 <div class="jp-OutputArea-child">
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
 <style type="text/css">
-#T_aa7af th {
+#T_5a43d th {
   background: #f4eff7;
   color: #32174f;
 }
-#T_aa7af td {
+#T_5a43d td {
   border-bottom: 1px solid #e8e1ed;
 }
 </style>
-<table id="T_aa7af">
+<table id="T_5a43d">
 <thead>
 <tr>
-<th class="col_heading level0 col0" id="T_aa7af_level0_col0">Measure</th>
-<th class="col_heading level0 col1" id="T_aa7af_level0_col1">Low complexity before</th>
-<th class="col_heading level0 col2" id="T_aa7af_level0_col2">Low complexity after</th>
-<th class="col_heading level0 col3" id="T_aa7af_level0_col3">High complexity before</th>
-<th class="col_heading level0 col4" id="T_aa7af_level0_col4">High complexity after</th>
+<th class="col_heading level0 col0" id="T_5a43d_level0_col0">Measure</th>
+<th class="col_heading level0 col1" id="T_5a43d_level0_col1">Low complexity before</th>
+<th class="col_heading level0 col2" id="T_5a43d_level0_col2">Low complexity after</th>
+<th class="col_heading level0 col3" id="T_5a43d_level0_col3">High complexity before</th>
+<th class="col_heading level0 col4" id="T_5a43d_level0_col4">High complexity after</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td class="data row0 col0" id="T_aa7af_row0_col0">Bargaining zone size</td>
-<td class="data row0 col1" id="T_aa7af_row0_col1">4</td>
-<td class="data row0 col2" id="T_aa7af_row0_col2">4</td>
-<td class="data row0 col3" id="T_aa7af_row0_col3">4</td>
-<td class="data row0 col4" id="T_aa7af_row0_col4">4</td>
+<td class="data row0 col0" id="T_5a43d_row0_col0">Bargaining zone size</td>
+<td class="data row0 col1" id="T_5a43d_row0_col1">4</td>
+<td class="data row0 col2" id="T_5a43d_row0_col2">4</td>
+<td class="data row0 col3" id="T_5a43d_row0_col3">4</td>
+<td class="data row0 col4" id="T_5a43d_row0_col4">4</td>
 </tr>
 <tr>
-<td class="data row1 col0" id="T_aa7af_row1_col0">Search complexity</td>
-<td class="data row1 col1" id="T_aa7af_row1_col1">82.23%</td>
-<td class="data row1 col2" id="T_aa7af_row1_col2">82.23%</td>
-<td class="data row1 col3" id="T_aa7af_row1_col3">86.72%</td>
-<td class="data row1 col4" id="T_aa7af_row1_col4">86.72%</td>
+<td class="data row1 col0" id="T_5a43d_row1_col0">Search complexity</td>
+<td class="data row1 col1" id="T_5a43d_row1_col1">82.23%</td>
+<td class="data row1 col2" id="T_5a43d_row1_col2">82.23%</td>
+<td class="data row1 col3" id="T_5a43d_row1_col3">86.72%</td>
+<td class="data row1 col4" id="T_5a43d_row1_col4">86.72%</td>
 </tr>
 <tr>
-<td class="data row2 col0" id="T_aa7af_row2_col0">Simulated agreement rate</td>
-<td class="data row2 col1" id="T_aa7af_row2_col1">93.4%</td>
-<td class="data row2 col2" id="T_aa7af_row2_col2">93.4%</td>
-<td class="data row2 col3" id="T_aa7af_row2_col3">32.4%</td>
-<td class="data row2 col4" id="T_aa7af_row2_col4">32.4%</td>
+<td class="data row2 col0" id="T_5a43d_row2_col0">Simulated agreement rate</td>
+<td class="data row2 col1" id="T_5a43d_row2_col1">93.4%</td>
+<td class="data row2 col2" id="T_5a43d_row2_col2">93.4%</td>
+<td class="data row2 col3" id="T_5a43d_row2_col3">32.4%</td>
+<td class="data row2 col4" id="T_5a43d_row2_col4">32.4%</td>
 </tr>
 </tbody>
 </table>
@@ -7871,92 +7871,92 @@ a.anchor-link {
 <div class="jp-OutputArea-child">
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
 <style type="text/css">
-#T_046d6 th {
+#T_a9c14 th {
   background: #f4eff7;
   color: #32174f;
 }
-#T_046d6 td {
+#T_a9c14 td {
   border-bottom: 1px solid #e8e1ed;
 }
 </style>
-<table id="T_046d6">
+<table id="T_a9c14">
 <thead>
 <tr>
-<th class="col_heading level0 col0" id="T_046d6_level0_col0">Export (UTC)</th>
-<th class="col_heading level0 col1" id="T_046d6_level0_col1">Group rows in export</th>
-<th class="col_heading level0 col2" id="T_046d6_level0_col2">Use</th>
+<th class="col_heading level0 col0" id="T_a9c14_level0_col0">Export (UTC)</th>
+<th class="col_heading level0 col1" id="T_a9c14_level0_col1">Group rows in export</th>
+<th class="col_heading level0 col2" id="T_a9c14_level0_col2">Use</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td class="data row0 col0" id="T_046d6_row0_col0">20261124T202614Z</td>
-<td class="data row0 col1" id="T_046d6_row0_col1">144</td>
-<td class="data row0 col2" id="T_046d6_row0_col2">Collection</td>
+<td class="data row0 col0" id="T_a9c14_row0_col0">20261124T202614Z</td>
+<td class="data row0 col1" id="T_a9c14_row0_col1">144</td>
+<td class="data row0 col2" id="T_a9c14_row0_col2">Collection</td>
 </tr>
 <tr>
-<td class="data row1 col0" id="T_046d6_row1_col0">20261124T222323Z</td>
-<td class="data row1 col1" id="T_046d6_row1_col1">136</td>
-<td class="data row1 col2" id="T_046d6_row1_col2">Collection</td>
+<td class="data row1 col0" id="T_a9c14_row1_col0">20261124T222323Z</td>
+<td class="data row1 col1" id="T_a9c14_row1_col1">136</td>
+<td class="data row1 col2" id="T_a9c14_row1_col2">Collection</td>
 </tr>
 <tr>
-<td class="data row2 col0" id="T_046d6_row2_col0">20261125T155446Z</td>
-<td class="data row2 col1" id="T_046d6_row2_col1">126</td>
-<td class="data row2 col2" id="T_046d6_row2_col2">Collection</td>
+<td class="data row2 col0" id="T_a9c14_row2_col0">20261125T155446Z</td>
+<td class="data row2 col1" id="T_a9c14_row2_col1">126</td>
+<td class="data row2 col2" id="T_a9c14_row2_col2">Collection</td>
 </tr>
 <tr>
-<td class="data row3 col0" id="T_046d6_row3_col0">20261126T061235Z</td>
-<td class="data row3 col1" id="T_046d6_row3_col1">328</td>
-<td class="data row3 col2" id="T_046d6_row3_col2">Collection</td>
+<td class="data row3 col0" id="T_a9c14_row3_col0">20261126T061235Z</td>
+<td class="data row3 col1" id="T_a9c14_row3_col1">328</td>
+<td class="data row3 col2" id="T_a9c14_row3_col2">Collection</td>
 </tr>
 <tr>
-<td class="data row4 col0" id="T_046d6_row4_col0">20261126T123451Z</td>
-<td class="data row4 col1" id="T_046d6_row4_col1">93</td>
-<td class="data row4 col2" id="T_046d6_row4_col2">Collection</td>
+<td class="data row4 col0" id="T_a9c14_row4_col0">20261126T123451Z</td>
+<td class="data row4 col1" id="T_a9c14_row4_col1">93</td>
+<td class="data row4 col2" id="T_a9c14_row4_col2">Collection</td>
 </tr>
 <tr>
-<td class="data row5 col0" id="T_046d6_row5_col0">20261126T185210Z</td>
-<td class="data row5 col1" id="T_046d6_row5_col1">169</td>
-<td class="data row5 col2" id="T_046d6_row5_col2">Excluded during collection</td>
+<td class="data row5 col0" id="T_a9c14_row5_col0">20261126T185210Z</td>
+<td class="data row5 col1" id="T_a9c14_row5_col1">169</td>
+<td class="data row5 col2" id="T_a9c14_row5_col2">Excluded during collection</td>
 </tr>
 <tr>
-<td class="data row6 col0" id="T_046d6_row6_col0">20261126T185453Z</td>
-<td class="data row6 col1" id="T_046d6_row6_col1">172</td>
-<td class="data row6 col2" id="T_046d6_row6_col2">Collection</td>
+<td class="data row6 col0" id="T_a9c14_row6_col0">20261126T185453Z</td>
+<td class="data row6 col1" id="T_a9c14_row6_col1">172</td>
+<td class="data row6 col2" id="T_a9c14_row6_col2">Collection</td>
 </tr>
 <tr>
-<td class="data row7 col0" id="T_046d6_row7_col0">20261127T121441Z</td>
-<td class="data row7 col1" id="T_046d6_row7_col1">160</td>
-<td class="data row7 col2" id="T_046d6_row7_col2">Collection</td>
+<td class="data row7 col0" id="T_a9c14_row7_col0">20261127T121441Z</td>
+<td class="data row7 col1" id="T_a9c14_row7_col1">160</td>
+<td class="data row7 col2" id="T_a9c14_row7_col2">Collection</td>
 </tr>
 <tr>
-<td class="data row8 col0" id="T_046d6_row8_col0">20261127T142108Z</td>
-<td class="data row8 col1" id="T_046d6_row8_col1">94</td>
-<td class="data row8 col2" id="T_046d6_row8_col2">Collection</td>
+<td class="data row8 col0" id="T_a9c14_row8_col0">20261127T142108Z</td>
+<td class="data row8 col1" id="T_a9c14_row8_col1">94</td>
+<td class="data row8 col2" id="T_a9c14_row8_col2">Collection</td>
 </tr>
 <tr>
-<td class="data row9 col0" id="T_046d6_row9_col0">20261128T120521Z</td>
-<td class="data row9 col1" id="T_046d6_row9_col1">220</td>
-<td class="data row9 col2" id="T_046d6_row9_col2">Collection</td>
+<td class="data row9 col0" id="T_a9c14_row9_col0">20261128T120521Z</td>
+<td class="data row9 col1" id="T_a9c14_row9_col1">220</td>
+<td class="data row9 col2" id="T_a9c14_row9_col2">Collection</td>
 </tr>
 <tr>
-<td class="data row10 col0" id="T_046d6_row10_col0">20261128T160746Z</td>
-<td class="data row10 col1" id="T_046d6_row10_col1">91</td>
-<td class="data row10 col2" id="T_046d6_row10_col2">Collection</td>
+<td class="data row10 col0" id="T_a9c14_row10_col0">20261128T160746Z</td>
+<td class="data row10 col1" id="T_a9c14_row10_col1">91</td>
+<td class="data row10 col2" id="T_a9c14_row10_col2">Collection</td>
 </tr>
 <tr>
-<td class="data row11 col0" id="T_046d6_row11_col0">20261128T162148Z</td>
-<td class="data row11 col1" id="T_046d6_row11_col1">91</td>
-<td class="data row11 col2" id="T_046d6_row11_col2">Collection</td>
+<td class="data row11 col0" id="T_a9c14_row11_col0">20261128T162148Z</td>
+<td class="data row11 col1" id="T_a9c14_row11_col1">91</td>
+<td class="data row11 col2" id="T_a9c14_row11_col2">Collection</td>
 </tr>
 <tr>
-<td class="data row12 col0" id="T_046d6_row12_col0">20261128T224229Z</td>
-<td class="data row12 col1" id="T_046d6_row12_col1">87</td>
-<td class="data row12 col2" id="T_046d6_row12_col2">Collection</td>
+<td class="data row12 col0" id="T_a9c14_row12_col0">20261128T224229Z</td>
+<td class="data row12 col1" id="T_a9c14_row12_col1">87</td>
+<td class="data row12 col2" id="T_a9c14_row12_col2">Collection</td>
 </tr>
 <tr>
-<td class="data row13 col0" id="T_046d6_row13_col0">20261201T122643Z</td>
-<td class="data row13 col1" id="T_046d6_row13_col1">61</td>
-<td class="data row13 col2" id="T_046d6_row13_col2">Final download</td>
+<td class="data row13 col0" id="T_a9c14_row13_col0">20261201T122643Z</td>
+<td class="data row13 col1" id="T_a9c14_row13_col1">61</td>
+<td class="data row13 col2" id="T_a9c14_row13_col2">Final download</td>
 </tr>
 </tbody>
 </table>
@@ -8043,35 +8043,35 @@ a.anchor-link {
 <div class="jp-OutputArea-child">
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
 <style type="text/css">
-#T_b93af th {
+#T_a8c0f th {
   background: #f4eff7;
   color: #32174f;
 }
-#T_b93af td {
+#T_a8c0f td {
   border-bottom: 1px solid #e8e1ed;
 }
 </style>
-<table id="T_b93af">
+<table id="T_a8c0f">
 <thead>
 <tr>
-<th class="col_heading level0 col0" id="T_b93af_level0_col0">Version</th>
-<th class="col_heading level0 col1" id="T_b93af_level0_col1">Groups in Empirica data</th>
-<th class="col_heading level0 col2" id="T_b93af_level0_col2">ITT</th>
-<th class="col_heading level0 col3" id="T_b93af_level0_col3">Negotiation active</th>
+<th class="col_heading level0 col0" id="T_a8c0f_level0_col0">Version</th>
+<th class="col_heading level0 col1" id="T_a8c0f_level0_col1">Groups in Empirica data</th>
+<th class="col_heading level0 col2" id="T_a8c0f_level0_col2">ITT</th>
+<th class="col_heading level0 col3" id="T_a8c0f_level0_col3">Negotiation active</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td class="data row0 col0" id="T_b93af_row0_col0">Low complexity</td>
-<td class="data row0 col1" id="T_b93af_row0_col1">825</td>
-<td class="data row0 col2" id="T_b93af_row0_col2">173</td>
-<td class="data row0 col3" id="T_b93af_row0_col3">136</td>
+<td class="data row0 col0" id="T_a8c0f_row0_col0">Low complexity</td>
+<td class="data row0 col1" id="T_a8c0f_row0_col1">825</td>
+<td class="data row0 col2" id="T_a8c0f_row0_col2">173</td>
+<td class="data row0 col3" id="T_a8c0f_row0_col3">136</td>
 </tr>
 <tr>
-<td class="data row1 col0" id="T_b93af_row1_col0">High complexity</td>
-<td class="data row1 col1" id="T_b93af_row1_col1">755</td>
-<td class="data row1 col2" id="T_b93af_row1_col2">168</td>
-<td class="data row1 col3" id="T_b93af_row1_col3">134</td>
+<td class="data row1 col0" id="T_a8c0f_row1_col0">High complexity</td>
+<td class="data row1 col1" id="T_a8c0f_row1_col1">755</td>
+<td class="data row1 col2" id="T_a8c0f_row1_col2">168</td>
+<td class="data row1 col3" id="T_a8c0f_row1_col3">134</td>
 </tr>
 </tbody>
 </table>
@@ -8080,53 +8080,53 @@ a.anchor-link {
 <div class="jp-OutputArea-child">
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
 <style type="text/css">
-#T_8d08a th {
+#T_2c67b th {
   background: #f4eff7;
   color: #32174f;
 }
-#T_8d08a td {
+#T_2c67b td {
   border-bottom: 1px solid #e8e1ed;
 }
 </style>
-<table id="T_8d08a">
+<table id="T_2c67b">
 <thead>
 <tr>
-<th class="col_heading level0 col0" id="T_8d08a_level0_col0">Group</th>
-<th class="col_heading level0 col1" id="T_8d08a_level0_col1">Condition</th>
-<th class="col_heading level0 col2" id="T_8d08a_level0_col2">Members who opened materials</th>
-<th class="col_heading level0 col3" id="T_8d08a_level0_col3">Members who took part</th>
-<th class="col_heading level0 col4" id="T_8d08a_level0_col4">First two offers</th>
-<th class="col_heading level0 col5" id="T_8d08a_level0_col5">ITT</th>
-<th class="col_heading level0 col6" id="T_8d08a_level0_col6">Negotiation active</th>
+<th class="col_heading level0 col0" id="T_2c67b_level0_col0">Group</th>
+<th class="col_heading level0 col1" id="T_2c67b_level0_col1">Condition</th>
+<th class="col_heading level0 col2" id="T_2c67b_level0_col2">Members who opened materials</th>
+<th class="col_heading level0 col3" id="T_2c67b_level0_col3">Members who took part</th>
+<th class="col_heading level0 col4" id="T_2c67b_level0_col4">First two offers</th>
+<th class="col_heading level0 col5" id="T_2c67b_level0_col5">ITT</th>
+<th class="col_heading level0 col6" id="T_2c67b_level0_col6">Negotiation active</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td class="data row0 col0" id="T_8d08a_row0_col0">T001</td>
-<td class="data row0 col1" id="T_8d08a_row0_col1">High complexity</td>
-<td class="data row0 col2" id="T_8d08a_row0_col2">3</td>
-<td class="data row0 col3" id="T_8d08a_row0_col3">3</td>
-<td class="data row0 col4" id="T_8d08a_row0_col4">111000000, 000011000</td>
-<td class="data row0 col5" id="T_8d08a_row0_col5">Yes</td>
-<td class="data row0 col6" id="T_8d08a_row0_col6">Yes</td>
+<td class="data row0 col0" id="T_2c67b_row0_col0">T001</td>
+<td class="data row0 col1" id="T_2c67b_row0_col1">High complexity</td>
+<td class="data row0 col2" id="T_2c67b_row0_col2">3</td>
+<td class="data row0 col3" id="T_2c67b_row0_col3">3</td>
+<td class="data row0 col4" id="T_2c67b_row0_col4">111000000, 000011000</td>
+<td class="data row0 col5" id="T_2c67b_row0_col5">Yes</td>
+<td class="data row0 col6" id="T_2c67b_row0_col6">Yes</td>
 </tr>
 <tr>
-<td class="data row1 col0" id="T_8d08a_row1_col0">T002</td>
-<td class="data row1 col1" id="T_8d08a_row1_col1">High complexity</td>
-<td class="data row1 col2" id="T_8d08a_row1_col2">3</td>
-<td class="data row1 col3" id="T_8d08a_row1_col3">3</td>
-<td class="data row1 col4" id="T_8d08a_row1_col4">000000111, 000111111</td>
-<td class="data row1 col5" id="T_8d08a_row1_col5">Yes</td>
-<td class="data row1 col6" id="T_8d08a_row1_col6">Yes</td>
+<td class="data row1 col0" id="T_2c67b_row1_col0">T002</td>
+<td class="data row1 col1" id="T_2c67b_row1_col1">High complexity</td>
+<td class="data row1 col2" id="T_2c67b_row1_col2">3</td>
+<td class="data row1 col3" id="T_2c67b_row1_col3">3</td>
+<td class="data row1 col4" id="T_2c67b_row1_col4">000000111, 000111111</td>
+<td class="data row1 col5" id="T_2c67b_row1_col5">Yes</td>
+<td class="data row1 col6" id="T_2c67b_row1_col6">Yes</td>
 </tr>
 <tr>
-<td class="data row2 col0" id="T_8d08a_row2_col0">T003</td>
-<td class="data row2 col1" id="T_8d08a_row2_col1">Low complexity</td>
-<td class="data row2 col2" id="T_8d08a_row2_col2">3</td>
-<td class="data row2 col3" id="T_8d08a_row2_col3">3</td>
-<td class="data row2 col4" id="T_8d08a_row2_col4">000000111, 001001111</td>
-<td class="data row2 col5" id="T_8d08a_row2_col5">Yes</td>
-<td class="data row2 col6" id="T_8d08a_row2_col6">Yes</td>
+<td class="data row2 col0" id="T_2c67b_row2_col0">T003</td>
+<td class="data row2 col1" id="T_2c67b_row2_col1">Low complexity</td>
+<td class="data row2 col2" id="T_2c67b_row2_col2">3</td>
+<td class="data row2 col3" id="T_2c67b_row2_col3">3</td>
+<td class="data row2 col4" id="T_2c67b_row2_col4">000000111, 001001111</td>
+<td class="data row2 col5" id="T_2c67b_row2_col5">Yes</td>
+<td class="data row2 col6" id="T_2c67b_row2_col6">Yes</td>
 </tr>
 </tbody>
 </table>
@@ -8189,41 +8189,41 @@ a.anchor-link {
 <div class="jp-OutputArea-child">
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
 <style type="text/css">
-#T_9f94e th {
+#T_9e961 th {
   background: #f4eff7;
   color: #32174f;
 }
-#T_9f94e td {
+#T_9e961 td {
   border-bottom: 1px solid #e8e1ed;
 }
 </style>
-<table id="T_9f94e">
+<table id="T_9e961">
 <thead>
 <tr>
-<th class="col_heading level0 col0" id="T_9f94e_level0_col0">Group</th>
-<th class="col_heading level0 col1" id="T_9f94e_level0_col1">Condition</th>
-<th class="col_heading level0 col2" id="T_9f94e_level0_col2">Bargaining zone discovery</th>
-<th class="col_heading level0 col3" id="T_9f94e_level0_col3">Agreement</th>
+<th class="col_heading level0 col0" id="T_9e961_level0_col0">Group</th>
+<th class="col_heading level0 col1" id="T_9e961_level0_col1">Condition</th>
+<th class="col_heading level0 col2" id="T_9e961_level0_col2">Bargaining zone discovery</th>
+<th class="col_heading level0 col3" id="T_9e961_level0_col3">Agreement</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td class="data row0 col0" id="T_9f94e_row0_col0">T003</td>
-<td class="data row0 col1" id="T_9f94e_row0_col1">Low complexity</td>
-<td class="data row0 col2" id="T_9f94e_row0_col2">0</td>
-<td class="data row0 col3" id="T_9f94e_row0_col3">0</td>
+<td class="data row0 col0" id="T_9e961_row0_col0">T003</td>
+<td class="data row0 col1" id="T_9e961_row0_col1">Low complexity</td>
+<td class="data row0 col2" id="T_9e961_row0_col2">0</td>
+<td class="data row0 col3" id="T_9e961_row0_col3">0</td>
 </tr>
 <tr>
-<td class="data row1 col0" id="T_9f94e_row1_col0">T040</td>
-<td class="data row1 col1" id="T_9f94e_row1_col1">Low complexity</td>
-<td class="data row1 col2" id="T_9f94e_row1_col2">1</td>
-<td class="data row1 col3" id="T_9f94e_row1_col3">0</td>
+<td class="data row1 col0" id="T_9e961_row1_col0">T040</td>
+<td class="data row1 col1" id="T_9e961_row1_col1">Low complexity</td>
+<td class="data row1 col2" id="T_9e961_row1_col2">1</td>
+<td class="data row1 col3" id="T_9e961_row1_col3">0</td>
 </tr>
 <tr>
-<td class="data row2 col0" id="T_9f94e_row2_col0">T001</td>
-<td class="data row2 col1" id="T_9f94e_row2_col1">High complexity</td>
-<td class="data row2 col2" id="T_9f94e_row2_col2">1</td>
-<td class="data row2 col3" id="T_9f94e_row2_col3">1</td>
+<td class="data row2 col0" id="T_9e961_row2_col0">T001</td>
+<td class="data row2 col1" id="T_9e961_row2_col1">High complexity</td>
+<td class="data row2 col2" id="T_9e961_row2_col2">1</td>
+<td class="data row2 col3" id="T_9e961_row2_col3">1</td>
 </tr>
 </tbody>
 </table>
@@ -8325,59 +8325,59 @@ a.anchor-link {
 <div class="jp-OutputArea-child">
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
 <style type="text/css">
-#T_710c9_row0_col0, #T_710c9_row0_col1, #T_710c9_row0_col2, #T_710c9_row0_col3, #T_710c9_row0_col4, #T_710c9_row0_col5, #T_710c9_row0_col6 {
+#T_3bfd0_row0_col0, #T_3bfd0_row0_col1, #T_3bfd0_row0_col2, #T_3bfd0_row0_col3, #T_3bfd0_row0_col4, #T_3bfd0_row0_col5, #T_3bfd0_row0_col6 {
   background-color: #f0e9f6;
   font-weight: bold;
 }
 </style>
-<table id="T_710c9">
+<table id="T_3bfd0">
 <thead>
 <tr>
-<th class="col_heading level0 col0" id="T_710c9_level0_col0">Groups</th>
-<th class="col_heading level0 col1" id="T_710c9_level0_col1">Outcome</th>
-<th class="col_heading level0 col2" id="T_710c9_level0_col2">Low complexity</th>
-<th class="col_heading level0 col3" id="T_710c9_level0_col3">High complexity</th>
-<th class="col_heading level0 col4" id="T_710c9_level0_col4">Difference (pp)</th>
-<th class="col_heading level0 col5" id="T_710c9_level0_col5">95% CI (pp)</th>
-<th class="col_heading level0 col6" id="T_710c9_level0_col6">p</th>
+<th class="col_heading level0 col0" id="T_3bfd0_level0_col0">Groups</th>
+<th class="col_heading level0 col1" id="T_3bfd0_level0_col1">Outcome</th>
+<th class="col_heading level0 col2" id="T_3bfd0_level0_col2">Low complexity</th>
+<th class="col_heading level0 col3" id="T_3bfd0_level0_col3">High complexity</th>
+<th class="col_heading level0 col4" id="T_3bfd0_level0_col4">Difference (pp)</th>
+<th class="col_heading level0 col5" id="T_3bfd0_level0_col5">95% CI (pp)</th>
+<th class="col_heading level0 col6" id="T_3bfd0_level0_col6">p</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td class="data row0 col0" id="T_710c9_row0_col0">ITT</td>
-<td class="data row0 col1" id="T_710c9_row0_col1">Agreement</td>
-<td class="data row0 col2" id="T_710c9_row0_col2">59/173 (34.1%)</td>
-<td class="data row0 col3" id="T_710c9_row0_col3">40/168 (23.8%)</td>
-<td class="data row0 col4" id="T_710c9_row0_col4">+10.29*</td>
-<td class="data row0 col5" id="T_710c9_row0_col5">+0.65 to +19.66</td>
-<td class="data row0 col6" id="T_710c9_row0_col6">0.0363</td>
+<td class="data row0 col0" id="T_3bfd0_row0_col0">ITT</td>
+<td class="data row0 col1" id="T_3bfd0_row0_col1">Agreement</td>
+<td class="data row0 col2" id="T_3bfd0_row0_col2">59/173 (34.1%)</td>
+<td class="data row0 col3" id="T_3bfd0_row0_col3">40/168 (23.8%)</td>
+<td class="data row0 col4" id="T_3bfd0_row0_col4">+10.29*</td>
+<td class="data row0 col5" id="T_3bfd0_row0_col5">+0.65 to +19.66</td>
+<td class="data row0 col6" id="T_3bfd0_row0_col6">0.0363</td>
 </tr>
 <tr>
-<td class="data row1 col0" id="T_710c9_row1_col0">ITT</td>
-<td class="data row1 col1" id="T_710c9_row1_col1">Found the bargaining zone</td>
-<td class="data row1 col2" id="T_710c9_row1_col2">68/173 (39.3%)</td>
-<td class="data row1 col3" id="T_710c9_row1_col3">45/168 (26.8%)</td>
-<td class="data row1 col4" id="T_710c9_row1_col4">+12.52*</td>
-<td class="data row1 col5" id="T_710c9_row1_col5">+2.53 to +22.15</td>
-<td class="data row1 col6" id="T_710c9_row1_col6">0.0141</td>
+<td class="data row1 col0" id="T_3bfd0_row1_col0">ITT</td>
+<td class="data row1 col1" id="T_3bfd0_row1_col1">Found the bargaining zone</td>
+<td class="data row1 col2" id="T_3bfd0_row1_col2">68/173 (39.3%)</td>
+<td class="data row1 col3" id="T_3bfd0_row1_col3">45/168 (26.8%)</td>
+<td class="data row1 col4" id="T_3bfd0_row1_col4">+12.52*</td>
+<td class="data row1 col5" id="T_3bfd0_row1_col5">+2.53 to +22.15</td>
+<td class="data row1 col6" id="T_3bfd0_row1_col6">0.0141</td>
 </tr>
 <tr>
-<td class="data row2 col0" id="T_710c9_row2_col0">Negotiation active</td>
-<td class="data row2 col1" id="T_710c9_row2_col1">Agreement</td>
-<td class="data row2 col2" id="T_710c9_row2_col2">59/136 (43.4%)</td>
-<td class="data row2 col3" id="T_710c9_row2_col3">40/134 (29.9%)</td>
-<td class="data row2 col4" id="T_710c9_row2_col4">+13.53*</td>
-<td class="data row2 col5" id="T_710c9_row2_col5">+2.04 to +24.53</td>
-<td class="data row2 col6" id="T_710c9_row2_col6">0.0211</td>
+<td class="data row2 col0" id="T_3bfd0_row2_col0">Negotiation active</td>
+<td class="data row2 col1" id="T_3bfd0_row2_col1">Agreement</td>
+<td class="data row2 col2" id="T_3bfd0_row2_col2">59/136 (43.4%)</td>
+<td class="data row2 col3" id="T_3bfd0_row2_col3">40/134 (29.9%)</td>
+<td class="data row2 col4" id="T_3bfd0_row2_col4">+13.53*</td>
+<td class="data row2 col5" id="T_3bfd0_row2_col5">+2.04 to +24.53</td>
+<td class="data row2 col6" id="T_3bfd0_row2_col6">0.0211</td>
 </tr>
 <tr>
-<td class="data row3 col0" id="T_710c9_row3_col0">Negotiation active</td>
-<td class="data row3 col1" id="T_710c9_row3_col1">Found the bargaining zone</td>
-<td class="data row3 col2" id="T_710c9_row3_col2">68/136 (50.0%)</td>
-<td class="data row3 col3" id="T_710c9_row3_col3">45/134 (33.6%)</td>
-<td class="data row3 col4" id="T_710c9_row3_col4">+16.42**</td>
-<td class="data row3 col5" id="T_710c9_row3_col5">+4.65 to +27.55</td>
-<td class="data row3 col6" id="T_710c9_row3_col6">0.0063</td>
+<td class="data row3 col0" id="T_3bfd0_row3_col0">Negotiation active</td>
+<td class="data row3 col1" id="T_3bfd0_row3_col1">Found the bargaining zone</td>
+<td class="data row3 col2" id="T_3bfd0_row3_col2">68/136 (50.0%)</td>
+<td class="data row3 col3" id="T_3bfd0_row3_col3">45/134 (33.6%)</td>
+<td class="data row3 col4" id="T_3bfd0_row3_col4">+16.42**</td>
+<td class="data row3 col5" id="T_3bfd0_row3_col5">+4.65 to +27.55</td>
+<td class="data row3 col6" id="T_3bfd0_row3_col6">0.0063</td>
 </tr>
 </tbody>
 </table>
