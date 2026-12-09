@@ -7353,18 +7353,23 @@ a.anchor-link {
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h1 id="Study-1-replication">Study 1 replication<a class="anchor-link" href="#Study-1-replication">¶</a></h1><p>Do simulated groups agree less often when search complexity is higher, even after accounting for how many offers they could accept?</p>
-<details><summary><strong>Quick definitions of key variables</strong></summary>
-<ul><li><strong>Negotiation structure.</strong> A payoff table and the rules for accepting an offer.</li>
-<li><strong>Bargaining zone.</strong> All offers that meet the acceptance rule. Size is their count and share is that count divided by all possible offers.</li>
-<li><strong>Search complexity.</strong> The share of starting offers with no path to the bargaining zone through improving one-issue changes.</li>
-<li><strong>Simulated agreement rate.</strong> Agreements divided by the number of runs using the same structure.</li></ul></details>
-<h3 id="Replication-outline">Replication outline<a class="anchor-link" href="#Replication-outline">¶</a></h3><ol>
-<li><a href="#inputs">Read the simulation inputs</a>. Load the agreement counts and payoff tables for the named examples.</li>
-<li><a href="#grid">Generate payoff tables and calculate search complexity</a>. Rebuild the grid of 100,000 negotiation structures.</li>
-<li><a href="#agreement">Compare agreement rates</a>. Join the simulation counts to the payoff measures and estimate the relationship.</li>
-</ol>
-<p> · <a href="README.md">Run instructions</a> · <a href="METHODS.md">Methods and formulas</a></p>
+<h1 id="Study-1-replication">Study 1 replication<a class="anchor-link" href="#Study-1-replication">¶</a></h1><p>We use computer simulations to ask whether groups agree less often when it is harder to find an acceptable offer, even when the number of acceptable offers is the same.</p>
+<details>
+<summary><strong>Quick definitions of key variables</strong></summary>
+<ul>
+<li><strong>Negotiation structure.</strong> A payoff table and the rule for deciding which offers each party would accept.</li>
+<li><strong>Bargaining zone.</strong> The offers every party would accept. Its size is the number of such offers.</li>
+<li><strong>Search complexity.</strong> The share of possible starting offers from which there is no path to the bargaining zone through improving changes to one issue at a time.</li>
+<li><strong>Simulated agreement rate.</strong> The number of runs that end in agreement divided by the number of runs using the same structure.</li>
+</ul>
+</details>
+<h3 id="Replication-outline">Replication outline<a class="anchor-link" href="#Replication-outline">¶</a></h3><ul>
+<li><a href="#inputs">Part 1. Read the simulation inputs</a>. Load the counts of runs and agreements and the payoff tables for the named examples.</li>
+<li><a href="#grid">Part 2. Generate and score payoff tables</a>. Rebuild the 100,000 structures and see how search complexity varies with the number of parties and issues.</li>
+<li><a href="#agreement">Part 3. Compare simulated agreement rates</a>. Join the counts to their payoff measures and test how search complexity relates to agreement.</li>
+</ul>
+<p><strong>To go straight to the results, <a href="#agreement">open Part 3</a>.</strong> The tables and figures are already saved in this notebook.</p>
+<p>To run the notebook, open it from its study folder and choose <strong>Run All</strong>. <a href="README.md">Python setup</a></p>
 </div>
 </div>
 </div>
@@ -7375,7 +7380,9 @@ a.anchor-link {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p><a id="inputs"></a></p>
-<h1 id="Part-1.-Read-the-simulation-inputs">Part 1. Read the simulation inputs<a class="anchor-link" href="#Part-1.-Read-the-simulation-inputs">¶</a></h1><h2 id="1.1.-Load-the-payoff-tables-and-agreement-counts">1.1. Load the payoff tables and agreement counts<a class="anchor-link" href="#1.1.-Load-the-payoff-tables-and-agreement-counts">¶</a></h2><h3 id="1.1.1.-Read-the-saved-run-totals">1.1.1. Read the saved run totals<a class="anchor-link" href="#1.1.1.-Read-the-saved-run-totals">¶</a></h3><p>The <em>'paper_generated_counts.csv'</em> file (<a href="data/raw/paper_generated_counts.csv"><code>data/raw/paper_generated_counts.csv</code></a>) gives one row per simulated structure. Each row gives the number of parties, issues, runs, and agreements. The named examples have a <em>'paper_canonical_payoffs.json'</em> file (<a href="data/raw/paper_canonical_payoffs.json"><code>data/raw/paper_canonical_payoffs.json</code></a>) and their own <em>'paper_canonical_counts.csv'</em> file (<a href="data/raw/paper_canonical_counts.csv"><code>data/raw/paper_canonical_counts.csv</code></a>). To repeat the original simulations, run <code>python -m scripts.paper --replay all</code> from this study folder, or replace <code>all</code> with one or more IDs from the count tables. The full run can take considerable time. Part 3 uses the included counts.</p>
+<h1 id="Part-1.-Read-the-simulation-inputs">Part 1. Read the simulation inputs<a class="anchor-link" href="#Part-1.-Read-the-simulation-inputs">¶</a></h1><p>We start with two sets of negotiations. One has computer-generated payoffs. The other uses payoff tables from named examples. For each structure, we load the number of simulations and how many ended in agreement. Part 3 uses those counts to calculate agreement rates.</p>
+<h2 id="1.1.-Load-the-payoff-tables-and-agreement-counts">1.1. Load the payoff tables and agreement counts<a class="anchor-link" href="#1.1.-Load-the-payoff-tables-and-agreement-counts">¶</a></h2><h3 id="1.1.1.-Read-the-saved-run-totals">1.1.1. Read the saved run totals<a class="anchor-link" href="#1.1.1.-Read-the-saved-run-totals">¶</a></h3><p>The two count files in <code>data/raw/</code> have one row per negotiation structure, with the numbers of parties, issues, runs, and agreements. <code>paper_canonical_payoffs.json</code> contains the payoff tables for the named examples.</p>
+<p>To repeat the simulations, run <code>python -m scripts.paper --replay all</code> from this study folder. Replace <code>all</code> with a structure ID from a count file to repeat just that structure's runs. Allow extra time for the full run.</p>
 </div>
 </div>
 </div>
@@ -7431,45 +7438,45 @@ a.anchor-link {
 <div class="jp-OutputArea-child">
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
 <style type="text/css">
-#T_cb70f th {
+#T_c92f9 th {
   background: #f4eff7;
   color: #32174f;
 }
-#T_cb70f td {
+#T_c92f9 td {
   border-bottom: 1px solid #e8e1ed;
 }
 </style>
-<table id="T_cb70f">
+<table id="T_c92f9">
 <thead>
 <tr>
-<th class="col_heading level0 col0" id="T_cb70f_level0_col0">Structure ID</th>
-<th class="col_heading level0 col1" id="T_cb70f_level0_col1">Parties</th>
-<th class="col_heading level0 col2" id="T_cb70f_level0_col2">Issues</th>
-<th class="col_heading level0 col3" id="T_cb70f_level0_col3">Runs</th>
-<th class="col_heading level0 col4" id="T_cb70f_level0_col4">Agreements</th>
+<th class="col_heading level0 col0" id="T_c92f9_level0_col0">Structure ID</th>
+<th class="col_heading level0 col1" id="T_c92f9_level0_col1">Parties</th>
+<th class="col_heading level0 col2" id="T_c92f9_level0_col2">Issues</th>
+<th class="col_heading level0 col3" id="T_c92f9_level0_col3">Runs</th>
+<th class="col_heading level0 col4" id="T_c92f9_level0_col4">Agreements</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td class="data row0 col0" id="T_cb70f_row0_col0">random_01_M=10_N=2</td>
-<td class="data row0 col1" id="T_cb70f_row0_col1">2</td>
-<td class="data row0 col2" id="T_cb70f_row0_col2">10</td>
-<td class="data row0 col3" id="T_cb70f_row0_col3">1000</td>
-<td class="data row0 col4" id="T_cb70f_row0_col4">1000</td>
+<td class="data row0 col0" id="T_c92f9_row0_col0">random_01_M=10_N=2</td>
+<td class="data row0 col1" id="T_c92f9_row0_col1">2</td>
+<td class="data row0 col2" id="T_c92f9_row0_col2">10</td>
+<td class="data row0 col3" id="T_c92f9_row0_col3">1000</td>
+<td class="data row0 col4" id="T_c92f9_row0_col4">1000</td>
 </tr>
 <tr>
-<td class="data row1 col0" id="T_cb70f_row1_col0">random_02_M=10_N=2</td>
-<td class="data row1 col1" id="T_cb70f_row1_col1">2</td>
-<td class="data row1 col2" id="T_cb70f_row1_col2">10</td>
-<td class="data row1 col3" id="T_cb70f_row1_col3">1000</td>
-<td class="data row1 col4" id="T_cb70f_row1_col4">1000</td>
+<td class="data row1 col0" id="T_c92f9_row1_col0">random_02_M=10_N=2</td>
+<td class="data row1 col1" id="T_c92f9_row1_col1">2</td>
+<td class="data row1 col2" id="T_c92f9_row1_col2">10</td>
+<td class="data row1 col3" id="T_c92f9_row1_col3">1000</td>
+<td class="data row1 col4" id="T_c92f9_row1_col4">1000</td>
 </tr>
 <tr>
-<td class="data row2 col0" id="T_cb70f_row2_col0">random_03_M=10_N=2</td>
-<td class="data row2 col1" id="T_cb70f_row2_col1">2</td>
-<td class="data row2 col2" id="T_cb70f_row2_col2">10</td>
-<td class="data row2 col3" id="T_cb70f_row2_col3">1000</td>
-<td class="data row2 col4" id="T_cb70f_row2_col4">1000</td>
+<td class="data row2 col0" id="T_c92f9_row2_col0">random_03_M=10_N=2</td>
+<td class="data row2 col1" id="T_c92f9_row2_col1">2</td>
+<td class="data row2 col2" id="T_c92f9_row2_col2">10</td>
+<td class="data row2 col3" id="T_c92f9_row2_col3">1000</td>
+<td class="data row2 col4" id="T_c92f9_row2_col4">1000</td>
 </tr>
 </tbody>
 </table>
@@ -7490,7 +7497,8 @@ a.anchor-link {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p><a id="grid"></a></p>
-<h1 id="Part-2.-Calculate-search-complexity">Part 2. Calculate search complexity<a class="anchor-link" href="#Part-2.-Calculate-search-complexity">¶</a></h1><h2 id="2.1.-Measure-the-bargaining-zone-and-improving-paths">2.1. Measure the bargaining zone and improving paths<a class="anchor-link" href="#2.1.-Measure-the-bargaining-zone-and-improving-paths">¶</a></h2><h3 id="2.1.1.-Build-the-payoff-grid">2.1.1. Build the payoff grid<a class="anchor-link" href="#2.1.1.-Build-the-payoff-grid">¶</a></h3><p>The <em>'grid.py'</em> script (<a href="scripts/grid.py"><code>scripts/grid.py</code></a>) rebuilds payoff tables for each combination of 2–11 parties and 2–11 issues. It checks whether one-issue changes can increase approvals or, when approvals are tied, choose more options that everyone prefers. It saves the measures for every table to <code>data/processed/scenario_grid.csv</code> and summarises them by number of parties and issues. <a href="METHODS.md#score-the-payoff-tables">Measure definitions and formulas</a></p>
+<h1 id="Part-2.-Calculate-search-complexity">Part 2. Calculate search complexity<a class="anchor-link" href="#Part-2.-Calculate-search-complexity">¶</a></h1><p>How does search complexity change as we add parties or issues? We generate 1,000 payoff tables for each combination of 2 to 11 parties and 2 to 11 issues. We score each table and use the resulting 100,000 rows for the figures in this part. Part 3 uses the separate set of structures with agreement counts from Part 1.</p>
+<h2 id="2.1.-Measure-the-bargaining-zone-and-improving-paths">2.1. Measure the bargaining zone and improving paths<a class="anchor-link" href="#2.1.-Measure-the-bargaining-zone-and-improving-paths">¶</a></h2><h3 id="2.1.1.-Build-the-payoff-grid">2.1.1. Build the payoff grid<a class="anchor-link" href="#2.1.1.-Build-the-payoff-grid">¶</a></h3><p>For each possible offer, <code>grid.py</code> counts how many parties would accept. It then checks whether we can get to the bargaining zone by changing one issue at a time. A change must increase the number of approvals or, if the number stays the same, increase the number of choices that everyone prefers. The code saves one row per payoff table in <code>data/processed/scenario_grid.csv</code>. Section 2.2 uses these rows to make the figures. <a href="METHODS.md#score-the-payoff-tables">Measure definitions and formulas</a></p>
 </div>
 </div>
 </div>
@@ -7540,7 +7548,7 @@ a.anchor-link {
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2 id="2.2.-Summarise-the-payoff-grid">2.2. Summarise the payoff grid<a class="anchor-link" href="#2.2.-Summarise-the-payoff-grid">¶</a></h2><h3 id="2.2.1.-Show-the-distributions">2.2.1. Show the distributions<a class="anchor-link" href="#2.2.1.-Show-the-distributions">¶</a></h3><p>The <em>'grid_figures.py'</em> script (<a href="scripts/grid_figures.py"><code>scripts/grid_figures.py</code></a>) plots search complexity across the full grid and compares two-party and five-party negotiations at the same number of issues.</p>
+<h2 id="2.2.-Summarise-the-payoff-grid">2.2. Summarise the payoff grid<a class="anchor-link" href="#2.2.-Summarise-the-payoff-grid">¶</a></h2><h3 id="2.2.1.-Show-the-distributions">2.2.1. Show the distributions<a class="anchor-link" href="#2.2.1.-Show-the-distributions">¶</a></h3><p>The first figure shows the full range of search complexity. The second holds the number of issues at ten and compares structures with two and five parties.</p>
 </div>
 </div>
 </div>
@@ -7580,7 +7588,7 @@ a.anchor-link {
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="2.2.2.-Show-the-breakdown-by-parties-and-issues">2.2.2. Show the breakdown by parties and issues<a class="anchor-link" href="#2.2.2.-Show-the-breakdown-by-parties-and-issues">¶</a></h3><p>The same script plots average search complexity and the share of structures with zero search complexity for each combination of parties and issues.</p>
+<h3 id="2.2.2.-Show-the-breakdown-by-parties-and-issues">2.2.2. Show the breakdown by parties and issues<a class="anchor-link" href="#2.2.2.-Show-the-breakdown-by-parties-and-issues">¶</a></h3><p>For each combination of parties and issues, the heatmaps show average search complexity and how many structures have a score of zero.</p>
 </div>
 </div>
 </div>
@@ -7621,7 +7629,8 @@ a.anchor-link {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p><a id="agreement"></a></p>
-<h1 id="Part-3.-Compare-the-simulated-agreement-rates">Part 3. Compare the simulated agreement rates<a class="anchor-link" href="#Part-3.-Compare-the-simulated-agreement-rates">¶</a></h1><h2 id="3.1.-Link-the-simulation-counts-to-the-payoff-tables">3.1. Link the simulation counts to the payoff tables<a class="anchor-link" href="#3.1.-Link-the-simulation-counts-to-the-payoff-tables">¶</a></h2><h3 id="3.1.1.-Rebuild-the-analysis-inputs">3.1.1. Rebuild the analysis inputs<a class="anchor-link" href="#3.1.1.-Rebuild-the-analysis-inputs">¶</a></h3><p>The <em>'paper.py'</em> script (<a href="scripts/paper.py"><code>scripts/paper.py</code></a>) rebuilds the payoff measures and joins them to the counts from Part 1. It saves <code>data/processed/generated.csv</code> and <code>data/processed/canonical.csv</code> and fits the models used below. This code block previews the named examples. The original simulator is the <em>'negotiation_search_engine.py'</em> script (<a href="scripts/supporting/negotiation_search_engine.py"><code>scripts/supporting/negotiation_search_engine.py</code></a>). <a href="METHODS.md#rerun-an-original-simulation">How to replay runs</a></p>
+<h1 id="Part-3.-Compare-the-simulated-agreement-rates">Part 3. Compare the simulated agreement rates<a class="anchor-link" href="#Part-3.-Compare-the-simulated-agreement-rates">¶</a></h1><p>We put each structure's payoff measures and its agreement rate in the same row. Then we estimate the relationship across the structures and check it again where every structure has the same number of acceptable offers. This lets us ask whether search complexity tells us anything beyond that count.</p>
+<h2 id="3.1.-Link-the-simulation-counts-to-the-payoff-tables">3.1. Link the simulation counts to the payoff tables<a class="anchor-link" href="#3.1.-Link-the-simulation-counts-to-the-payoff-tables">¶</a></h2><h3 id="3.1.1.-Rebuild-the-analysis-inputs">3.1.1. Rebuild the analysis inputs<a class="anchor-link" href="#3.1.1.-Rebuild-the-analysis-inputs">¶</a></h3><p><code>paper.py</code> matches the payoff measures to the counts from Part 1 and saves the generated structures in <code>data/processed/generated.csv</code> and the named examples in <code>data/processed/canonical.csv</code>. The code below previews the named examples. Section 3.2 uses the generated structures to estimate the relationship.</p>
 </div>
 </div>
 </div>
@@ -7654,62 +7663,62 @@ a.anchor-link {
 <div class="jp-OutputArea-child">
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
 <style type="text/css">
-#T_a42d4 th {
+#T_cc42d th {
   background: #f4eff7;
   color: #32174f;
 }
-#T_a42d4 td {
+#T_cc42d td {
   border-bottom: 1px solid #e8e1ed;
 }
 </style>
-<table id="T_a42d4">
+<table id="T_cc42d">
 <thead>
 <tr>
-<th class="col_heading level0 col0" id="T_a42d4_level0_col0">Example</th>
-<th class="col_heading level0 col1" id="T_a42d4_level0_col1">People</th>
-<th class="col_heading level0 col2" id="T_a42d4_level0_col2">Issues</th>
-<th class="col_heading level0 col3" id="T_a42d4_level0_col3">Acceptable offers</th>
-<th class="col_heading level0 col4" id="T_a42d4_level0_col4">Zone share</th>
-<th class="col_heading level0 col5" id="T_a42d4_level0_col5">Search complexity</th>
-<th class="col_heading level0 col6" id="T_a42d4_level0_col6">Agreements / runs</th>
+<th class="col_heading level0 col0" id="T_cc42d_level0_col0">Example</th>
+<th class="col_heading level0 col1" id="T_cc42d_level0_col1">People</th>
+<th class="col_heading level0 col2" id="T_cc42d_level0_col2">Issues</th>
+<th class="col_heading level0 col3" id="T_cc42d_level0_col3">Acceptable offers</th>
+<th class="col_heading level0 col4" id="T_cc42d_level0_col4">Zone share</th>
+<th class="col_heading level0 col5" id="T_cc42d_level0_col5">Search complexity</th>
+<th class="col_heading level0 col6" id="T_cc42d_level0_col6">Agreements / runs</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td class="data row0 col0" id="T_a42d4_row0_col0">Fillmore Lawns</td>
-<td class="data row0 col1" id="T_a42d4_row0_col1">6</td>
-<td class="data row0 col2" id="T_a42d4_row0_col2">5</td>
-<td class="data row0 col3" id="T_a42d4_row0_col3">1</td>
-<td class="data row0 col4" id="T_a42d4_row0_col4">0.08%</td>
-<td class="data row0 col5" id="T_a42d4_row0_col5">74.2%</td>
-<td class="data row0 col6" id="T_a42d4_row0_col6">24/100</td>
+<td class="data row0 col0" id="T_cc42d_row0_col0">Fillmore Lawns</td>
+<td class="data row0 col1" id="T_cc42d_row0_col1">6</td>
+<td class="data row0 col2" id="T_cc42d_row0_col2">5</td>
+<td class="data row0 col3" id="T_cc42d_row0_col3">1</td>
+<td class="data row0 col4" id="T_cc42d_row0_col4">0.08%</td>
+<td class="data row0 col5" id="T_cc42d_row0_col5">74.2%</td>
+<td class="data row0 col6" id="T_cc42d_row0_col6">24/100</td>
 </tr>
 <tr>
-<td class="data row1 col0" id="T_a42d4_row1_col0">Fillmore Lawns, alternative reservations</td>
-<td class="data row1 col1" id="T_a42d4_row1_col1">6</td>
-<td class="data row1 col2" id="T_a42d4_row1_col2">5</td>
-<td class="data row1 col3" id="T_a42d4_row1_col3">20</td>
-<td class="data row1 col4" id="T_a42d4_row1_col4">1.67%</td>
-<td class="data row1 col5" id="T_a42d4_row1_col5">28.4%</td>
-<td class="data row1 col6" id="T_a42d4_row1_col6">98/100</td>
+<td class="data row1 col0" id="T_cc42d_row1_col0">Fillmore Lawns, alternative reservations</td>
+<td class="data row1 col1" id="T_cc42d_row1_col1">6</td>
+<td class="data row1 col2" id="T_cc42d_row1_col2">5</td>
+<td class="data row1 col3" id="T_cc42d_row1_col3">20</td>
+<td class="data row1 col4" id="T_cc42d_row1_col4">1.67%</td>
+<td class="data row1 col5" id="T_cc42d_row1_col5">28.4%</td>
+<td class="data row1 col6" id="T_cc42d_row1_col6">98/100</td>
 </tr>
 <tr>
-<td class="data row2 col0" id="T_a42d4_row2_col0">Harborco</td>
-<td class="data row2 col1" id="T_a42d4_row2_col1">6</td>
-<td class="data row2 col2" id="T_a42d4_row2_col2">5</td>
-<td class="data row2 col3" id="T_a42d4_row2_col3">12</td>
-<td class="data row2 col4" id="T_a42d4_row2_col4">1.67%</td>
-<td class="data row2 col5" id="T_a42d4_row2_col5">31.2%</td>
-<td class="data row2 col6" id="T_a42d4_row2_col6">97/100</td>
+<td class="data row2 col0" id="T_cc42d_row2_col0">Harborco</td>
+<td class="data row2 col1" id="T_cc42d_row2_col1">6</td>
+<td class="data row2 col2" id="T_cc42d_row2_col2">5</td>
+<td class="data row2 col3" id="T_cc42d_row2_col3">12</td>
+<td class="data row2 col4" id="T_cc42d_row2_col4">1.67%</td>
+<td class="data row2 col5" id="T_cc42d_row2_col5">31.2%</td>
+<td class="data row2 col6" id="T_cc42d_row2_col6">97/100</td>
 </tr>
 <tr>
-<td class="data row3 col0" id="T_a42d4_row3_col0">New Recruit</td>
-<td class="data row3 col1" id="T_a42d4_row3_col1">2</td>
-<td class="data row3 col2" id="T_a42d4_row3_col2">8</td>
-<td class="data row3 col3" id="T_a42d4_row3_col3">2552</td>
-<td class="data row3 col4" id="T_a42d4_row3_col4">0.65%</td>
-<td class="data row3 col5" id="T_a42d4_row3_col5">34.1%</td>
-<td class="data row3 col6" id="T_a42d4_row3_col6">100/100</td>
+<td class="data row3 col0" id="T_cc42d_row3_col0">New Recruit</td>
+<td class="data row3 col1" id="T_cc42d_row3_col1">2</td>
+<td class="data row3 col2" id="T_cc42d_row3_col2">8</td>
+<td class="data row3 col3" id="T_cc42d_row3_col3">2552</td>
+<td class="data row3 col4" id="T_cc42d_row3_col4">0.65%</td>
+<td class="data row3 col5" id="T_cc42d_row3_col5">34.1%</td>
+<td class="data row3 col6" id="T_cc42d_row3_col6">100/100</td>
 </tr>
 </tbody>
 </table>
@@ -7723,7 +7732,7 @@ a.anchor-link {
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2 id="3.2.-Estimate-the-relationship-with-search-complexity">3.2. Estimate the relationship with search complexity<a class="anchor-link" href="#3.2.-Estimate-the-relationship-with-search-complexity">¶</a></h2><h3 id="3.2.1.-Compare-the-two-estimates">3.2.1. Compare the two estimates<a class="anchor-link" href="#3.2.1.-Compare-the-two-estimates">¶</a></h3><p>The code block below displays the pooled regression and a comparison holding the number of acceptable offers fixed. The outcome is the agreement rate in percentage points. Each estimate gives the difference per standard deviation of search complexity. <a href="METHODS.md#compare-agreement-rates">Models and confidence intervals</a></p>
+<h2 id="3.2.-Estimate-the-relationship-with-search-complexity">3.2. Estimate the relationship with search complexity<a class="anchor-link" href="#3.2.-Estimate-the-relationship-with-search-complexity">¶</a></h2><h3 id="3.2.1.-Compare-the-two-estimates">3.2.1. Compare the two estimates<a class="anchor-link" href="#3.2.1.-Compare-the-two-estimates">¶</a></h3><p>The first estimate uses all generated structures in the agreement analysis. The second uses only six-party, ten-issue structures with exactly two acceptable offers. Each estimate gives the change in agreement rate in percentage points for a one-standard-deviation increase in search complexity. <a href="METHODS.md#compare-agreement-rates">Models and confidence intervals</a></p>
 </div>
 </div>
 </div>
@@ -7756,38 +7765,38 @@ a.anchor-link {
 <div class="jp-OutputArea-child">
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
 <style type="text/css">
-#T_6f836 th {
+#T_9165f th {
   background: #f4eff7;
   color: #32174f;
 }
-#T_6f836 td {
+#T_9165f td {
   border-bottom: 1px solid #e8e1ed;
 }
 </style>
-<table id="T_6f836">
+<table id="T_9165f">
 <thead>
 <tr>
-<th class="col_heading level0 col0" id="T_6f836_level0_col0">Sample</th>
-<th class="col_heading level0 col1" id="T_6f836_level0_col1">Configurations</th>
-<th class="col_heading level0 col2" id="T_6f836_level0_col2">Change in agreement (pp)</th>
-<th class="col_heading level0 col3" id="T_6f836_level0_col3">95% CI (pp)</th>
-<th class="col_heading level0 col4" id="T_6f836_level0_col4">p</th>
+<th class="col_heading level0 col0" id="T_9165f_level0_col0">Sample</th>
+<th class="col_heading level0 col1" id="T_9165f_level0_col1">Configurations</th>
+<th class="col_heading level0 col2" id="T_9165f_level0_col2">Change in agreement (pp)</th>
+<th class="col_heading level0 col3" id="T_9165f_level0_col3">95% CI (pp)</th>
+<th class="col_heading level0 col4" id="T_9165f_level0_col4">p</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td class="data row0 col0" id="T_6f836_row0_col0">Pooled across 17 party and issue combinations</td>
-<td class="data row0 col1" id="T_6f836_row0_col1">17,000</td>
-<td class="data row0 col2" id="T_6f836_row0_col2">-22.87</td>
-<td class="data row0 col3" id="T_6f836_row0_col3">-23.49 to -22.24</td>
-<td class="data row0 col4" id="T_6f836_row0_col4">&lt; .001</td>
+<td class="data row0 col0" id="T_9165f_row0_col0">Pooled across 17 party and issue combinations</td>
+<td class="data row0 col1" id="T_9165f_row0_col1">17,000</td>
+<td class="data row0 col2" id="T_9165f_row0_col2">-22.87</td>
+<td class="data row0 col3" id="T_9165f_row0_col3">-23.49 to -22.24</td>
+<td class="data row0 col4" id="T_9165f_row0_col4">&lt; .001</td>
 </tr>
 <tr>
-<td class="data row1 col0" id="T_6f836_row1_col0">Six parties and ten issues, exactly two acceptable packages</td>
-<td class="data row1 col1" id="T_6f836_row1_col1">96</td>
-<td class="data row1 col2" id="T_6f836_row1_col2">-14.40</td>
-<td class="data row1 col3" id="T_6f836_row1_col3">-18.42 to -10.38</td>
-<td class="data row1 col4" id="T_6f836_row1_col4">&lt; .001</td>
+<td class="data row1 col0" id="T_9165f_row1_col0">Six parties and ten issues, exactly two acceptable packages</td>
+<td class="data row1 col1" id="T_9165f_row1_col1">96</td>
+<td class="data row1 col2" id="T_9165f_row1_col2">-14.40</td>
+<td class="data row1 col3" id="T_9165f_row1_col3">-18.42 to -10.38</td>
+<td class="data row1 col4" id="T_9165f_row1_col4">&lt; .001</td>
 </tr>
 </tbody>
 </table>
@@ -7844,7 +7853,7 @@ a.anchor-link {
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="3.2.3.-Show-two-contrasting-payoff-tables">3.2.3. Show two contrasting payoff tables<a class="anchor-link" href="#3.2.3.-Show-two-contrasting-payoff-tables">¶</a></h3><p>The code block below displays the two structures selected by the analysis script to compare agreement rates at a smaller and a larger bargaining zone size.</p>
+<h3 id="3.2.3.-Show-two-contrasting-payoff-tables">3.2.3. Show two contrasting payoff tables<a class="anchor-link" href="#3.2.3.-Show-two-contrasting-payoff-tables">¶</a></h3><p>The table below shows two examples selected by the analysis code to compare agreement rates when one structure has fewer acceptable offers than the other.</p>
 </div>
 </div>
 </div>
@@ -7873,36 +7882,36 @@ a.anchor-link {
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
 <style type="text/css">
 </style>
-<table id="T_2d398">
+<table id="T_4cc81">
 <thead>
 <tr>
-<th class="col_heading level0 col0" id="T_2d398_level0_col0">Comparison</th>
-<th class="col_heading level0 col1" id="T_2d398_level0_col1">Scenario</th>
-<th class="col_heading level0 col2" id="T_2d398_level0_col2">Zone size</th>
-<th class="col_heading level0 col3" id="T_2d398_level0_col3">Complexity</th>
-<th class="col_heading level0 col4" id="T_2d398_level0_col4">Agreements</th>
-<th class="col_heading level0 col5" id="T_2d398_level0_col5">Runs</th>
-<th class="col_heading level0 col6" id="T_2d398_level0_col6">Agreement</th>
+<th class="col_heading level0 col0" id="T_4cc81_level0_col0">Comparison</th>
+<th class="col_heading level0 col1" id="T_4cc81_level0_col1">Scenario</th>
+<th class="col_heading level0 col2" id="T_4cc81_level0_col2">Zone size</th>
+<th class="col_heading level0 col3" id="T_4cc81_level0_col3">Complexity</th>
+<th class="col_heading level0 col4" id="T_4cc81_level0_col4">Agreements</th>
+<th class="col_heading level0 col5" id="T_4cc81_level0_col5">Runs</th>
+<th class="col_heading level0 col6" id="T_4cc81_level0_col6">Agreement</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td class="data row0 col0" id="T_2d398_row0_col0">Smaller zone</td>
-<td class="data row0 col1" id="T_2d398_row0_col1">random_740_M=10_N=6</td>
-<td class="data row0 col2" id="T_2d398_row0_col2">6</td>
-<td class="data row0 col3" id="T_2d398_row0_col3">50.0%</td>
-<td class="data row0 col4" id="T_2d398_row0_col4">1000</td>
-<td class="data row0 col5" id="T_2d398_row0_col5">1000</td>
-<td class="data row0 col6" id="T_2d398_row0_col6">100.0%</td>
+<td class="data row0 col0" id="T_4cc81_row0_col0">Smaller zone</td>
+<td class="data row0 col1" id="T_4cc81_row0_col1">random_740_M=10_N=6</td>
+<td class="data row0 col2" id="T_4cc81_row0_col2">6</td>
+<td class="data row0 col3" id="T_4cc81_row0_col3">50.0%</td>
+<td class="data row0 col4" id="T_4cc81_row0_col4">1000</td>
+<td class="data row0 col5" id="T_4cc81_row0_col5">1000</td>
+<td class="data row0 col6" id="T_4cc81_row0_col6">100.0%</td>
 </tr>
 <tr>
-<td class="data row1 col0" id="T_2d398_row1_col0">Larger zone</td>
-<td class="data row1 col1" id="T_2d398_row1_col1">random_313_M=10_N=6</td>
-<td class="data row1 col2" id="T_2d398_row1_col2">9</td>
-<td class="data row1 col3" id="T_2d398_row1_col3">68.0%</td>
-<td class="data row1 col4" id="T_2d398_row1_col4">334</td>
-<td class="data row1 col5" id="T_2d398_row1_col5">1000</td>
-<td class="data row1 col6" id="T_2d398_row1_col6">33.4%</td>
+<td class="data row1 col0" id="T_4cc81_row1_col0">Larger zone</td>
+<td class="data row1 col1" id="T_4cc81_row1_col1">random_313_M=10_N=6</td>
+<td class="data row1 col2" id="T_4cc81_row1_col2">9</td>
+<td class="data row1 col3" id="T_4cc81_row1_col3">68.0%</td>
+<td class="data row1 col4" id="T_4cc81_row1_col4">334</td>
+<td class="data row1 col5" id="T_4cc81_row1_col5">1000</td>
+<td class="data row1 col6" id="T_4cc81_row1_col6">33.4%</td>
 </tr>
 </tbody>
 </table>
