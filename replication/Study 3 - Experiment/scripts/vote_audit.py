@@ -108,6 +108,7 @@ def score_votes(inputs):
         else:
             reason = 'Saved votes do not establish acceptance of a qualifying offer made during negotiation'
         decisions.append(dict(trial=group, vote_agreement=bool(qualifying),
+                              acceptances=evidence.get('acceptances', 0),
                               vote_agreement_offer=evidence['offer'] if qualifying else '',
                               seconds_after_close=evidence['seconds_after_close']
                               if (evidence.get('seconds_after_close') or 0) > 0 else None,

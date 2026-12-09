@@ -138,7 +138,7 @@
     "scripts/run_notebook.py": "5d3a8aa7f107a889f9eaff1d1bb3f8f5e020ea5de0485220d73a5a544a931475",
     "scripts/score_offers.py": "487892add99e2704bcf7af9ae4d207c7f14f8383302f44f8f41617a9d558775a",
     "scripts/validate_materials.py": "c487c83ce5cc6ea89e2108d1fde966c8010b945ee4238079f2d36af6cd17e8f9",
-    "scripts/vote_audit.py": "7097041d937694fc86eced7d8b5624707caa0c1ce3e29d52f9a3c3f8a441af7c",
+    "scripts/vote_audit.py": "8e70b3ccf237094f36e22d427fab0ba43cf77a2008754a358237f47ed5133a5c",
     "software": {
       "python": "3.12.14",
       "pandas": "3.0.1",
