@@ -8,6 +8,7 @@ from pathlib import Path
 import pandas as pd
 from scipy.stats import fisher_exact, norm
 
+from .empirica_exports import combine_exports, prepare_tables
 from .replication_cache import cached_build
 from .prepare_trials import HERE, write_trial_rows
 from .prepare_experiment import prepare_groups
@@ -15,7 +16,8 @@ from .review_agreements import EVIDENCE
 from .score_offers import MATERIALS, payoff_spaces, score_trials
 
 ROOT = HERE.parent
-RAW = ROOT / 'data/raw/empirica_tables.json'
+RAW = ROOT / 'data/raw'
+EXPORTS = ROOT / 'data/empirica_exports.json'
 ACTIVITY = ROOT / 'data/analysis_evidence.json'
 CACHE = ROOT / 'outputs'
 FILES = ('trials_unscored.csv', 'trials.csv', 'joint_payoffs.csv', 'geometry.csv',
@@ -81,14 +83,17 @@ def run(output=CACHE, *, force=False):
 
         materials = read(MATERIALS)
         _, spaces = payoff_spaces(MATERIALS)
-        groups, checks = prepare_groups(read(RAW), read(ACTIVITY), read(EVIDENCE)['cases'],
+        manifest = read(EXPORTS)
+        combined, _ = combine_exports(RAW, manifest)
+        tables = prepare_tables(combined, manifest)
+        groups, checks = prepare_groups(tables, read(ACTIVITY), read(EVIDENCE)['cases'],
                                        materials['issues'], materials['roles'], spaces)
         pd.DataFrame(checks).to_csv(flags, index=False, lineterminator='\n')
         write_trial_rows(unscored, groups)
         score_trials(unscored, MATERIALS, trials, payoffs, geometry, output_review=review)
         compare(pd.read_csv(trials)).to_csv(results, index=False, lineterminator='\n')
 
-    inputs = [RAW, ACTIVITY, MATERIALS, EVIDENCE, *HERE.glob('*.py')]
+    inputs = [*RAW.glob('*/*.csv'), EXPORTS, ACTIVITY, MATERIALS, EVIDENCE, *HERE.glob('*.py')]
     return cached_build(output, inputs, FILES, build, force=force, packages=('pandas', 'scipy'),
                         processed=('trials_unscored.csv', 'trials.csv', 'joint_payoffs.csv', 'geometry.csv'))
 

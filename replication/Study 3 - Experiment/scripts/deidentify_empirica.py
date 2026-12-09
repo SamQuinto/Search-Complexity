@@ -1,134 +1,164 @@
-"""Remove identity and calendar time from a Main-study export.
+"""Write one de-identified folder per original Empirica export.
 
-Use only inside the private archive. This step retains group, player, stage and
-offer records in the supplied export scope. It does not choose analysis groups,
-score offers or assign outcomes. It drops free text, URLs and direct IDs.
+Supply consistent replacement IDs and a common time shift for all input ZIPs.
+The export step leaves rows and their order intact. It replaces IDs and removes
+personal text, media and device links, and fields carrying private server data.
+Keep the original exports and the ID map in restricted storage.
 """
-from datetime import datetime
+from collections import defaultdict
+from datetime import datetime, timedelta
+import csv
+import io
 import json
-from random import SystemRandom
+from pathlib import Path
 import re
+from zipfile import ZipFile
 
 
-ROLES = {"Party A", "Party B", "Party C"}
-VOTES = {"accept", "reject", "finalize", "continue", "cancel"}
-RANDOM = SystemRandom()
+JOIN_FIELDS = {'id', 'batchID', 'gameID', 'groupID', 'roundID', 'stageID', 'playerID',
+               'lobbyTimerID', 'lobbyTimerGameID', 'timerID', 'forceQuitBy'}
+STRUCTURED = {'heartbeat', 'quitLog', 'proposalHistory', 'treatment', 'roleScoresheet',
+              'roleNarrative', 'urlParams', 'participantIdentifier'}
+SAFE_FIELDS = {
+    'batch': {'initialized', 'status'},
+    'global': {'experimentOpen'},
+    'game': {'actualPlayerCount', 'ended', 'forceQuit', 'roundIndex', 'start', 'started',
+             'starting', 'status', 'treatmentName'},
+    'player': {'audioEnabled', 'bonus', 'ended', 'hasSeenReadRoleModal', 'hasSeenWelcomeModal',
+               'introDone', 'roleName', 'roleRP'},
+    'playerGame': set(),
+    'playerRound': set(),
+    'playerStage': {'submit'},
+    'round': {'agreementReached', 'ended', 'index', 'name', 'stageIndex', 'start'},
+    'stage': {'duration', 'ended', 'index', 'initialized', 'name', 'start', 'started', 'status'},
+}
+COMPACT = (',', ':')
+ROLE_NAMES = {'Party A', 'Party B', 'Party C'}
+STAGE_NAMES = {'Read Negotiation Role', 'Ready To Negotiate', 'Time To Negotiate'}
+VOTES = {'accept', 'reject', 'finalize', 'continue', 'cancel'}
+STATUS = {'created', 'running', 'ended', 'terminated', 'starting', 'stopped', 'pending'}
+BOOL = {'true', 'false', 'yes', 'no', '1', '0'}
+NUMERIC = {'bonus', 'duration', 'actualPlayerCount', 'index', 'roundIndex', 'roleRP', 'stageIndex'}
 
 
-def unpack(value, default):
+def unpack(value, fallback):
+    return json.loads(value) if value else fallback
+
+
+def shift_time(value, milliseconds):
     if not value:
-        return default
-    return json.loads(value) if isinstance(value, str) else value
+        return ''
+    at = datetime.fromisoformat(value.replace('Z', '+00:00'))
+    return (at + timedelta(milliseconds=milliseconds)).isoformat().replace('+00:00', 'Z')
 
 
-def milliseconds(value):
-    if not value:
-        return None
-    if isinstance(value, (int, float)):
-        return value
-    return datetime.fromisoformat(value.replace("Z", "+00:00")).timestamp() * 1000
+def read_export(archive_path):
+    """Read standard Empirica tables with the source column order."""
+    tables = {}
+    csv.field_size_limit(max(csv.field_size_limit(), 20_000_000))
+    with ZipFile(archive_path) as archive:
+        for entry in archive.namelist():
+            table = Path(entry).stem
+            if table in SAFE_FIELDS and entry.endswith('.csv'):
+                reader = csv.DictReader(io.StringIO(archive.read(entry).decode('utf-8-sig')))
+                tables[table] = (reader.fieldnames, list(reader))
+    return tables
 
 
-def random_labels(ids, prefix):
-    items = sorted(set(ids))
-    RANDOM.shuffle(items)
-    return {value: f"{prefix}{i:05d}" for i, value in enumerate(items, 1)}
+def write_exports(exports, destination, aliases, participant_labels, shift_ms, issues, treatments):
+    """Apply the same privacy changes to each export and retain its own tables."""
+    unknown = {row[field] for export in exports.values() for _, rows in export.values()
+               for row in rows for field in JOIN_FIELDS if row.get(field)} - aliases.keys()
+    # IDs encode time, so assign the remaining aliases in random order.
+    from random import SystemRandom
+    rng = SystemRandom()
+    extra = sorted(unknown)
+    rng.shuffle(extra)
+    aliases = {**aliases, **{source: f'A{i:06d}' for i, source in enumerate(extra, 1)}}
 
+    offer_ids = defaultdict(set)
+    for export in exports.values():
+        for row in export.get('round', ([], []))[1]:
+            offer_ids[row['id']].update(str(offer.get('id', ''))
+                                       for offer in unpack(row.get('proposalHistory'), []))
+    # Preserve the original ordering of offer IDs within a round for tied timestamps.
+    offer_labels = {key: {value: f'O{i:04d}' for i, value in enumerate(sorted(ids))}
+                    for key, ids in offer_ids.items()}
 
-def deidentify(tables, groups, issues, condition_labels):
-    """Return safe tables and a private mapping needed to attach study evidence."""
-    links = [row for row in tables["playerGame"] if row["gameID"] in groups]
-    people = random_labels([row["playerID"] for row in links], "P")
-    players = [row for row in tables["player"] if row["id"] in people]
-    subjects = random_labels(
-        [row.get("participantIdentifier", "").strip().lower() for row in players if row.get("participantIdentifier")], "S",
-    )
-    stages = [row for row in tables["stage"] if row["gameID"] in groups]
-    stage_ids = random_labels([row["id"] for row in stages], "E")
-    shift = RANDOM.randrange(-1_500_000_000_000, -500_000_000_000)
+    def safe_payload(field, value, row):
+        if field == 'participantIdentifier':
+            return participant_labels[value.strip().lower()]
+        if field == 'roleNarrative':
+            return '[removed]'
+        if field == 'urlParams':
+            return '{"devKey":"[removed]"}' if unpack(value, {}).get('devKey') else '{}'
+        parsed = unpack(value, {})
+        if field == 'treatment':
+            allowed = {'negotiateTime', 'prepTime', 'readyTime', 'playerCount'}
+            return json.dumps({k: v for k, v in parsed.items() if k in allowed and type(v) in (int, float)}, separators=COMPACT)
+        if field == 'roleScoresheet':
+            scorecard = {}
+            for issue, options in parsed.items():
+                if issue not in issues or not isinstance(options, list):
+                    continue
+                scorecard[issue] = [{key: option[key] for key in ('option', 'score') if key in option}
+                                    for option in options if option.get('option') in {'Include', 'Exclude'}
+                                    and type(option.get('score')) in (int, float)]
+            return json.dumps(scorecard or ({'removed': True} if parsed else {}), separators=COMPACT)
+        if field == 'heartbeat':
+            return json.dumps([at + shift_ms for at in parsed if type(at) in (float, int)], separators=COMPACT)
+        if field == 'quitLog':
+            return json.dumps([{'by': aliases[item['by']], 'event': item['event'],
+                                'timestamp': item['timestamp'] + shift_ms} for item in parsed
+                               if item.get('by') in aliases and item.get('event') in {'initiated', 'canceled'}
+                               and type(item.get('timestamp')) in (int, float)], separators=COMPACT)
+        offers = []
+        for offer in parsed:
+            choices = offer.get('options')
+            item = {'id': offer_labels[row['id']][str(offer.get('id', ''))],
+                    'submittedBy': aliases.get(offer.get('submittedBy'))}
+            if isinstance(choices, dict) and set(choices) <= issues and all(str(v) in {'0', '1'} for v in choices.values()):
+                item['options'] = choices
+            for key in ('timestamp', 'agreedAt'):
+                if type(offer.get(key)) in (int, float):
+                    item[key] = offer[key] + shift_ms
+                elif offer.get(key) is True:
+                    item[key] = True
+            for key in ('initialVotes', 'finalVotes'):
+                if key in offer:
+                    item[key] = {aliases[player]: vote for player, vote in (offer[key] or {}).items()
+                                 if player in aliases and vote in VOTES}
+            offers.append(item)
+        return json.dumps(offers, separators=COMPACT)
 
-    def time(value):
-        at = milliseconds(value)
-        return at + shift if at is not None else None
+    def scrub(field, value, row):
+        if not value:
+            return ''
+        if field in JOIN_FIELDS:
+            return aliases[value]
+        if field.endswith('LastChangedAt'):
+            return shift_time(value, shift_ms)
+        if field in STRUCTURED:
+            return safe_payload(field, value, row)
+        if field == 'treatmentName':
+            return value if value in treatments else ''
+        if field == 'roleName':
+            return value if value in ROLE_NAMES else ''
+        if field == 'name':
+            return value if value in STAGE_NAMES else ''
+        if field in NUMERIC:
+            return value if re.fullmatch(r'-?\d+(?:\.\d+)?(?:[eE][+-]?\d+)?', value) else ''
+        return value if value.lower() in BOOL | STATUS else ''
 
-    def shape(rows, fields):
-        return {key: rows[key] for key in fields if key in rows}
-
-    def safe_window(row):
-        return {key: time(row.get(key)) for key in (
-            "startLastChangedAt", "endedLastChangedAt", "statusLastChangedAt",
-            "startedLastChangedAt", "forceQuitLastChangedAt",
-        ) if row.get(key)}
-
-    def safe_offer(offer, local_id):
-        choices = offer.get("options")
-        out = {"id": local_id, "timestamp": time(offer.get("timestamp")),
-               "submittedBy": people.get(offer.get("submittedBy")),
-               "options": ({key: value for key, value in choices.items()
-                           if key in issues and str(value) in {"0", "1"}}
-                           if isinstance(choices, dict) and set(choices).issubset(issues)
-                           and all(str(value) in {"0", "1"} for value in choices.values()) else None)}
-        for name in ("initialVotes", "finalVotes"):
-            out[name] = {people[key]: value for key, value in (offer.get(name) or {}).items()
-                         if key in people and value in VOTES}
-        if offer.get("agreedAt"):
-            out["agreedAt"] = True
-        return out
-
-    safe_rounds = []
-    for row in tables["round"]:
-        if row["gameID"] not in groups:
-            continue
-        history = unpack(row.get("proposalHistory"), [])
-        order = sorted({str(offer.get("id", "")) for offer in history})
-        offer_ids = {key: num for num, key in enumerate(order)}
-        safe_rounds.append({
-            "gameID": groups[row["gameID"]],
-            **shape(row, ("agreementReached",)),
-            "proposalHistoryLastChangedAt": time(row.get("proposalHistoryLastChangedAt")),
-            "proposalHistory": [safe_offer(offer, offer_ids[str(offer.get("id", ""))]) for offer in history],
-        })
-
-    safe_players = []
-    for row in players:
-        original_id = (row.get("participantIdentifier") or "").strip().lower()
-        scorecard = unpack(row.get("roleScoresheet"), {})
-        safe_players.append({
-            "id": people[row["id"]], "participantIdentifier": subjects.get(original_id),
-            "studyIDFormat": bool(re.fullmatch(r"[a-f0-9]{24}", original_id)),
-            "developerLink": bool(unpack(row.get("urlParams"), {}).get("devKey")),
-            "roleName": row.get("roleName") if row.get("roleName") in ROLES else None,
-            "roleMaterialsPresent": bool(scorecard and row.get("roleNarrative")),
-            "heartbeat": [time(value) for value in unpack(row.get("heartbeat"), []) if type(value) in (float, int)],
-            "hasSeenWelcomeModalLastChangedAt": time(row.get("hasSeenWelcomeModalLastChangedAt")),
-            **shape(row, ("hasSeenReadRoleModal", "hasSeenWelcomeModal", "bonus")),
-        })
-
-    games = []
-    for row in tables["game"]:
-        if row["id"] not in groups:
-            continue
-        settings = unpack(row.get("treatment"), {})
-        games.append({
-            "id": groups[row["id"]], "condition": condition_labels[row["treatmentName"]],
-            "negotiateTime": settings.get("negotiateTime"),
-            **shape(row, ("start", "ended", "status", "forceQuit")),
-            **safe_window(row),
-            "quitLog": [{"by": people.get(event.get("by")), "event": "initiated"}
-                        for event in unpack(row.get("quitLog"), [])
-                        if event.get("event") == "initiated" and event.get("by") in people],
-        })
-
-    output = {"game": games, "player": safe_players, "round": safe_rounds}
-    output["playerGame"] = [{"gameID": groups[r["gameID"]], "playerID": people[r["playerID"]]} for r in links]
-    output["stage"] = [
-        {"id": stage_ids[r["id"]], "gameID": groups[r["gameID"]],
-         **shape(r, ("name", "started", "ended", "duration")), **safe_window(r)}
-        for r in stages if r.get("name") in {"Read Negotiation Role", "Ready To Negotiate", "Time To Negotiate"}
-    ]
-    output["playerStage"] = [
-        {"stageID": stage_ids[r["stageID"]], "playerID": people[r["playerID"]],
-         **shape(r, ("submit",)), "submitLastChangedAt": time(r.get("submitLastChangedAt"))}
-        for r in tables.get("playerStage", []) if r["stageID"] in stage_ids and r["playerID"] in people
-    ]
-    return output, people, time
+    for name, export in exports.items():
+        folder = Path(destination) / name
+        folder.mkdir(parents=True, exist_ok=True)
+        for table, (header, rows) in export.items():
+            allowed = JOIN_FIELDS | SAFE_FIELDS[table]
+            if table in {'game', 'player', 'round'}:
+                allowed |= STRUCTURED
+            fields = [field for field in header if field.removesuffix('LastChangedAt') in allowed]
+            with (folder / f'{table}.csv').open('w', encoding='utf-8', newline='') as file:
+                writer = csv.DictWriter(file, fieldnames=fields, lineterminator='\n')
+                writer.writeheader()
+                writer.writerows({field: scrub(field, row[field], row) for field in fields} for row in rows)

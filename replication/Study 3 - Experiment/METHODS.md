@@ -9,7 +9,7 @@ Let `x = (x₁,…,x₉)` be an offer with one choice per issue. The set `Ω` co
 - **Bargaining zone.** The approval count is `A(x) = Σᵢ 1{uᵢ(x) > 0}`. The bargaining zone is `Z = {x ∈ Ω : A(x) = 3}`. Its size is `|Z|`.
 - **Search complexity.** A one-issue change `x → y` improves an offer when `A(y) > A(x)`. Start with all offers in `Z` and repeatedly add any offer that can reach a marked offer by one improving change. If the resulting set is `R`, search complexity is `1 − |R| / |Ω|`.
 
-The *'design.py'* script ([`scripts/design.py`](scripts/design.py)) scores the generated payoff tables and ranks pairs. In each of the three simulation summaries `k`, compute `d_k = rate_low,k − rate_high,k`. Of the eligible pairs, choose the pair maximizing `min_k d_k`. The *'archived_search_model.py'* script ([`scripts/archived_search_model.py`](scripts/archived_search_model.py)) produces the simulated runs. See the [matching requirements](materials/README.md#replay-the-dashboard-ranking) and [bonus checks](materials/payoff_scaling.md).
+The *'design.py'* script ([`scripts/design.py`](scripts/design.py)) scores the generated payoff tables and ranks pairs. In each of the three simulation summaries `k`, compute `d_k = rate_low,k − rate_high,k`. Of the eligible pairs, choose the pair maximizing `min_k d_k`. The *'negotiation_as_search_model.py'* script ([`scripts/negotiation_as_search_model.py`](scripts/negotiation_as_search_model.py)) produces the simulated runs. See the [matching requirements](materials/README.md#replay-the-dashboard-ranking) and [bonus checks](materials/payoff_scaling.md).
 
 ## Score the experimental outcomes
 

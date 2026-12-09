@@ -1,6 +1,6 @@
 # Study 2 data
 
-The [notebook](../02_archival_replication.ipynb) combines the records from earlier studies. One analysis row represents an experiment or an independently recruited sample.
+The [notebook](../02_archival_replication.ipynb) combines reported outcomes with the payoff tables used in earlier studies. One analysis row represents an experiment or an independently recruited sample.
 
 | File | What it contains |
 | --- | --- |

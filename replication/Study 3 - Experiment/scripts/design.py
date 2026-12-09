@@ -30,7 +30,7 @@ def candidate_measures(scenario):
 
 
 def compare_shortlist(design, model_counts):
-    """Rebuild the shortlist comparison using its archived agent simulations."""
+    """Rebuild the shortlist comparison using its saved agent-based simulations."""
     recorded = model_counts.groupby("base_scenario_id")[["agreements", "n_runs"]].sum()
     rates = recorded.agreements / recorded.n_runs
     measures = {key: candidate_measures(value) for key, value in design["candidates"].items()}
@@ -57,9 +57,9 @@ def build_treatments(design, materials, output, reference_points):
         role_file = f"study3_{arm}_search_complexity.json"
         # The saved file supplies the instructions and feature labels.
         template = json.loads((materials / role_file).read_text(encoding="utf-8"))
-        archived = design["candidates"][design["selected"][arm]]["issue_payoffs"]
+        original = design["candidates"][design["selected"][arm]]["issue_payoffs"]
         pre_scale_cents = [
-            [int(round(Decimal(str(value)) * 100)) for value in archived[i][1]]
+            [int(round(Decimal(str(value)) * 100)) for value in original[i][1]]
             for i in source["original_feature_positions"]
         ]
         assert pre_scale_cents == source["initial_include_scores_cents"]
@@ -78,8 +78,8 @@ def build_treatments(design, materials, output, reference_points):
             [[str(option["score"]) for option in by_name[name]["scoresheet"][issue]] for issue in points["issues"]]
             for name in points["roles"]
         ]
-        for derived, archived in zip(points["payoffs"][arm], reference_points["payoffs"][arm]):
-            assert [[Decimal(x) for x in pair] for pair in derived] == [[Decimal(x) for x in pair] for pair in archived]
+        for derived, expected in zip(points["payoffs"][arm], reference_points["payoffs"][arm]):
+            assert [[Decimal(x) for x in pair] for pair in derived] == [[Decimal(x) for x in pair] for pair in expected]
         (output / role_file).write_text(json.dumps(template, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     (output / "payoff_inputs.json").write_text(json.dumps(points, indent=2) + "\n", encoding="utf-8")
     return output / "payoff_inputs.json"
@@ -113,9 +113,9 @@ def score_pool(pool):
                          "search_complexity": complexity})
 
 
-def replay_archived_counts(design, model_counts):
+def rerun_saved_simulations(design, model_counts):
     """Rerun the six shortlisted setups with the saved model settings and seeds."""
-    from .archived_search_model import prepare_scenario, scenario_from_dict, simulate_once
+    from .negotiation_as_search_model import prepare_scenario, scenario_from_dict, simulate_once
 
     replayed = {}
     for setup, rows in model_counts.groupby("base_scenario_id", sort=False):
@@ -136,7 +136,7 @@ def replay_archived_counts(design, model_counts):
 
 
 def simulation_options(row):
-    """Use exactly the settings attached to an archived simulation row."""
+    """Use exactly the settings attached to an saved simulation row."""
     return dict(alpha=row.alpha, first_offer_rule=row.first_offer_rule,
                 reference_rule=row.reference_rule, search_distance=row.search_distance,
                 agreement_stopping_rule=row.agreement_stopping_rule)
@@ -192,9 +192,9 @@ def rebuild_payoff_pool(materials):
     original = pd.read_csv(materials / "design_pool_draws.csv.gz", float_precision="round_trip")
     archive = pd.read_csv(materials / "design_pool.csv.gz", float_precision="round_trip")
     if not (generation.setup.equals(original.setup) and generation.setup.equals(archive.setup)):
-        raise ValueError("The retained draw indices do not match the archived payoff table IDs.")
+        raise ValueError("The retained draw indices do not match the original payoff table IDs.")
     if not np.array_equal(points.reshape(-1, len(POINT_COLUMNS)), original[POINT_COLUMNS]):
-        raise ValueError("The random replay did not reproduce the archived unscaled payoffs.")
+        raise ValueError("The random replay did not reproduce the original unscaled payoffs.")
 
     scaled = np.empty_like(points)
     for start in range(0, len(points), 256):
@@ -213,7 +213,7 @@ def rebuild_payoff_pool(materials):
 
 def check_bonus_scaling(design, study_points, model_counts):
     """Check every offer and the matched simulations before and after bonus scaling."""
-    from .archived_search_model import prepare_scenario, scenario_from_dict, simulate_once
+    from .negotiation_as_search_model import prepare_scenario, scenario_from_dict, simulate_once
 
     audit, simulations = [], []
     for condition, source in design["scaling"].items():
@@ -236,8 +236,8 @@ def check_bonus_scaling(design, study_points, model_counts):
         zone_after, complexity_after = candidate_measures(updated)
         if (zone_before, complexity_before) != (zone_after, complexity_after):
             raise ValueError(f"Bonus scaling changed the bargaining zone or search complexity in {condition}.")
-        records = model_counts.loc[model_counts.base_scenario_id.eq(key)]
-        for row in records.itertuples(index=False):
+        scenario_runs = model_counts.loc[model_counts.base_scenario_id.eq(key)]
+        for row in scenario_runs.itertuples(index=False):
             options = simulation_options(row)
             saved_count = count_before = count_after = 0
             for seed in range(row.run_seed_first, row.run_seed_last + 1):
@@ -249,7 +249,7 @@ def check_bonus_scaling(design, study_points, model_counts):
                 count_before += unscaled["agreement"]
                 count_after += scaled["agreement"]
             if saved_count != row.n_runs or count_before != row.agreements or count_after != row.agreements:
-                raise ValueError(f"Bonus scaling replay disagrees with the archived counts in {condition}.")
+                raise ValueError(f"Bonus scaling replay disagrees with the saved counts in {condition}.")
             simulations.append(dict(condition=condition, **options, runs=row.n_runs,
                                     agreements_before=count_before, agreements_after=count_after,
                                     identical_offer_sequences=True))
@@ -257,9 +257,9 @@ def check_bonus_scaling(design, study_points, model_counts):
         audit.append(dict(condition=condition, offers_checked=len(after.payoffs),
                           bargaining_zone_before=zone_before, bargaining_zone_after=zone_after,
                           complexity_before=complexity_before, complexity_after=complexity_after,
-                          agreement_rate_before=records.agreements.sum() / records.n_runs.sum(),
+                          agreement_rate_before=scenario_runs.agreements.sum() / scenario_runs.n_runs.sum(),
                           agreement_rate_after=sum(row["agreements_after"] for row in simulations
-                                                   if row["condition"] == condition) / records.n_runs.sum(),
+                                                   if row["condition"] == condition) / scenario_runs.n_runs.sum(),
                           minimum_agreement_bonus=beneficial_offers.min(),
                           maximum_agreement_bonus=beneficial_offers.max(),
                           mean_agreement_bonus=beneficial_offers.mean()))
@@ -267,7 +267,7 @@ def check_bonus_scaling(design, study_points, model_counts):
 
 
 def rank_dashboard_pairs(source, scenario_scores):
-    """Replay the archived dashboard's strict matching and Smart recommendation."""
+    """Replay the design dashboard's strict matching and Smart recommendation."""
     candidates = pd.read_csv(source, float_precision="round_trip")
     scores = scenario_scores.set_index("setup")
     low = candidates.low_id.map(scores.search_complexity)
@@ -318,7 +318,7 @@ def rebuild_design(materials, output):
         raise ValueError("The dashboard rule did not reproduce the pair used in the study.")
     design["selected"] = selected
     record = pd.read_csv(materials / "design_simulation_counts.csv")
-    replay = replay_archived_counts(design, record)
+    replay = rerun_saved_simulations(design, record)
     shortlist = compare_shortlist(design, replay)
     points_file = build_treatments(design, materials, output / "design", read("payoff_inputs.json"))
     check, simulation_check = check_bonus_scaling(design, json.loads(points_file.read_text(encoding="utf-8")), record)

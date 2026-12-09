@@ -4,7 +4,7 @@
 
 For each retained table, we found the largest payoff any participant could receive among the offers that gave everyone positive points. We divided 9 by that payoff and multiplied every entry in the table by the result. A positive multiplier preserves every participant's ordering of offers and which offers beat the zero payoff from no agreement.
 
-The [design rebuild](../03_experiment_replication.ipynb#design) regenerates the original tables from the recorded random seeds and retained positions. It checks the scaled values against the archived tables and verifies bargaining zone size and search complexity for all 10,000 negotiation structures.
+The [design rebuild](../03_experiment_replication.ipynb#design) regenerates the original tables from the recorded random seeds and retained positions. It checks the scaled values against the original tables and verifies bargaining zone size and search complexity for all 10,000 negotiation structures.
 
 ## Set comparable bonus stakes for the chosen pair
 

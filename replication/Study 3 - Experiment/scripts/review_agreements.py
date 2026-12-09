@@ -52,4 +52,4 @@ def review(evidence, *, in_zone, app_outcome_missing):
         times = [item['saved_seconds_from_deadline'] for item in timely_snapshots]
         if max(times) - min(times) <= 60:
             return 'overlapping_equivalent_offers', 'Votes split across identical offers', timely_count
-    return '', 'Insufficient evidence in saved Empirica records', timely_count
+    return '', 'Insufficient evidence in the saved votes', timely_count

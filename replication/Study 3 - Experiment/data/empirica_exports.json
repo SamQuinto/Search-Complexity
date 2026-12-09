@@ -1,0 +1,65 @@
+{
+  "experiment_start": "1985-09-21T18:48:08.448000Z",
+  "treatments": {
+    "3-party-easy": "low",
+    "3-party-hard": "high"
+  },
+  "exports": [
+    {
+      "folder": "20261124T202614Z",
+      "use": "include"
+    },
+    {
+      "folder": "20261124T222323Z",
+      "use": "include"
+    },
+    {
+      "folder": "20261125T155446Z",
+      "use": "include"
+    },
+    {
+      "folder": "20261126T061235Z",
+      "use": "include"
+    },
+    {
+      "folder": "20261126T123451Z",
+      "use": "include"
+    },
+    {
+      "folder": "20261126T185210Z",
+      "use": "exclude"
+    },
+    {
+      "folder": "20261126T185453Z",
+      "use": "include"
+    },
+    {
+      "folder": "20261127T121441Z",
+      "use": "include"
+    },
+    {
+      "folder": "20261127T142108Z",
+      "use": "include"
+    },
+    {
+      "folder": "20261128T120521Z",
+      "use": "include"
+    },
+    {
+      "folder": "20261128T160746Z",
+      "use": "include"
+    },
+    {
+      "folder": "20261128T162148Z",
+      "use": "include"
+    },
+    {
+      "folder": "20261128T224229Z",
+      "use": "include"
+    },
+    {
+      "folder": "20261201T122643Z",
+      "use": "closeout"
+    }
+  ]
+}

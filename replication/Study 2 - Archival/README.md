@@ -2,7 +2,7 @@
 
 [Browser preview](02_archival_preview.html) · [Notebook](02_archival_replication.ipynb) · [Methods and formulas](METHODS.md)
 
-Combines the records from earlier studies and reproduces the agreement models and checks.
+Combines the reported outcomes and payoffs from earlier studies and reproduces the agreement models and checks.
 
 ## Run this study
 

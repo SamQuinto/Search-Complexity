@@ -1,14 +1,15 @@
 # Study 3 code
 
-The [notebook](../03_experiment_replication.ipynb) calls these scripts in the order below. The tables and code can also be opened in the [browser preview](../03_experiment_preview.html).
+The [notebook](../03_experiment_replication.ipynb) uses the scripts below. The tables and code can also be opened in the [browser preview](../03_experiment_preview.html).
 
 | Notebook step | Script | What it does |
 | --- | --- | --- |
 | 1.1–1.2 | [design.py](design.py) | Recreates the original payoff tables, checks the design rules, calculates the two structural measures, ranks the pairs, and scales the selected payoffs for bonuses. |
-| 1.1–1.2 | [archived_search_model.py](archived_search_model.py) | Runs simulated negotiations. Start at `prepare_scenario` for offer payoffs and `simulate_once` for the offers and outcome of one run. |
-| 2.1 | [deidentify_empirica.py](deidentify_empirica.py) | Replaces IDs, removes personal details, and shifts timestamps while preserving intervals. The notebook loads the export this code produced. |
-| 2.2 | [prepare_experiment.py](prepare_experiment.py) and [prepare_trials.py](prepare_trials.py) | Join group members, offers, and timing, apply the sample rules, and write the group CSV. |
-| 2.3 | [score_offers.py](score_offers.py) and [review_agreements.py](review_agreements.py) | Calculate payoffs for all possible offers, identify those in the bargaining zone, score each group's outcomes, and check records for recording errors. |
+| 1.1–1.2 | [negotiation_as_search_model.py](negotiation_as_search_model.py) | Runs simulated negotiations. Start at `prepare_scenario` for offer payoffs and `simulate_once` for the offers and outcome of one run. |
+| Before 2.1 | [deidentify_empirica.py](deidentify_empirica.py) | Makes the de-identified CSVs from the private exports. |
+| 2.1 | [empirica_exports.py](empirica_exports.py) | Combines dated exports and selects the Study 3 sessions. |
+| 2.2 | [prepare_experiment.py](prepare_experiment.py) | Joins group members, offers, and timing and applies the sample rules. The notebook saves the group CSV. |
+| 2.3 | [score_offers.py](score_offers.py) and [review_agreements.py](review_agreements.py) | Calculate payoffs for all possible offers, identify those in the bargaining zone, score each group's outcomes, and check whether the saved outcome matches the votes. |
 | 3.1 | [run.py](run.py) | Computes rates, differences, confidence intervals, and p values for the two group samples. |
 
 ## How search complexity is scored

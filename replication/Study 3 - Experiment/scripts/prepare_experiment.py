@@ -8,9 +8,9 @@ def yes(value):
     return value is True or value == "true" or value == "True"
 
 
-def by_group(records):
+def by_group(rows):
     groups = defaultdict(list)
-    for row in records:
+    for row in rows:
         groups[row["gameID"]].append(row)
     return groups
 
