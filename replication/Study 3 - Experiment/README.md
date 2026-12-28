@@ -4,6 +4,8 @@
 
 Selects the two negotiation structures, prepares the group data, and compares agreement and bargaining zone discovery.
 
+To check who had already taken part, open the [earlier participation CSV](data/prior_exposure.csv). The [data guide](data/README.md#how-to-check-earlier-participation) explains how to reproduce these exclusions without Python.
+
 ## Run this study
 
 Set up Python 3.12 using the [replication guide](../README.md). From the replication folder, run `python run_replication.py 3` with that environment's Python. From this study's folder, run `python scripts/run_notebook.py` instead. Both commands save the executed notebook and the browser preview.

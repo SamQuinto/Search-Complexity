@@ -8055,10 +8055,11 @@ a.anchor-link {
 <ul>
 <li><strong>Intention-to-treat (ITT).</strong> A group that finishes the negotiation enters the analysis if it has three different eligible participants who all opened their private role materials. We analyse each group as assigned, including when its session ends early.</li>
 <li><strong>Role access.</strong> We check <code>hasSeenReadRoleModal</code> in <code>player.csv</code> for a saved opening. If there’s no saved opening, we look for a <strong>Let’s Go</strong> click during negotiation, access to the role materials and payoff table, and an offer or vote by that participant.</li>
-<li><strong>Exclusions.</strong> Prolific screened out past participants. We also use <code>data/analysis_evidence.json</code> to exclude groups with a previously exposed participant or a technical interruption that left the outcome unknown.</li>
+<li><strong>Earlier participation.</strong> We used Prolific’s recruitment filters and checked for returning participants by matching IDs across sessions before removing the IDs. The code reads <a href="data/prior_exposure.csv">prior_exposure.csv</a> and marks the later group with <code>prior_exposure = True</code>. The preregistration excludes previous pilot participants. We also keep only the first participation in the main experiment.</li>
+<li><strong>Technical interruptions.</strong> We use <code>data/analysis_evidence.json</code> to exclude groups with a technical interruption that left the outcome unknown.</li>
 <li><strong>Negotiation active.</strong> An ITT group enters this analysis if all three members said a sentence, made an offer, or responded to an offer.</li>
 </ul>
-<p>The block saves which groups enter each analysis and prepares their offers for Section 2.3.</p>
+<p>The first table shows how many groups included a returning participant and how many we excluded for that reason alone. A group that already failed the role access check is counted only once. The block saves which groups enter each analysis and prepares their offers for Section 2.3.</p>
 </div>
 </div>
 </div>
@@ -8075,9 +8076,6 @@ a.anchor-link {
 <span class="n">processed</span><span class="o">.</span><span class="n">mkdir</span><span class="p">(</span><span class="n">parents</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">exist_ok</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
 <span class="n">group_csv</span> <span class="o">=</span> <span class="n">processed</span> <span class="o">/</span> <span class="s1">'trials_unscored.csv'</span>
 
-<span class="c1"># Earlier exposure includes opening materials in the main experiment,</span>
-<span class="c1"># making an offer or casting a vote in an earlier wave, or opening pilot</span>
-<span class="c1"># materials and then checking in during live negotiation.</span>
 <span class="n">group_rows</span><span class="p">,</span> <span class="n">checks</span> <span class="o">=</span> <span class="n">prepare_groups</span><span class="p">(</span><span class="n">app</span><span class="p">,</span> <span class="n">evidence</span><span class="p">,</span> <span class="n">vote_cases</span><span class="p">,</span> <span class="n">points</span><span class="p">[</span><span class="s1">'issues'</span><span class="p">],</span> <span class="n">points</span><span class="p">[</span><span class="s1">'roles'</span><span class="p">],</span> <span class="n">spaces</span><span class="p">)</span>
 <span class="n">group_checks</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">(</span><span class="n">checks</span><span class="p">)</span>
 <span class="n">group_checks</span><span class="o">.</span><span class="n">to_csv</span><span class="p">(</span><span class="n">output</span> <span class="o">/</span> <span class="s1">'group_checks.csv'</span><span class="p">,</span> <span class="n">index</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">lineterminator</span><span class="o">=</span><span class="s1">'</span><span class="se">\n</span><span class="s1">'</span><span class="p">)</span>
@@ -8085,6 +8083,19 @@ a.anchor-link {
 <span class="n">group_data</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">(</span><span class="n">group_rows</span><span class="p">)</span>
 <span class="n">group_data</span><span class="p">[</span><span class="s1">'proposal_history'</span><span class="p">]</span> <span class="o">=</span> <span class="n">group_data</span><span class="o">.</span><span class="n">proposal_history</span><span class="o">.</span><span class="n">str</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="s1">','</span><span class="p">)</span>
 <span class="n">group_data</span><span class="o">.</span><span class="n">to_csv</span><span class="p">(</span><span class="n">group_csv</span><span class="p">,</span> <span class="n">index</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">lineterminator</span><span class="o">=</span><span class="s1">'</span><span class="se">\n</span><span class="s1">'</span><span class="p">)</span>
+
+<span class="c1"># Check the earlier-session matches against the group data without using outcomes.</span>
+<span class="n">earlier</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="n">root</span> <span class="o">/</span> <span class="s1">'data/prior_exposure.csv'</span><span class="p">)</span>
+<span class="n">tagged</span> <span class="o">=</span> <span class="n">group_checks</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">group_checks</span><span class="o">.</span><span class="n">prior_exposure</span><span class="p">]</span>
+<span class="n">matched</span> <span class="o">=</span> <span class="n">earlier</span><span class="o">.</span><span class="n">merge</span><span class="p">(</span><span class="n">tagged</span><span class="p">,</span> <span class="n">on</span><span class="o">=</span><span class="s1">'group'</span><span class="p">,</span> <span class="n">how</span><span class="o">=</span><span class="s1">'outer'</span><span class="p">,</span> <span class="n">validate</span><span class="o">=</span><span class="s1">'one_to_one'</span><span class="p">,</span> <span class="n">indicator</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="n">otherwise_eligible</span> <span class="o">=</span> <span class="p">(</span><span class="n">matched</span><span class="o">.</span><span class="n">three_distinct_study_participants</span> <span class="o">&amp;</span> <span class="n">matched</span><span class="o">.</span><span class="n">finished</span>
+                      <span class="o">&amp;</span> <span class="n">matched</span><span class="o">.</span><span class="n">opened_instructions</span><span class="o">.</span><span class="n">eq</span><span class="p">(</span><span class="mi">3</span><span class="p">)</span> <span class="o">&amp;</span> <span class="o">~</span><span class="n">matched</span><span class="o">.</span><span class="n">interrupted</span><span class="p">)</span>
+<span class="k">assert</span> <span class="n">matched</span><span class="p">[</span><span class="s1">'_merge'</span><span class="p">]</span><span class="o">.</span><span class="n">eq</span><span class="p">(</span><span class="s1">'both'</span><span class="p">)</span><span class="o">.</span><span class="n">all</span><span class="p">()</span>
+<span class="k">assert</span> <span class="n">matched</span><span class="o">.</span><span class="n">members_with_role_access_now</span><span class="o">.</span><span class="n">eq</span><span class="p">(</span><span class="n">matched</span><span class="o">.</span><span class="n">opened_instructions</span><span class="p">)</span><span class="o">.</span><span class="n">all</span><span class="p">()</span>
+<span class="k">assert</span> <span class="n">matched</span><span class="o">.</span><span class="n">exclusion_changes_sample</span><span class="o">.</span><span class="n">eq</span><span class="p">(</span><span class="n">otherwise_eligible</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="nb">int</span><span class="p">))</span><span class="o">.</span><span class="n">all</span><span class="p">()</span>
+<span class="n">summary</span> <span class="o">=</span> <span class="n">matched</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s1">'earlier_study'</span><span class="p">,</span> <span class="n">as_index</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span><span class="o">.</span><span class="n">agg</span><span class="p">(</span>
+    <span class="n">flagged</span><span class="o">=</span><span class="p">(</span><span class="s1">'group'</span><span class="p">,</span> <span class="s1">'size'</span><span class="p">),</span> <span class="n">removed</span><span class="o">=</span><span class="p">(</span><span class="s1">'exclusion_changes_sample'</span><span class="p">,</span> <span class="s1">'sum'</span><span class="p">))</span>
+<span class="n">show_table</span><span class="p">(</span><span class="n">summary</span><span class="o">.</span><span class="n">set_axis</span><span class="p">([</span><span class="s1">'Earlier study'</span><span class="p">,</span> <span class="s1">'Groups flagged'</span><span class="p">,</span> <span class="s1">'Groups removed by this check'</span><span class="p">],</span> <span class="n">axis</span><span class="o">=</span><span class="mi">1</span><span class="p">))</span>
 
 <span class="n">counts</span> <span class="o">=</span> <span class="n">group_checks</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s1">'condition'</span><span class="p">,</span> <span class="n">as_index</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span><span class="o">.</span><span class="n">agg</span><span class="p">(</span>
     <span class="n">Saved_groups</span><span class="o">=</span><span class="p">(</span><span class="s1">'group'</span><span class="p">,</span> <span class="s1">'size'</span><span class="p">),</span>
@@ -8116,6 +8127,50 @@ a.anchor-link {
 <div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
 </div>
 <div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
+<style type="text/css">
+#T_519d4 th {
+  background: #f4eff7;
+  color: #32174f;
+}
+#T_519d4 td {
+  border-bottom: 1px solid #e8e1ed;
+}
+</style>
+<table id="T_519d4">
+<thead>
+<tr>
+<th class="col_heading level0 col0" id="T_519d4_level0_col0">Earlier study</th>
+<th class="col_heading level0 col1" id="T_519d4_level0_col1">Groups flagged</th>
+<th class="col_heading level0 col2" id="T_519d4_level0_col2">Groups removed by this check</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="data row0 col0" id="T_519d4_row0_col0">Alpha pilot</td>
+<td class="data row0 col1" id="T_519d4_row0_col1">1</td>
+<td class="data row0 col2" id="T_519d4_row0_col2">1</td>
+</tr>
+<tr>
+<td class="data row1 col0" id="T_519d4_row1_col0">Beta 1 pilot</td>
+<td class="data row1 col1" id="T_519d4_row1_col1">4</td>
+<td class="data row1 col2" id="T_519d4_row1_col2">4</td>
+</tr>
+<tr>
+<td class="data row2 col0" id="T_519d4_row2_col0">Beta 2 pilot</td>
+<td class="data row2 col1" id="T_519d4_row2_col1">3</td>
+<td class="data row2 col2" id="T_519d4_row2_col2">1</td>
+</tr>
+<tr>
+<td class="data row3 col0" id="T_519d4_row3_col0">Main experiment</td>
+<td class="data row3 col1" id="T_519d4_row3_col1">4</td>
+<td class="data row3 col2" id="T_519d4_row3_col2">1</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
 <div class="jp-OutputArea-child">
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
 <style type="text/css">

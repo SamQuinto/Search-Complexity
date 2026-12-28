@@ -1,5 +1,7 @@
 """Build the group rows from the de-identified Empirica tables."""
+import csv
 from collections import defaultdict
+from pathlib import Path
 
 from .review_agreements import review
 
@@ -54,6 +56,26 @@ def saved_settlement(history, roster, points_by_offer):
     return None
 
 
+PRIOR_EXPOSURE = Path(__file__).resolve().parents[1] / "data/prior_exposure.csv"
+
+
+def prior_groups(path=PRIOR_EXPOSURE):
+    """Use earlier activity to identify the later groups with a returning participant."""
+    with path.open(encoding="utf-8-sig", newline="") as stream:
+        rows = list(csv.DictReader(stream))
+    groups = set()
+    for row in rows:
+        opened = row["opened_role_earlier"] == "1"
+        live = row["checked_in_during_earlier_negotiation"] == "1"
+        acted = row["made_offer_or_voted_earlier"] == "1"
+        main = row["earlier_study"] == "Main experiment"
+        if acted or (opened and (main or live)):
+            groups.add(row["group"])
+    if len(groups) != len(rows):
+        raise ValueError("Check prior_exposure.csv for duplicate groups or missing evidence.")
+    return groups
+
+
 def prepare_groups(tables, evidence, vote_cases, issues, roles, points_spaces):
     """Return one row per analysed group and counts for the sample rules."""
     players = {p["id"]: p for p in tables["player"]}
@@ -61,6 +83,10 @@ def prepare_groups(tables, evidence, vote_cases, issues, roles, points_spaces):
     rounds = by_group(tables["round"])
     stages = by_group(tables["stage"])
     audit_notes = {row["group"]: row for row in evidence}
+    returning = prior_groups()
+    saved = {row["group"] for row in evidence if row["prior_exposure"]}
+    if returning != saved:
+        raise ValueError(f"Earlier participation differs for {sorted(returning ^ saved)}")
     vote_review = {row["trial"]: row for row in vote_cases}
     submissions = defaultdict(dict)
     for row in tables["playerStage"]:
@@ -71,6 +97,7 @@ def prepare_groups(tables, evidence, vote_cases, issues, roles, points_spaces):
     for game in sorted(tables["game"], key=lambda row: row["id"]):
         label, condition = game["id"], game["condition"]
         notes = audit_notes[label]
+        prior_exposure = label in returning
         ids = list(dict.fromkeys(row["playerID"] for row in links[label]))
         roster = [players[player] for player in ids]
         assigned_three = yes(game.get("start")) and len(roster) == 3
@@ -131,14 +158,14 @@ def prepare_groups(tables, evidence, vote_cases, issues, roles, points_spaces):
             and any(prep_start <= t <= prep_end for t in person["heartbeat"])
         }
         active = acted | set(notes["reviewed_activity"]) if start is not None and finished else set()
-        strict_base = valid_roster and finished and not notes["prior_exposure"] and len(opened) == 3
+        strict_base = valid_roster and finished and not prior_exposure and len(opened) == 3
         main = strict_base and not interrupted
         expanded = (valid_roster and finished and not interrupted and not notes["earlier_check_in_or_exposure"]
                     and len(opened | prep_only) == 3)
         screening.append({
             "group": label, "condition": condition, "three_distinct_study_participants": valid_roster,
             "finished": finished, "opened_instructions": len(opened), "active_members": len(active),
-            "prior_exposure": notes["prior_exposure"], "interrupted": interrupted, "role_opening_itt": main,
+            "prior_exposure": prior_exposure, "interrupted": interrupted, "role_opening_itt": main,
             "negotiation_active": main and len(active) == 3, "dashboard_sample": expanded,
         })
         if not (expanded or (interrupted and strict_base)):
@@ -153,7 +180,7 @@ def prepare_groups(tables, evidence, vote_cases, issues, roles, points_spaces):
             settlement = saved_settlement(scored, roster, positive)
         group_rows.append({
             "trial": label, "condition": condition, "assigned_three": assigned_three,
-            "distinct_participants": distinct_people, "prior_exposure": notes["prior_exposure"], "finished": finished,
+            "distinct_participants": distinct_people, "prior_exposure": prior_exposure, "finished": finished,
             "interrupted": interrupted, "role_materials_opened": len(opened), "prep_checkin_only": len(prep_only),
             "negotiating_members": len(active), "app_agreement": None if interrupted_at is not None else app_agreement,
             "outcome_review": None, "agreement_offer": settlement, "recovered_offer": None,

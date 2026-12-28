@@ -11,7 +11,7 @@ from scipy.stats import fisher_exact, norm
 from .empirica_exports import combine_exports, prepare_tables
 from .replication_cache import cached_build
 from .prepare_trials import HERE, write_trial_rows
-from .prepare_experiment import prepare_groups
+from .prepare_experiment import PRIOR_EXPOSURE, prepare_groups
 from .review_agreements import EVIDENCE
 from .score_offers import MATERIALS, group_outcomes, payoff_spaces, score_trials
 from .vote_audit import VOTE_TIMING, score_votes, vote_inputs
@@ -96,7 +96,7 @@ def run(output=CACHE, *, force=False):
         score_trials(unscored, MATERIALS, trials, payoffs, geometry, output_review=review, vote_decisions=decisions)
         compare(pd.read_csv(trials)).to_csv(results, index=False, lineterminator='\n')
 
-    inputs = [*RAW.glob('*/*.csv'), EXPORTS, ACTIVITY, MATERIALS, EVIDENCE, VOTE_TIMING, *HERE.glob('*.py')]
+    inputs = [*RAW.glob('*/*.csv'), EXPORTS, ACTIVITY, PRIOR_EXPOSURE, MATERIALS, EVIDENCE, VOTE_TIMING, *HERE.glob('*.py')]
     return cached_build(output, inputs, FILES, build, force=force, packages=('pandas', 'scipy'),
                         processed=('trials_unscored.csv', 'trials.csv', 'joint_payoffs.csv', 'geometry.csv'))
 
