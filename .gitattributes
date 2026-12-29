@@ -1,13 +1,9 @@
-archive export-ignore
-archive/** export-ignore
 *.md text eol=lf
 *.py text eol=lf
 *.csv text eol=lf
 *.json text eol=lf
 *.ipynb text eol=lf
-*.xlsx binary
+*.pdf binary
 *.npz binary
-study1_agent_based_model/data/*.gz binary
-
+*.zip binary
 replication/** -text
-downloads/Beyond-the-Bargaining-Zone-Replication.zip binary

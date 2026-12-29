@@ -1,0 +1,184 @@
+trial,wave,table,condition,agreement,app_flag,vote_evidence
+W1-026,Pilot 1,May revised easy,high,0,false,No verified unanimous acceptance of eligible terms
+W1-027,Pilot 1,May revised hard,low,0,false,No verified unanimous acceptance of eligible terms
+W1-028,Pilot 1,May revised hard,low,1,true,Three acceptances in final proposal history
+W1-029,Pilot 1,May revised easy,high,0,false,No verified unanimous acceptance of eligible terms
+W1-030,Pilot 1,May revised hard,low,0,false,No verified unanimous acceptance of eligible terms
+W1-031,Pilot 1,May revised easy,high,1,true,Three acceptances in final proposal history
+W1-032,Pilot 1,May revised easy,high,0,false,No verified unanimous acceptance of eligible terms
+W1-033,Pilot 1,May revised hard,low,0,false,No verified unanimous acceptance of eligible terms
+W1-034,Pilot 1,May revised easy,high,1,true,Three acceptances in final proposal history
+W1-035,Pilot 1,May revised hard,low,0,false,No verified unanimous acceptance of eligible terms
+W1-036,Pilot 1,May revised easy,high,0,false,No verified unanimous acceptance of eligible terms
+W1-037,Pilot 1,May revised easy,high,0,false,No verified unanimous acceptance of eligible terms
+W1-038,Pilot 1,May revised hard,low,0,false,No verified unanimous acceptance of eligible terms
+W1-039,Pilot 1,May revised easy,high,0,false,No verified unanimous acceptance of eligible terms
+W1-040,Pilot 1,May revised easy,high,0,false,No verified unanimous acceptance of eligible terms
+W1-041,Pilot 1,May revised hard,low,0,false,No verified unanimous acceptance of eligible terms
+W1-042,Pilot 1,May revised hard,low,0,false,No verified unanimous acceptance of eligible terms
+W1-044,Pilot 1,May revised hard,low,1,true,Three acceptances in final proposal history
+W1-045,Pilot 1,May revised easy,high,0,false,No verified unanimous acceptance of eligible terms
+W1-047,Pilot 1,May revised hard,low,0,false,No verified unanimous acceptance of eligible terms
+W2-005,Pilot 2,May revised easy,high,1,true,Three acceptances in final proposal history
+W2-006,Pilot 2,May revised hard,low,0,false,No verified unanimous acceptance of eligible terms
+W2-008,Pilot 2,May revised hard,low,0,false,No verified unanimous acceptance of eligible terms
+W2-012,Pilot 2,May revised easy,high,0,false,No verified unanimous acceptance of eligible terms
+W2-013,Pilot 2,May revised easy,high,0,false,No verified unanimous acceptance of eligible terms
+W2-014,Pilot 2,May revised easy,high,1,true,Three acceptances in final proposal history
+W2-015,Pilot 2,May revised easy,high,1,true,Three acceptances in final proposal history
+W2-016,Pilot 2,May revised easy,high,0,false,No verified unanimous acceptance of eligible terms
+W2-017,Pilot 2,May revised easy,high,1,true,Three acceptances in final proposal history
+W2-018,Pilot 2,May revised easy,high,1,true,Three acceptances in final proposal history
+W2-019,Pilot 2,May revised easy,high,0,false,No verified unanimous acceptance of eligible terms
+W2-020,Pilot 2,May revised easy,high,0,false,No verified unanimous acceptance of eligible terms
+W2-021,Pilot 2,May revised easy,high,0,false,No verified unanimous acceptance of eligible terms
+W2-022,Pilot 2,May revised hard,low,1,true,Three acceptances in final proposal history
+W2-024,Pilot 2,May revised hard,low,0,false,No verified unanimous acceptance of eligible terms
+W3-005,Pilot 3,May revised easy,high,1,true,Three acceptances in final proposal history
+W3-007,Pilot 3,May revised hard,low,0,false,No verified unanimous acceptance of eligible terms
+W3-009,Pilot 3,May revised hard,low,0,false,No verified unanimous acceptance of eligible terms
+W3-010,Pilot 3,May revised hard,low,1,true,Three acceptances in final proposal history
+W3-011,Pilot 3,May revised hard,low,1,true,Three acceptances in final proposal history
+W3-012,Pilot 3,May revised hard,low,1,true,Three acceptances in final proposal history
+W3-014,Pilot 3,May revised hard,low,0,false,No verified unanimous acceptance of eligible terms
+W3-015,Pilot 3,May revised easy,high,0,false,No verified unanimous acceptance of eligible terms
+W3-016,Pilot 3,May revised hard,low,0,false,No verified unanimous acceptance of eligible terms
+W3-017,Pilot 3,May revised hard,low,1,true,Three acceptances in final proposal history
+W3-018,Pilot 3,May revised easy,high,0,false,No verified unanimous acceptance of eligible terms
+W3-019,Pilot 3,May revised easy,high,0,false,No verified unanimous acceptance of eligible terms
+W3-020,Pilot 3,May revised hard,low,0,false,No verified unanimous acceptance of eligible terms
+W3-021,Pilot 3,May revised easy,high,1,true,Three acceptances in final proposal history
+W3-022,Pilot 3,May revised hard,low,0,false,No verified unanimous acceptance of eligible terms
+W3-023,Pilot 3,May revised easy,high,0,false,No verified unanimous acceptance of eligible terms
+W3-024,Pilot 3,May revised hard,low,0,null,No verified unanimous acceptance of eligible terms
+W3-025,Pilot 3,May revised easy,high,0,false,No verified unanimous acceptance of eligible terms
+W3-026,Pilot 3,May revised easy,high,0,false,No verified unanimous acceptance of eligible terms
+W3-028,Pilot 3,May revised easy,high,0,false,No verified unanimous acceptance of eligible terms
+W3-029,Pilot 3,May revised easy,high,0,false,No verified unanimous acceptance of eligible terms
+W3-030,Pilot 3,May revised easy,high,1,true,Three acceptances in final proposal history
+W3-031,Pilot 3,May revised easy,high,0,false,No verified unanimous acceptance of eligible terms
+W3-032,Pilot 3,May revised easy,high,1,true,Three acceptances in final proposal history
+W3-033,Pilot 3,May revised easy,high,1,true,Three acceptances in final proposal history
+W3-034,Pilot 3,May revised easy,high,0,false,No verified unanimous acceptance of eligible terms
+W3-037,Pilot 3,May revised hard,low,0,false,No verified unanimous acceptance of eligible terms
+W3-038,Pilot 3,May revised hard,low,0,false,No verified unanimous acceptance of eligible terms
+W3-040,Pilot 3,May revised hard,low,1,true,Three acceptances in final proposal history
+W3-041,Pilot 3,May revised hard,low,0,false,No verified unanimous acceptance of eligible terms
+W4-003,Pilot 4,19 June easy,high,1,true,Three acceptances in final proposal history
+W4-004,Pilot 4,19 June easy,high,0,false,No verified unanimous acceptance of eligible terms
+W4-005,Pilot 4,19 June easy,high,1,true,Three acceptances in final proposal history
+W4-006,Pilot 4,19 June easy,high,0,false,No verified unanimous acceptance of eligible terms
+W4-007,Pilot 4,19 June easy,high,0,false,No verified unanimous acceptance of eligible terms
+W4-008,Pilot 4,19 June easy,high,1,true,Three acceptances in final proposal history
+W4-009,Pilot 4,19 June easy,high,0,false,No verified unanimous acceptance of eligible terms
+W4-010,Pilot 4,19 June hard,low,0,false,No verified unanimous acceptance of eligible terms
+W4-011,Pilot 4,19 June easy,high,0,false,No verified unanimous acceptance of eligible terms
+W4-012,Pilot 4,19 June hard,low,0,false,No verified unanimous acceptance of eligible terms
+W4-013,Pilot 4,19 June hard,low,1,true,Three acceptances in final proposal history
+W4-014,Pilot 4,19 June easy,high,1,true,Three acceptances in final proposal history
+W4-015,Pilot 4,19 June hard,low,0,false,No verified unanimous acceptance of eligible terms
+W4-016,Pilot 4,19 June hard,low,0,false,No verified unanimous acceptance of eligible terms
+W4-017,Pilot 4,19 June hard,low,1,true,Three acceptances in final proposal history
+W4-018,Pilot 4,19 June hard,low,1,true,Three acceptances in final proposal history
+W4-019,Pilot 4,19 June hard,low,1,true,Three acceptances in final proposal history
+W4-020,Pilot 4,19 June hard,low,0,false,No verified unanimous acceptance of eligible terms
+W4-021,Pilot 4,19 June hard,low,0,false,No verified unanimous acceptance of eligible terms
+W4-022,Pilot 4,19 June hard,low,0,false,No verified unanimous acceptance of eligible terms
+W4-023,Pilot 4,19 June hard,low,1,true,Three acceptances in final proposal history
+W4-024,Pilot 4,19 June hard,low,0,false,No verified unanimous acceptance of eligible terms
+W4-025,Pilot 4,19 June hard,low,1,true,Three acceptances in final proposal history
+W4-026,Pilot 4,19 June easy,high,0,false,No verified unanimous acceptance of eligible terms
+W4-027,Pilot 4,19 June hard,low,0,false,No verified unanimous acceptance of eligible terms
+W4-028,Pilot 4,19 June hard,low,1,true,Three acceptances in final proposal history
+W4-029,Pilot 4,19 June hard,low,0,false,No verified unanimous acceptance of eligible terms
+W4-030,Pilot 4,19 June hard,low,1,true,Three acceptances in final proposal history
+W4-031,Pilot 4,19 June easy,high,1,true,Three acceptances in final proposal history
+W4-032,Pilot 4,19 June hard,low,0,false,No verified unanimous acceptance of eligible terms
+W4-033,Pilot 4,19 June hard,low,1,true,Three acceptances in final proposal history
+W4-034,Pilot 4,19 June hard,low,0,false,No verified unanimous acceptance of eligible terms
+W4-035,Pilot 4,19 June easy,high,0,false,No verified unanimous acceptance of eligible terms
+W4-036,Pilot 4,19 June hard,low,0,false,No verified unanimous acceptance of eligible terms
+W4-037,Pilot 4,19 June easy,high,1,true,Three acceptances in final proposal history
+W4-038,Pilot 4,19 June easy,high,1,true,Three acceptances in final proposal history
+W4-039,Pilot 4,19 June easy,high,1,true,Three acceptances in final proposal history
+W4-040,Pilot 4,19 June easy,high,0,false,No verified unanimous acceptance of eligible terms
+W4-041,Pilot 4,19 June easy,high,1,true,Three acceptances in final proposal history
+W4-042,Pilot 4,19 June easy,high,0,false,No verified unanimous acceptance of eligible terms
+W4-043,Pilot 4,19 June easy,high,1,true,Three acceptances in final proposal history
+W4-044,Pilot 4,19 June easy,high,1,true,Three acceptances in final proposal history
+W4-045,Pilot 4,19 June easy,high,0,false,No verified unanimous acceptance of eligible terms
+W5-004,Pilot 5,30 June easy,low,0,false,No verified unanimous acceptance of eligible terms
+W5-005,Pilot 5,30 June easy,low,1,true,Three acceptances in final proposal history
+W5-006,Pilot 5,30 June easy,low,0,false,No verified unanimous acceptance of eligible terms
+W5-007,Pilot 5,30 June hard,high,1,true,Three acceptances in final proposal history
+W5-008,Pilot 5,30 June hard,high,1,true,Three acceptances in final proposal history
+W5-009,Pilot 5,30 June hard,high,1,true,Three acceptances in final proposal history
+W5-010,Pilot 5,30 June hard,high,1,true,Three acceptances in final proposal history
+W5-011,Pilot 5,30 June easy,low,1,true,Three acceptances in final proposal history
+W5-012,Pilot 5,30 June easy,low,0,false,No verified unanimous acceptance of eligible terms
+W5-014,Pilot 5,30 June easy,low,1,true,Three acceptances in final proposal history
+W5-015,Pilot 5,30 June easy,low,0,false,No verified unanimous acceptance of eligible terms
+W5-016,Pilot 5,30 June easy,low,0,false,No verified unanimous acceptance of eligible terms
+W5-017,Pilot 5,30 June hard,high,0,false,No verified unanimous acceptance of eligible terms
+W6-002,Pilot 6,18 November easy,low,0,false,No verified unanimous acceptance of eligible terms
+W6-003,Pilot 6,18 November easy,low,1,true,Three acceptances in final proposal history
+W6-004,Pilot 6,18 November easy,low,0,false,No verified unanimous acceptance of eligible terms
+W6-005,Pilot 6,18 November easy,low,0,false,No verified unanimous acceptance of eligible terms
+W6-006,Pilot 6,18 November easy,low,0,false,No verified unanimous acceptance of eligible terms
+W6-007,Pilot 6,18 November easy,low,1,true,Three acceptances in final proposal history
+W6-008,Pilot 6,18 November hard,high,1,false,Three acceptances in final proposal history
+W6-009,Pilot 6,18 November hard,high,1,true,Three acceptances in final proposal history
+W6-010,Pilot 6,18 November hard,high,1,true,Three acceptances in final proposal history
+W6-011,Pilot 6,18 November hard,high,0,false,No verified unanimous acceptance of eligible terms
+W6-012,Pilot 6,18 November easy,low,1,true,Three acceptances in final proposal history
+W6-013,Pilot 6,18 November hard,high,0,false,No verified unanimous acceptance of eligible terms
+W6-014,Pilot 6,18 November hard,high,0,false,No verified unanimous acceptance of eligible terms
+W6-016,Pilot 6,18 November hard,high,1,false,Three acceptances in final proposal history
+W6-017,Pilot 6,18 November hard,high,1,true,Three acceptances in final proposal history
+W6-018,Pilot 6,18 November hard,high,0,false,No verified unanimous acceptance of eligible terms
+W6-019,Pilot 6,18 November hard,high,0,false,No verified unanimous acceptance of eligible terms
+W6-020,Pilot 6,18 November hard,high,0,false,No verified unanimous acceptance of eligible terms
+W6-021,Pilot 6,18 November hard,high,0,false,No verified unanimous acceptance of eligible terms
+W6-022,Pilot 6,18 November hard,high,0,false,No verified unanimous acceptance of eligible terms
+W6-023,Pilot 6,18 November hard,high,0,false,No verified unanimous acceptance of eligible terms
+W6-024,Pilot 6,18 November hard,high,1,true,Three acceptances in final proposal history
+W6-025,Pilot 6,18 November easy,low,1,true,Three acceptances in final proposal history
+W6-026,Pilot 6,18 November hard,high,1,true,Three acceptances in final proposal history
+W6-027,Pilot 6,18 November hard,high,0,false,No verified unanimous acceptance of eligible terms
+W6-028,Pilot 6,18 November easy,low,0,false,No verified unanimous acceptance of eligible terms
+W6-029,Pilot 6,18 November hard,high,0,false,No verified unanimous acceptance of eligible terms
+W6-030,Pilot 6,18 November hard,high,0,false,No verified unanimous acceptance of eligible terms
+W6-031,Pilot 6,18 November hard,high,0,false,No verified unanimous acceptance of eligible terms
+W6-032,Pilot 6,18 November easy,low,0,false,No verified unanimous acceptance of eligible terms
+W6-033,Pilot 6,18 November hard,high,0,false,No verified unanimous acceptance of eligible terms
+W6-034,Pilot 6,18 November easy,low,1,true,Three acceptances in final proposal history
+W6-035,Pilot 6,18 November easy,low,0,false,No verified unanimous acceptance of eligible terms
+W6-036,Pilot 6,18 November easy,low,0,false,No verified unanimous acceptance of eligible terms
+W6-037,Pilot 6,18 November hard,high,0,false,No verified unanimous acceptance of eligible terms
+W6-038,Pilot 6,18 November easy,low,1,true,Three acceptances in final proposal history
+W6-039,Pilot 6,18 November hard,high,0,false,No verified unanimous acceptance of eligible terms
+W6-040,Pilot 6,18 November easy,low,1,false,Three acceptances in final proposal history
+W6-041,Pilot 6,18 November easy,low,1,true,Three acceptances in final proposal history
+W6-042,Pilot 6,18 November easy,low,0,false,No verified unanimous acceptance of eligible terms
+W6-043,Pilot 6,18 November hard,high,0,false,No verified unanimous acceptance of eligible terms
+W6-044,Pilot 6,18 November easy,low,1,true,Three acceptances in final proposal history
+W6-045,Pilot 6,18 November easy,low,0,false,No verified unanimous acceptance of eligible terms
+W6-046,Pilot 6,18 November easy,low,0,false,No verified unanimous acceptance of eligible terms
+W6-047,Pilot 6,18 November easy,low,1,true,Three acceptances in final proposal history
+W6-048,Pilot 6,18 November easy,low,1,true,Three acceptances in final proposal history
+W6-049,Pilot 6,18 November easy,low,0,false,No verified unanimous acceptance of eligible terms
+W6-050,Pilot 6,18 November easy,low,0,false,No verified unanimous acceptance of eligible terms
+W6-051,Pilot 6,18 November easy,low,1,false,Three acceptances in final proposal history
+W6-052,Pilot 6,18 November easy,low,0,false,No verified unanimous acceptance of eligible terms
+W6-053,Pilot 6,18 November easy,low,0,false,No verified unanimous acceptance of eligible terms
+W6-054,Pilot 6,18 November easy,low,0,false,No verified unanimous acceptance of eligible terms
+W6-055,Pilot 6,18 November easy,low,0,false,No verified unanimous acceptance of eligible terms
+W6-056,Pilot 6,18 November hard,high,0,false,No verified unanimous acceptance of eligible terms
+W6-057,Pilot 6,18 November easy,low,0,false,No verified unanimous acceptance of eligible terms
+W6-058,Pilot 6,18 November hard,high,0,null,No verified unanimous acceptance of eligible terms
+W6-059,Pilot 6,18 November easy,low,0,false,No verified unanimous acceptance of eligible terms
+W6-060,Pilot 6,18 November hard,high,0,false,No verified unanimous acceptance of eligible terms
+W6-061,Pilot 6,18 November hard,high,0,false,No verified unanimous acceptance of eligible terms
+W6-062,Pilot 6,18 November easy,low,0,false,No verified unanimous acceptance of eligible terms
+W6-063,Pilot 6,18 November hard,high,0,false,No verified unanimous acceptance of eligible terms
+W6-064,Pilot 6,18 November hard,high,0,false,No verified unanimous acceptance of eligible terms

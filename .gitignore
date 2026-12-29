@@ -17,7 +17,7 @@ teaching_case_library/
 source_library/
 private/
 *.pdf
-!study1_agent_based_model/results/*.pdf
+!replication/Study 3 - Experiment/data/agreement_evidence.pdf
 *.docx
 *.zip
 *.xls
@@ -34,7 +34,7 @@ venv/
 node_modules/
 outputs/
 .replication/
-archive/local-*/
+archive/
 logs/
 *.log
 .DS_Store
@@ -43,13 +43,4 @@ Thumbs.db
 # Local build helpers
 _*.mjs
 _*.py
-!scripts/**/__init__.py
-!scripts/__init__.py
-
-# The two numerical evidence workbooks
-!data/Paper_inventory.xlsx
-!data/Observation_data.xlsx
-
-# The rule checks save detailed case folders locally when run.
-# Keep the comparison files in GitHub rather than duplicate model outputs.
-results/reservation_rule/*/
+!replication/**/__init__.py

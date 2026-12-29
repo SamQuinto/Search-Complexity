@@ -48,7 +48,7 @@ Import `terms`, `proposal` in the payoff table and `agreement_offer` as **text**
 1. Open [proposals.csv](processed/proposals.csv). This is the final proposal list, with one row per proposal. A, B and C are the three roles. Match the trial to its condition using [trials.csv](processed/trials.csv).
 2. Read the choices in the order in [payoff_inputs.json](../materials/payoff_inputs.json). A zero includes a feature, a one leaves it out, and omitted features are excluded. Add the nine values separately for each party. Alternatively, match both condition and the nine digits in [joint_payoffs.csv](processed/joint_payoffs.csv). All three amounts must be positive.
 3. Find proposals made during the negotiation with `accept` from all three parties. This gives **99 groups**. The proposer counts once. The additional evidence below explains why the final count is **101**.
-4. For discovery, count any group with a positive offer for all three in the final list or one verified through agreement. The broader check in [sensitivity.csv](../outputs/sensitivity.csv) also counts T078 and T188, whose event histories contain beneficial proposals missing from the final list without three acceptances.
+4. For discovery, count any group with a positive offer for all three in the final list or one verified through agreement. Two other groups, T078 and T188, had beneficial proposals in earlier saves only, without three acceptances. The final-list rule omits these from the discovery count. This limitation affects discovery and leaves the agreement coding unchanged.
 
 ### How to read vote_events.csv
 
@@ -63,6 +63,32 @@ For a split vote we look for two different proposers, identical choices and vote
 
 The [vote checks](../outputs/agreement_vote_checks.csv) compare each decision with the app flag. The [five discrepancies](../outputs/agreement_review.csv) include two late saves and one missing app flag. [Participant reports](participant_reports.csv) are quoted as supplied, with masked identifiers. Neither participant claims nor payment information determine agreement.
 
+[Evidence for all five groups](agreement_evidence.pdf) gives the sequence of votes, how the three payoffs matched and the participant messages where available. Verbatim automatic transcripts remain in the restricted study folder.
+
 ## 4. Recalculate the table
 
 Use the [spreadsheet steps](../README.md#reproduce-the-table-without-python) and the [formulas](../METHODS.md). The [scored trial file](processed/trials.csv) has the six essential fields first. `itt` and `negotiation_active` indicate which sample includes the group. `agreement` and `bargaining_zone_reached` are the two binary outcomes. For each, 1 means yes and 0 means no.
+
+## 5. Reconstruct the pooled data
+
+The pilot waves ran on 29 May, 12 June, 16 June, 19 June, 30 June and 18 November 2026. Pilot 1 includes the eligible groups from the revised May payoff pair. The initial May groups used developer links. A later pilot on 23 November falls outside the registered period.
+
+- We combined the original downloads and follow-up exports by Empirica ID. The [pilot eligibility file](pilots/pilot_eligibility.csv) lists 243 started three-person games on these dates. Forty-one included a developer link. For the 202 groups with three distinct participant IDs, no ID appeared twice. All 202 sessions ended. Among these, 180 groups had all three direct role openings and another three met the rule using inferred access. This gives 183 pilot groups. A zero after a failed identity check means the game stopped at that step.
+- The [pilot group file](pilots/pilot_groups.csv) specifies the assigned table, wave and negotiation duration for those groups. The [pilot payoffs](../materials/pilot_payoffs.json) come from the three participants’ actual score sheets in the issue order used for the main study. Compute search complexity for all 512 offers per table and compare within each pair. The app label *Easy* denoted higher complexity in Pilots 1–4. [Payoff ordering](../outputs/payoff_order.csv)
+- The [pilot offers](pilots/pilot_offers.csv) retain the proposer, terms, time in seconds and A, B and C responses. The [November vote history](pilots/pilot_vote_events.csv) supplies earlier versions of votes on beneficial terms. Earlier versions were unavailable for the other pilots. The same vote checks apply to every group. [Decisions](../outputs/pilot_vote_checks.csv)
+- The [pooled data](processed/pooled_groups.csv) contain one row per eligible negotiation, including groups without offers. Use the wave as a categorical variable in both the agreement comparison and the two regressions per offer measure.
+
+## 6. Recalculate offer measures
+
+Sort each group’s final submitted offers by timestamp, preserving row order for ties. Never append vote versions as new proposals. Keep the nine choices as text, including leading zeroes. A difference of one means one feature changed. We use the final proposal history for these sequence measures, including when a device timestamp falls beyond a stage boundary. For agreement, the proposal itself must fall within the stage.
+
+| Measure | How to calculate it |
+| --- | --- |
+| Opening payoff rank | Rank the opening proposal by its proposer’s points among the 512 offers, lowest first. Use the mean rank for ties. Subtract 1 and multiply by 100/511. |
+| First counteroffer distance | Count changed choices between proposals 1 and 2, only if different members submitted them. |
+| Group search distance | Average the distances between all consecutive proposals. |
+| Own search distance | Compare each proposal with the same person’s previous proposal when one exists. Average those distances over all such comparisons in the group. |
+| Repeated offers | Divide the number of proposals that repeat earlier terms by all proposals, then multiply by 100. |
+| Exploration rate | Divide the number of distinct proposals by 512, then multiply by 100. |
+
+A group needs at least one proposal to enter the offer analyses. For a group with one proposal the repeat share is zero. Distances are missing where no comparison exists. Use [offer measures](processed/offer_measures.csv) to check the group calculations and [path estimates](../outputs/mediation.csv) to check the two regressions.

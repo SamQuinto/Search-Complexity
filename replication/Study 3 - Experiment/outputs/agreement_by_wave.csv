@@ -1,0 +1,15 @@
+wave,condition,agreements,groups,agreement_rate
+Pilot 1,high,2,10,0.2
+Pilot 1,low,2,10,0.2
+Pilot 2,high,5,11,0.45454545454545453
+Pilot 2,low,1,4,0.25
+Pilot 3,high,5,15,0.3333333333333333
+Pilot 3,low,5,15,0.3333333333333333
+Pilot 4,high,11,21,0.5238095238095238
+Pilot 4,low,9,22,0.4090909090909091
+Pilot 5,low,3,8,0.375
+Pilot 5,high,4,5,0.8
+Pilot 6,low,12,32,0.375
+Pilot 6,high,7,30,0.23333333333333334
+Main,high,41,175,0.2342857142857143
+Main,low,60,179,0.33519553072625696

@@ -1,5 +1,5 @@
 Groups,Outcome,Low complexity,High complexity,Difference (pp),95% CI (pp),p
 ITT,Agreement,60/179 (33.5%),41/175 (23.4%),+10.09,+0.68 to +19.25,0.0355*
 ITT,Bargaining zone discovery,68/179 (38.0%),45/175 (25.7%),+12.27,+2.56 to +21.66,0.0133*
-All three participated,Agreement,60/136 (44.1%),41/135 (30.4%),+13.75,+2.23 to +24.76,0.0193*
-All three participated,Bargaining zone discovery,68/136 (50.0%),45/135 (33.3%),+16.67,+4.93 to +27.77,0.0054**
+All Negotiation Active,Agreement,60/136 (44.1%),41/135 (30.4%),+13.75,+2.23 to +24.76,0.0193*
+All Negotiation Active,Bargaining zone discovery,68/136 (50.0%),45/135 (33.3%),+16.67,+4.93 to +27.77,0.0054**

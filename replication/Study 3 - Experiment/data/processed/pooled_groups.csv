@@ -1,0 +1,538 @@
+trial,wave,table,condition,agreement
+W1-026,Pilot 1,May revised easy,high,0
+W1-027,Pilot 1,May revised hard,low,0
+W1-028,Pilot 1,May revised hard,low,1
+W1-029,Pilot 1,May revised easy,high,0
+W1-030,Pilot 1,May revised hard,low,0
+W1-031,Pilot 1,May revised easy,high,1
+W1-032,Pilot 1,May revised easy,high,0
+W1-033,Pilot 1,May revised hard,low,0
+W1-034,Pilot 1,May revised easy,high,1
+W1-035,Pilot 1,May revised hard,low,0
+W1-036,Pilot 1,May revised easy,high,0
+W1-037,Pilot 1,May revised easy,high,0
+W1-038,Pilot 1,May revised hard,low,0
+W1-039,Pilot 1,May revised easy,high,0
+W1-040,Pilot 1,May revised easy,high,0
+W1-041,Pilot 1,May revised hard,low,0
+W1-042,Pilot 1,May revised hard,low,0
+W1-044,Pilot 1,May revised hard,low,1
+W1-045,Pilot 1,May revised easy,high,0
+W1-047,Pilot 1,May revised hard,low,0
+W2-005,Pilot 2,May revised easy,high,1
+W2-006,Pilot 2,May revised hard,low,0
+W2-008,Pilot 2,May revised hard,low,0
+W2-012,Pilot 2,May revised easy,high,0
+W2-013,Pilot 2,May revised easy,high,0
+W2-014,Pilot 2,May revised easy,high,1
+W2-015,Pilot 2,May revised easy,high,1
+W2-016,Pilot 2,May revised easy,high,0
+W2-017,Pilot 2,May revised easy,high,1
+W2-018,Pilot 2,May revised easy,high,1
+W2-019,Pilot 2,May revised easy,high,0
+W2-020,Pilot 2,May revised easy,high,0
+W2-021,Pilot 2,May revised easy,high,0
+W2-022,Pilot 2,May revised hard,low,1
+W2-024,Pilot 2,May revised hard,low,0
+W3-005,Pilot 3,May revised easy,high,1
+W3-007,Pilot 3,May revised hard,low,0
+W3-009,Pilot 3,May revised hard,low,0
+W3-010,Pilot 3,May revised hard,low,1
+W3-011,Pilot 3,May revised hard,low,1
+W3-012,Pilot 3,May revised hard,low,1
+W3-014,Pilot 3,May revised hard,low,0
+W3-015,Pilot 3,May revised easy,high,0
+W3-016,Pilot 3,May revised hard,low,0
+W3-017,Pilot 3,May revised hard,low,1
+W3-018,Pilot 3,May revised easy,high,0
+W3-019,Pilot 3,May revised easy,high,0
+W3-020,Pilot 3,May revised hard,low,0
+W3-021,Pilot 3,May revised easy,high,1
+W3-022,Pilot 3,May revised hard,low,0
+W3-023,Pilot 3,May revised easy,high,0
+W3-024,Pilot 3,May revised hard,low,0
+W3-025,Pilot 3,May revised easy,high,0
+W3-026,Pilot 3,May revised easy,high,0
+W3-028,Pilot 3,May revised easy,high,0
+W3-029,Pilot 3,May revised easy,high,0
+W3-030,Pilot 3,May revised easy,high,1
+W3-031,Pilot 3,May revised easy,high,0
+W3-032,Pilot 3,May revised easy,high,1
+W3-033,Pilot 3,May revised easy,high,1
+W3-034,Pilot 3,May revised easy,high,0
+W3-037,Pilot 3,May revised hard,low,0
+W3-038,Pilot 3,May revised hard,low,0
+W3-040,Pilot 3,May revised hard,low,1
+W3-041,Pilot 3,May revised hard,low,0
+W4-003,Pilot 4,19 June easy,high,1
+W4-004,Pilot 4,19 June easy,high,0
+W4-005,Pilot 4,19 June easy,high,1
+W4-006,Pilot 4,19 June easy,high,0
+W4-007,Pilot 4,19 June easy,high,0
+W4-008,Pilot 4,19 June easy,high,1
+W4-009,Pilot 4,19 June easy,high,0
+W4-010,Pilot 4,19 June hard,low,0
+W4-011,Pilot 4,19 June easy,high,0
+W4-012,Pilot 4,19 June hard,low,0
+W4-013,Pilot 4,19 June hard,low,1
+W4-014,Pilot 4,19 June easy,high,1
+W4-015,Pilot 4,19 June hard,low,0
+W4-016,Pilot 4,19 June hard,low,0
+W4-017,Pilot 4,19 June hard,low,1
+W4-018,Pilot 4,19 June hard,low,1
+W4-019,Pilot 4,19 June hard,low,1
+W4-020,Pilot 4,19 June hard,low,0
+W4-021,Pilot 4,19 June hard,low,0
+W4-022,Pilot 4,19 June hard,low,0
+W4-023,Pilot 4,19 June hard,low,1
+W4-024,Pilot 4,19 June hard,low,0
+W4-025,Pilot 4,19 June hard,low,1
+W4-026,Pilot 4,19 June easy,high,0
+W4-027,Pilot 4,19 June hard,low,0
+W4-028,Pilot 4,19 June hard,low,1
+W4-029,Pilot 4,19 June hard,low,0
+W4-030,Pilot 4,19 June hard,low,1
+W4-031,Pilot 4,19 June easy,high,1
+W4-032,Pilot 4,19 June hard,low,0
+W4-033,Pilot 4,19 June hard,low,1
+W4-034,Pilot 4,19 June hard,low,0
+W4-035,Pilot 4,19 June easy,high,0
+W4-036,Pilot 4,19 June hard,low,0
+W4-037,Pilot 4,19 June easy,high,1
+W4-038,Pilot 4,19 June easy,high,1
+W4-039,Pilot 4,19 June easy,high,1
+W4-040,Pilot 4,19 June easy,high,0
+W4-041,Pilot 4,19 June easy,high,1
+W4-042,Pilot 4,19 June easy,high,0
+W4-043,Pilot 4,19 June easy,high,1
+W4-044,Pilot 4,19 June easy,high,1
+W4-045,Pilot 4,19 June easy,high,0
+W5-004,Pilot 5,30 June easy,low,0
+W5-005,Pilot 5,30 June easy,low,1
+W5-006,Pilot 5,30 June easy,low,0
+W5-007,Pilot 5,30 June hard,high,1
+W5-008,Pilot 5,30 June hard,high,1
+W5-009,Pilot 5,30 June hard,high,1
+W5-010,Pilot 5,30 June hard,high,1
+W5-011,Pilot 5,30 June easy,low,1
+W5-012,Pilot 5,30 June easy,low,0
+W5-014,Pilot 5,30 June easy,low,1
+W5-015,Pilot 5,30 June easy,low,0
+W5-016,Pilot 5,30 June easy,low,0
+W5-017,Pilot 5,30 June hard,high,0
+W6-002,Pilot 6,18 November easy,low,0
+W6-003,Pilot 6,18 November easy,low,1
+W6-004,Pilot 6,18 November easy,low,0
+W6-005,Pilot 6,18 November easy,low,0
+W6-006,Pilot 6,18 November easy,low,0
+W6-007,Pilot 6,18 November easy,low,1
+W6-008,Pilot 6,18 November hard,high,1
+W6-009,Pilot 6,18 November hard,high,1
+W6-010,Pilot 6,18 November hard,high,1
+W6-011,Pilot 6,18 November hard,high,0
+W6-012,Pilot 6,18 November easy,low,1
+W6-013,Pilot 6,18 November hard,high,0
+W6-014,Pilot 6,18 November hard,high,0
+W6-016,Pilot 6,18 November hard,high,1
+W6-017,Pilot 6,18 November hard,high,1
+W6-018,Pilot 6,18 November hard,high,0
+W6-019,Pilot 6,18 November hard,high,0
+W6-020,Pilot 6,18 November hard,high,0
+W6-021,Pilot 6,18 November hard,high,0
+W6-022,Pilot 6,18 November hard,high,0
+W6-023,Pilot 6,18 November hard,high,0
+W6-024,Pilot 6,18 November hard,high,1
+W6-025,Pilot 6,18 November easy,low,1
+W6-026,Pilot 6,18 November hard,high,1
+W6-027,Pilot 6,18 November hard,high,0
+W6-028,Pilot 6,18 November easy,low,0
+W6-029,Pilot 6,18 November hard,high,0
+W6-030,Pilot 6,18 November hard,high,0
+W6-031,Pilot 6,18 November hard,high,0
+W6-032,Pilot 6,18 November easy,low,0
+W6-033,Pilot 6,18 November hard,high,0
+W6-034,Pilot 6,18 November easy,low,1
+W6-035,Pilot 6,18 November easy,low,0
+W6-036,Pilot 6,18 November easy,low,0
+W6-037,Pilot 6,18 November hard,high,0
+W6-038,Pilot 6,18 November easy,low,1
+W6-039,Pilot 6,18 November hard,high,0
+W6-040,Pilot 6,18 November easy,low,1
+W6-041,Pilot 6,18 November easy,low,1
+W6-042,Pilot 6,18 November easy,low,0
+W6-043,Pilot 6,18 November hard,high,0
+W6-044,Pilot 6,18 November easy,low,1
+W6-045,Pilot 6,18 November easy,low,0
+W6-046,Pilot 6,18 November easy,low,0
+W6-047,Pilot 6,18 November easy,low,1
+W6-048,Pilot 6,18 November easy,low,1
+W6-049,Pilot 6,18 November easy,low,0
+W6-050,Pilot 6,18 November easy,low,0
+W6-051,Pilot 6,18 November easy,low,1
+W6-052,Pilot 6,18 November easy,low,0
+W6-053,Pilot 6,18 November easy,low,0
+W6-054,Pilot 6,18 November easy,low,0
+W6-055,Pilot 6,18 November easy,low,0
+W6-056,Pilot 6,18 November hard,high,0
+W6-057,Pilot 6,18 November easy,low,0
+W6-058,Pilot 6,18 November hard,high,0
+W6-059,Pilot 6,18 November easy,low,0
+W6-060,Pilot 6,18 November hard,high,0
+W6-061,Pilot 6,18 November hard,high,0
+W6-062,Pilot 6,18 November easy,low,0
+W6-063,Pilot 6,18 November hard,high,0
+W6-064,Pilot 6,18 November hard,high,0
+T001,Main,high,high,1
+T002,Main,high,high,1
+T003,Main,low,low,0
+T004,Main,high,high,1
+T005,Main,low,low,1
+T006,Main,high,high,0
+T007,Main,low,low,0
+T008,Main,high,high,1
+T009,Main,low,low,0
+T010,Main,high,high,1
+T011,Main,high,high,0
+T012,Main,low,low,1
+T013,Main,low,low,1
+T014,Main,low,low,0
+T015,Main,high,high,0
+T016,Main,low,low,0
+T017,Main,high,high,0
+T018,Main,low,low,1
+T019,Main,high,high,0
+T020,Main,high,high,1
+T021,Main,low,low,0
+T022,Main,high,high,0
+T023,Main,low,low,0
+T024,Main,low,low,0
+T025,Main,high,high,0
+T026,Main,low,low,0
+T027,Main,high,high,0
+T028,Main,high,high,0
+T030,Main,high,high,0
+T031,Main,high,high,1
+T032,Main,high,high,0
+T033,Main,high,high,0
+T034,Main,low,low,1
+T035,Main,low,low,0
+T036,Main,low,low,0
+T037,Main,low,low,1
+T038,Main,high,high,0
+T039,Main,high,high,0
+T040,Main,low,low,0
+T041,Main,low,low,1
+T042,Main,high,high,0
+T043,Main,high,high,0
+T044,Main,high,high,0
+T045,Main,low,low,0
+T046,Main,low,low,0
+T047,Main,low,low,0
+T048,Main,high,high,1
+T049,Main,low,low,0
+T050,Main,low,low,0
+T051,Main,high,high,0
+T052,Main,low,low,0
+T053,Main,low,low,0
+T054,Main,low,low,0
+T055,Main,high,high,0
+T056,Main,low,low,0
+T057,Main,high,high,0
+T058,Main,low,low,0
+T059,Main,high,high,0
+T060,Main,high,high,1
+T061,Main,high,high,0
+T062,Main,high,high,1
+T063,Main,low,low,0
+T064,Main,high,high,0
+T065,Main,high,high,1
+T066,Main,low,low,0
+T067,Main,high,high,1
+T068,Main,high,high,0
+T069,Main,high,high,0
+T070,Main,high,high,0
+T071,Main,low,low,0
+T072,Main,high,high,0
+T073,Main,low,low,0
+T074,Main,high,high,1
+T075,Main,high,high,0
+T076,Main,low,low,1
+T077,Main,high,high,0
+T078,Main,low,low,0
+T079,Main,high,high,0
+T080,Main,low,low,0
+T081,Main,high,high,0
+T082,Main,low,low,1
+T083,Main,high,high,1
+T084,Main,low,low,0
+T085,Main,low,low,0
+T086,Main,high,high,1
+T087,Main,high,high,0
+T088,Main,low,low,1
+T089,Main,high,high,0
+T090,Main,high,high,1
+T091,Main,low,low,1
+T092,Main,high,high,0
+T093,Main,low,low,0
+T094,Main,high,high,0
+T095,Main,high,high,0
+T096,Main,low,low,0
+T097,Main,low,low,0
+T098,Main,high,high,1
+T099,Main,low,low,0
+T100,Main,low,low,0
+T101,Main,high,high,0
+T102,Main,low,low,0
+T103,Main,high,high,0
+T104,Main,high,high,1
+T105,Main,low,low,1
+T106,Main,high,high,1
+T107,Main,low,low,0
+T108,Main,low,low,0
+T109,Main,low,low,0
+T110,Main,high,high,0
+T111,Main,high,high,0
+T112,Main,low,low,0
+T113,Main,low,low,0
+T114,Main,low,low,1
+T115,Main,low,low,0
+T116,Main,low,low,0
+T117,Main,high,high,0
+T118,Main,high,high,0
+T119,Main,high,high,0
+T120,Main,high,high,0
+T121,Main,low,low,0
+T122,Main,low,low,0
+T123,Main,low,low,0
+T124,Main,low,low,1
+T125,Main,high,high,0
+T126,Main,low,low,0
+T127,Main,low,low,1
+T128,Main,low,low,1
+T129,Main,low,low,0
+T130,Main,high,high,0
+T131,Main,low,low,0
+T132,Main,low,low,1
+T133,Main,low,low,0
+T134,Main,low,low,0
+T135,Main,high,high,0
+T136,Main,low,low,0
+T137,Main,low,low,1
+T138,Main,low,low,0
+T139,Main,low,low,0
+T140,Main,high,high,0
+T141,Main,high,high,0
+T142,Main,low,low,0
+T143,Main,low,low,0
+T144,Main,high,high,0
+T145,Main,low,low,1
+T146,Main,high,high,0
+T147,Main,high,high,1
+T148,Main,high,high,0
+T149,Main,low,low,1
+T150,Main,low,low,0
+T151,Main,low,low,1
+T152,Main,low,low,0
+T153,Main,low,low,1
+T154,Main,low,low,1
+T155,Main,high,high,0
+T157,Main,low,low,0
+T158,Main,high,high,1
+T159,Main,low,low,0
+T160,Main,low,low,1
+T161,Main,high,high,1
+T162,Main,high,high,0
+T163,Main,high,high,0
+T164,Main,high,high,0
+T165,Main,high,high,0
+T166,Main,low,low,1
+T167,Main,high,high,0
+T168,Main,low,low,0
+T169,Main,low,low,0
+T170,Main,high,high,0
+T171,Main,low,low,1
+T172,Main,high,high,0
+T173,Main,high,high,0
+T174,Main,low,low,0
+T175,Main,low,low,1
+T176,Main,high,high,0
+T177,Main,high,high,0
+T178,Main,low,low,0
+T179,Main,low,low,0
+T180,Main,high,high,0
+T181,Main,low,low,0
+T183,Main,high,high,0
+T184,Main,high,high,0
+T185,Main,low,low,0
+T186,Main,low,low,1
+T187,Main,high,high,0
+T188,Main,low,low,0
+T189,Main,high,high,0
+T190,Main,low,low,1
+T191,Main,high,high,0
+T192,Main,low,low,0
+T193,Main,high,high,0
+T194,Main,high,high,0
+T195,Main,high,high,1
+T196,Main,high,high,0
+T197,Main,low,low,1
+T198,Main,high,high,0
+T199,Main,low,low,1
+T200,Main,low,low,1
+T201,Main,low,low,0
+T202,Main,high,high,1
+T203,Main,low,low,0
+T204,Main,high,high,1
+T205,Main,high,high,1
+T206,Main,high,high,0
+T207,Main,low,low,1
+T208,Main,low,low,0
+T209,Main,high,high,0
+T211,Main,high,high,0
+T212,Main,high,high,1
+T213,Main,low,low,1
+T214,Main,low,low,0
+T215,Main,low,low,0
+T216,Main,low,low,1
+T217,Main,low,low,0
+T218,Main,high,high,0
+T219,Main,low,low,0
+T220,Main,high,high,0
+T221,Main,high,high,0
+T222,Main,high,high,0
+T223,Main,low,low,1
+T224,Main,low,low,1
+T225,Main,low,low,0
+T226,Main,high,high,0
+T227,Main,high,high,0
+T228,Main,low,low,0
+T229,Main,high,high,0
+T230,Main,high,high,1
+T231,Main,high,high,1
+T232,Main,low,low,0
+T233,Main,high,high,0
+T234,Main,high,high,0
+T235,Main,high,high,0
+T236,Main,low,low,0
+T237,Main,low,low,0
+T238,Main,high,high,0
+T239,Main,low,low,1
+T240,Main,high,high,0
+T241,Main,high,high,0
+T242,Main,low,low,1
+T243,Main,high,high,0
+T245,Main,low,low,0
+T246,Main,high,high,1
+T247,Main,high,high,0
+T248,Main,low,low,0
+T249,Main,low,low,0
+T250,Main,high,high,0
+T251,Main,high,high,0
+T252,Main,low,low,0
+T253,Main,low,low,0
+T254,Main,low,low,1
+T255,Main,low,low,1
+T256,Main,high,high,0
+T257,Main,high,high,0
+T258,Main,low,low,1
+T259,Main,high,high,1
+T260,Main,low,low,0
+T261,Main,high,high,0
+T262,Main,high,high,0
+T263,Main,high,high,0
+T264,Main,high,high,0
+T265,Main,low,low,0
+T266,Main,high,high,0
+T267,Main,low,low,1
+T268,Main,high,high,1
+T269,Main,low,low,0
+T270,Main,low,low,1
+T271,Main,high,high,0
+T272,Main,high,high,0
+T273,Main,low,low,1
+T274,Main,low,low,1
+T275,Main,high,high,1
+T276,Main,low,low,1
+T277,Main,high,high,1
+T278,Main,high,high,0
+T279,Main,low,low,1
+T280,Main,high,high,1
+T281,Main,high,high,0
+T282,Main,high,high,0
+T283,Main,high,high,0
+T284,Main,low,low,0
+T285,Main,low,low,1
+T286,Main,low,low,1
+T287,Main,low,low,0
+T288,Main,low,low,0
+T289,Main,low,low,0
+T290,Main,low,low,0
+T291,Main,high,high,0
+T292,Main,high,high,0
+T293,Main,low,low,0
+T294,Main,low,low,0
+T295,Main,low,low,0
+T296,Main,low,low,0
+T297,Main,low,low,0
+T299,Main,low,low,1
+T300,Main,high,high,0
+T301,Main,high,high,0
+T302,Main,high,high,0
+T303,Main,high,high,0
+T304,Main,high,high,0
+T305,Main,high,high,0
+T306,Main,low,low,0
+T307,Main,low,low,0
+T308,Main,high,high,0
+T309,Main,high,high,0
+T310,Main,high,high,1
+T311,Main,low,low,1
+T312,Main,low,low,0
+T313,Main,low,low,0
+T314,Main,low,low,0
+T315,Main,high,high,0
+T316,Main,high,high,0
+T317,Main,high,high,0
+T318,Main,high,high,1
+T319,Main,low,low,1
+T320,Main,low,low,0
+T321,Main,high,high,0
+T322,Main,low,low,0
+T323,Main,low,low,0
+T324,Main,high,high,0
+T325,Main,high,high,0
+T326,Main,high,high,0
+T327,Main,low,low,0
+T328,Main,low,low,0
+T329,Main,high,high,0
+T330,Main,low,low,1
+T331,Main,low,low,0
+T332,Main,high,high,0
+T333,Main,low,low,1
+T334,Main,high,high,0
+T335,Main,high,high,0
+T336,Main,high,high,1
+T337,Main,low,low,0
+T338,Main,low,low,1
+T339,Main,high,high,1
+T340,Main,low,low,0
+T341,Main,high,high,0
+T342,Main,low,low,0
+T343,Main,low,low,0
+T344,Main,low,low,1
+T345,Main,high,high,0
+T346,Main,low,low,1
+T347,Main,high,high,1
+T348,Main,low,low,0
+T349,Main,high,high,0
+T350,Main,high,high,0
+T351,Main,low,low,0
+T352,Main,low,low,1
+T353,Main,low,low,0
+T354,Main,low,low,0
+T355,Main,low,low,1
+T356,Main,high,high,1
+T357,Main,low,low,0
+X0204,Main,high,high,0
+X0989,Main,high,high,0
+X1172,Main,high,high,0

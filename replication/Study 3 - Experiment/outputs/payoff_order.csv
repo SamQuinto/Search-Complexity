@@ -1,0 +1,11 @@
+pair,table,search_complexity,zone_size,possible_offers,condition
+18 November,18 November easy,0.822265625,4,512,low
+18 November,18 November hard,0.8671875,4,512,high
+19 June,19 June hard,0.859375,3,512,low
+19 June,19 June easy,0.87109375,3,512,high
+30 June,30 June easy,0.890625,2,512,low
+30 June,30 June hard,0.931640625,2,512,high
+Main,low,0.822265625,4,512,low
+Main,high,0.8671875,4,512,high
+May revised,May revised hard,0.859375,3,512,low
+May revised,May revised easy,0.87109375,3,512,high

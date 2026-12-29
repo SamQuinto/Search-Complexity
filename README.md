@@ -14,6 +14,6 @@ Extract the ZIP to open the HTML previews in a browser or rerun the notebooks. I
 
 ## Study 3 resources
 
-[Commented Python script](replication/Study%203%20-%20Experiment/scripts/replicate.py) · [Data corrections](replication/Study%203%20-%20Experiment/scripts/data_corrections.py) · [Check the results without Python](replication/Study%203%20-%20Experiment/README.md) · [Results table](replication/Study%203%20-%20Experiment/outputs/results_table.csv)
+[Commented Python script](replication/Study%203%20-%20Experiment/scripts/replicate.py) · [Check the results without Python](replication/Study%203%20-%20Experiment/README.md) · [Evidence for five groups](replication/Study%203%20-%20Experiment/data/agreement_evidence.pdf) · [Results table](replication/Study%203%20-%20Experiment/outputs/results_table.csv)
 
-The experiment folder contains one de-identified Empirica JSON file for all eligible groups. Separate CSVs show how earlier participation, role access, technical interruptions and saved votes enter the analysis. The notebook and script share the same calculations.
+The notebook and Python script each contain the code for deciding eligibility and scoring votes. Either version runs with the supplied data and payoff calculations. The notebook also displays Figure 1 and the supplementary analyses specified in the pre-registration.

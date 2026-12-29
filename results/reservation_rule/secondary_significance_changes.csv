@@ -1,2 +1,0 @@
-model,term,b_primary,se_primary,p_primary,ci_low_primary,ci_high_primary,n_primary,df_resid_primary,uncertainty_primary,dataset,b_strict,se_strict,p_strict,ci_low_strict,ci_high_strict,n_strict,df_resid_strict,uncertainty_strict,case
-M2,automated_counterpart,-0.3151939878353583,0.158494420226267,0.0496761334814504,-0.6299324950843688,-0.0004554805863479,100,93.0,HC3,aggregate_main,-0.2781650523619749,0.1944708295048783,0.1559624256246053,-0.6643455784300996,0.1080154737061497,100,93.0,HC3,inclusive_ge

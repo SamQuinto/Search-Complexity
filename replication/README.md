@@ -35,3 +35,5 @@ Add `1`, `2`, or `3` to the last command to run just that study. The run saves u
 ## Study 3 without Jupyter
 
 You can also reproduce the experimental results with the [commented Python script](<Study 3 - Experiment/scripts/replicate.py>). After installing the libraries above, run `python "Study 3 - Experiment/scripts/replicate.py"` from this folder. For a spreadsheet check, start with the [sample and vote decisions](<Study 3 - Experiment/README.md>) and [the final table](<Study 3 - Experiment/outputs/results_table.csv>).
+
+The notebook and script both contain the eligibility and agreement checks. The script prints Table 1 and saves the estimates. The notebook also draws Figure 1 and shows the supplemental results. [Five agreement decisions](<Study 3 - Experiment/data/agreement_evidence.pdf>)
