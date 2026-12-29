@@ -1,0 +1,1581 @@
+trial,condition,three_distinct_participants,closed_or_interrupted,role_access_count,decision
+T001,high,1,1,3,Include
+T002,high,1,1,3,Include
+T003,low,1,1,3,Include
+T004,high,1,1,3,Include
+T005,low,1,1,3,Include
+T006,high,1,1,3,Include
+T007,low,1,1,3,Include
+T008,high,1,1,3,Include
+T009,low,1,1,3,Include
+T010,high,1,1,3,Include
+T011,high,1,1,3,Include
+T012,low,1,1,3,Include
+T013,low,1,1,3,Include
+T014,low,1,1,3,Include
+T015,high,1,1,3,Include
+T016,low,1,1,3,Include
+T017,high,1,1,3,Include
+T018,low,1,1,3,Include
+T019,high,1,1,3,Include
+T020,high,1,1,3,Include
+T021,low,1,1,3,Include
+T022,high,1,1,3,Include
+T023,low,1,1,3,Include
+T024,low,1,1,3,Include
+T025,high,1,1,3,Include
+T026,low,1,1,3,Include
+T027,high,1,1,3,Include
+T028,high,1,1,3,Include
+T029,high,1,1,2,Role access missing for one or more participants
+T030,high,1,1,3,Include
+T031,high,1,1,3,Include
+T032,high,1,1,3,Include
+T033,high,1,1,3,Include
+T034,low,1,1,3,Include
+T035,low,1,1,3,Include
+T036,low,1,1,3,Include
+T037,low,1,1,3,Include
+T038,high,1,1,3,Include
+T039,high,1,1,3,Include
+T040,low,1,1,3,Include
+T041,low,1,1,3,Include
+T042,high,1,1,3,Include
+T043,high,1,1,3,Include
+T044,high,1,1,3,Include
+T045,low,1,1,3,Include
+T046,low,1,1,3,Include
+T047,low,1,1,3,Include
+T048,high,1,1,3,Include
+T049,low,1,1,3,Include
+T050,low,1,1,3,Include
+T051,high,1,1,3,Include
+T052,low,1,1,3,Include
+T053,low,1,1,3,Include
+T054,low,1,1,3,Include
+T055,high,1,1,3,Include
+T056,low,1,1,3,Include
+T057,high,1,1,3,Include
+T058,low,1,1,3,Include
+T059,high,1,1,3,Include
+T060,high,1,1,3,Include
+T061,high,1,1,3,Include
+T062,high,1,1,3,Include
+T063,low,1,1,3,Include
+T064,high,1,1,3,Include
+T065,high,1,1,3,Include
+T066,low,1,1,3,Include
+T067,high,1,1,3,Include
+T068,high,1,1,3,Include
+T069,high,1,1,3,Include
+T070,high,1,1,3,Include
+T071,low,1,1,3,Include
+T072,high,1,1,3,Include
+T073,low,1,1,3,Include
+T074,high,1,1,3,Include
+T075,high,1,1,3,Include
+T076,low,1,1,3,Include
+T077,high,1,1,3,Include
+T078,low,1,1,3,Include
+T079,high,1,1,3,Include
+T080,low,1,1,3,Include
+T081,high,1,1,3,Include
+T082,low,1,1,3,Include
+T083,high,1,1,3,Include
+T084,low,1,1,3,Include
+T085,low,1,1,3,Include
+T086,high,1,1,3,Include
+T087,high,1,1,3,Include
+T088,low,1,1,3,Include
+T089,high,1,1,3,Include
+T090,high,1,1,3,Include
+T091,low,1,1,3,Include
+T092,high,1,1,3,Include
+T093,low,1,1,3,Include
+T094,high,1,1,3,Include
+T095,high,1,1,3,Include
+T096,low,1,1,3,Include
+T097,low,1,1,3,Include
+T098,high,1,1,3,Include
+T099,low,1,1,3,Include
+T100,low,1,1,3,Include
+T101,high,1,1,3,Include
+T102,low,1,1,3,Include
+T103,high,1,1,3,Include
+T104,high,1,1,3,Include
+T105,low,1,1,3,Include
+T106,high,1,1,3,Include
+T107,low,1,1,3,Include
+T108,low,1,1,3,Include
+T109,low,1,1,3,Include
+T110,high,1,1,3,Include
+T111,high,1,1,3,Include
+T112,low,1,1,3,Include
+T113,low,1,1,3,Include
+T114,low,1,1,3,Include
+T115,low,1,1,3,Include
+T116,low,1,1,3,Include
+T117,high,1,1,3,Include
+T118,high,1,1,3,Include
+T119,high,1,1,3,Include
+T120,high,1,1,3,Include
+T121,low,1,1,3,Include
+T122,low,1,1,3,Include
+T123,low,1,1,3,Include
+T124,low,1,1,3,Include
+T125,high,1,1,3,Include
+T126,low,1,1,3,Include
+T127,low,1,1,3,Include
+T128,low,1,1,3,Include
+T129,low,1,1,3,Include
+T130,high,1,1,3,Include
+T131,low,1,1,3,Include
+T132,low,1,1,3,Include
+T133,low,1,1,3,Include
+T134,low,1,1,3,Include
+T135,high,1,1,3,Include
+T136,low,1,1,3,Include
+T137,low,1,1,3,Include
+T138,low,1,1,3,Include
+T139,low,1,1,3,Include
+T140,high,1,1,3,Include
+T141,high,1,1,3,Include
+T142,low,1,1,3,Include
+T143,low,1,1,3,Include
+T144,high,1,1,3,Include
+T145,low,1,1,3,Include
+T146,high,1,1,3,Include
+T147,high,1,1,3,Include
+T148,high,1,1,3,Include
+T149,low,1,1,3,Include
+T150,low,1,1,3,Include
+T151,low,1,1,3,Include
+T152,low,1,1,3,Include
+T153,low,1,1,3,Include
+T154,low,1,1,3,Include
+T155,high,1,1,3,Include
+T156,low,1,1,2,Role access missing for one or more participants
+T157,low,1,1,3,Include
+T158,high,1,1,3,Include
+T159,low,1,1,3,Include
+T160,low,1,1,3,Include
+T161,high,1,1,3,Include
+T162,high,1,1,3,Include
+T163,high,1,1,3,Include
+T164,high,1,1,3,Include
+T165,high,1,1,3,Include
+T166,low,1,1,3,Include
+T167,high,1,1,3,Include
+T168,low,1,1,3,Include
+T169,low,1,1,3,Include
+T170,high,1,1,3,Include
+T171,low,1,1,3,Include
+T172,high,1,1,3,Include
+T173,high,1,1,3,Include
+T174,low,1,1,3,Include
+T175,low,1,1,3,Include
+T176,high,1,1,3,Include
+T177,high,1,1,3,Include
+T178,low,1,1,3,Include
+T179,low,1,1,3,Include
+T180,high,1,1,3,Include
+T181,low,1,1,3,Include
+T182,high,1,1,2,Role access missing for one or more participants
+T183,high,1,1,3,Include
+T184,high,1,1,3,Include
+T185,low,1,1,3,Include
+T186,low,1,1,3,Include
+T187,high,1,1,3,Include
+T188,low,1,1,3,Include
+T189,high,1,1,3,Include
+T190,low,1,1,3,Include
+T191,high,1,1,3,Include
+T192,low,1,1,3,Include
+T193,high,1,1,3,Include
+T194,high,1,1,3,Include
+T195,high,1,1,3,Include
+T196,high,1,1,3,Include
+T197,low,1,1,3,Include
+T198,high,1,1,3,Include
+T199,low,1,1,3,Include
+T200,low,1,1,3,Include
+T201,low,1,1,3,Include
+T202,high,1,1,3,Include
+T203,low,1,1,3,Include
+T204,high,1,1,3,Include
+T205,high,1,1,3,Include
+T206,high,1,1,3,Include
+T207,low,1,1,3,Include
+T208,low,1,1,3,Include
+T209,high,1,1,3,Include
+T210,high,1,1,2,Role access missing for one or more participants
+T211,high,1,1,3,Include
+T212,high,1,1,3,Include
+T213,low,1,1,3,Include
+T214,low,1,1,3,Include
+T215,low,1,1,3,Include
+T216,low,1,1,3,Include
+T217,low,1,1,3,Include
+T218,high,1,1,3,Include
+T219,low,1,1,3,Include
+T220,high,1,1,3,Include
+T221,high,1,1,3,Include
+T222,high,1,1,3,Include
+T223,low,1,1,3,Include
+T224,low,1,1,3,Include
+T225,low,1,1,3,Include
+T226,high,1,1,3,Include
+T227,high,1,1,3,Include
+T228,low,1,1,3,Include
+T229,high,1,1,3,Include
+T230,high,1,1,3,Include
+T231,high,1,1,3,Include
+T232,low,1,1,3,Include
+T233,high,1,1,3,Include
+T234,high,1,1,3,Include
+T235,high,1,1,3,Include
+T236,low,1,1,3,Include
+T237,low,1,1,3,Include
+T238,high,1,1,3,Include
+T239,low,1,1,3,Include
+T240,high,1,1,3,Include
+T241,high,1,1,3,Include
+T242,low,1,1,3,Include
+T243,high,1,1,3,Include
+T244,high,1,1,2,Role access missing for one or more participants
+T245,low,1,1,3,Include
+T246,high,1,1,3,Include
+T247,high,1,1,3,Include
+T248,low,1,1,3,Include
+T249,low,1,1,3,Include
+T250,high,1,1,3,Include
+T251,high,1,1,3,Include
+T252,low,1,1,3,Include
+T253,low,1,1,3,Include
+T254,low,1,1,3,Include
+T255,low,1,1,3,Include
+T256,high,1,1,3,Include
+T257,high,1,1,3,Include
+T258,low,1,1,3,Include
+T259,high,1,1,3,Include
+T260,low,1,1,3,Include
+T261,high,1,1,3,Include
+T262,high,1,1,3,Include
+T263,high,1,1,3,Include
+T264,high,1,1,3,Include
+T265,low,1,1,3,Include
+T266,high,1,1,3,Include
+T267,low,1,1,3,Include
+T268,high,1,1,3,Include
+T269,low,1,1,3,Include
+T270,low,1,1,3,Include
+T271,high,1,1,3,Include
+T272,high,1,1,3,Include
+T273,low,1,1,3,Include
+T274,low,1,1,3,Include
+T275,high,1,1,3,Include
+T276,low,1,1,3,Include
+T277,high,1,1,3,Include
+T278,high,1,1,3,Include
+T279,low,1,1,3,Include
+T280,high,1,1,3,Include
+T281,high,1,1,3,Include
+T282,high,1,1,3,Include
+T283,high,1,1,3,Include
+T284,low,1,1,3,Include
+T285,low,1,1,3,Include
+T286,low,1,1,3,Include
+T287,low,1,1,3,Include
+T288,low,1,1,3,Include
+T289,low,1,1,3,Include
+T290,low,1,1,3,Include
+T291,high,1,1,3,Include
+T292,high,1,1,3,Include
+T293,low,1,1,3,Include
+T294,low,1,1,3,Include
+T295,low,1,1,3,Include
+T296,low,1,1,3,Include
+T297,low,1,1,3,Include
+T298,low,1,1,2,Role access missing for one or more participants
+T299,low,1,1,3,Include
+T300,high,1,1,3,Include
+T301,high,1,1,3,Include
+T302,high,1,1,3,Include
+T303,high,1,1,3,Include
+T304,high,1,1,3,Include
+T305,high,1,1,3,Include
+T306,low,1,1,3,Include
+T307,low,1,1,3,Include
+T308,high,1,1,3,Include
+T309,high,1,1,3,Include
+T310,high,1,1,3,Include
+T311,low,1,1,3,Include
+T312,low,1,1,3,Include
+T313,low,1,1,3,Include
+T314,low,1,1,3,Include
+T315,high,1,1,3,Include
+T316,high,1,1,3,Include
+T317,high,1,1,3,Include
+T318,high,1,1,3,Include
+T319,low,1,1,3,Include
+T320,low,1,1,3,Include
+T321,high,1,1,3,Include
+T322,low,1,1,3,Include
+T323,low,1,1,3,Include
+T324,high,1,1,3,Include
+T325,high,1,1,3,Include
+T326,high,1,1,3,Include
+T327,low,1,1,3,Include
+T328,low,1,1,3,Include
+T329,high,1,1,3,Include
+T330,low,1,1,3,Include
+T331,low,1,1,3,Include
+T332,high,1,1,3,Include
+T333,low,1,1,3,Include
+T334,high,1,1,3,Include
+T335,high,1,1,3,Include
+T336,high,1,1,3,Include
+T337,low,1,1,3,Include
+T338,low,1,1,3,Include
+T339,high,1,1,3,Include
+T340,low,1,1,3,Include
+T341,high,1,1,3,Include
+T342,low,1,1,3,Include
+T343,low,1,1,3,Include
+T344,low,1,1,3,Include
+T345,high,1,1,3,Include
+T346,low,1,1,3,Include
+T347,high,1,1,3,Include
+T348,low,1,1,3,Include
+T349,high,1,1,3,Include
+T350,high,1,1,3,Include
+T351,low,1,1,3,Include
+T352,low,1,1,3,Include
+T353,low,1,1,3,Include
+T354,low,1,1,3,Include
+T355,low,1,1,3,Include
+T356,high,1,1,3,Include
+T357,low,1,1,3,Include
+X0001,low,0,1,0,No roster of three distinct study participants
+X0002,low,0,1,0,No roster of three distinct study participants
+X0003,low,1,0,1,No session end or interruption documented
+X0004,low,1,0,0,No session end or interruption documented
+X0005,low,0,0,0,No roster of three distinct study participants
+X0006,high,0,0,0,No roster of three distinct study participants
+X0007,low,0,1,0,No roster of three distinct study participants
+X0008,high,0,1,0,No roster of three distinct study participants
+X0009,high,0,0,0,No roster of three distinct study participants
+X0010,low,1,1,1,Role access missing for one or more participants
+X0011,high,0,0,0,No roster of three distinct study participants
+X0012,high,0,1,0,No roster of three distinct study participants
+X0013,high,1,1,2,Role access missing for one or more participants
+X0014,low,1,1,0,Role access missing for one or more participants
+X0015,low,0,0,0,No roster of three distinct study participants
+X0016,low,0,0,0,No roster of three distinct study participants
+X0017,high,0,1,0,No roster of three distinct study participants
+X0018,low,0,1,0,No roster of three distinct study participants
+X0019,low,0,1,0,No roster of three distinct study participants
+X0020,high,1,1,0,Role access missing for one or more participants
+X0021,high,0,0,0,No roster of three distinct study participants
+X0022,high,0,1,0,No roster of three distinct study participants
+X0023,high,0,1,0,No roster of three distinct study participants
+X0024,low,0,1,0,No roster of three distinct study participants
+X0025,low,1,1,3,Prior participation
+X0026,low,0,1,0,No roster of three distinct study participants
+X0027,low,0,0,0,No roster of three distinct study participants
+X0028,low,0,1,0,No roster of three distinct study participants
+X0029,high,0,1,0,No roster of three distinct study participants
+X0030,low,0,0,0,No roster of three distinct study participants
+X0031,low,0,1,0,No roster of three distinct study participants
+X0032,high,0,1,0,No roster of three distinct study participants
+X0033,low,0,0,0,No roster of three distinct study participants
+X0034,high,0,0,0,No roster of three distinct study participants
+X0035,high,0,0,0,No roster of three distinct study participants
+X0036,high,0,0,0,No roster of three distinct study participants
+X0037,low,0,0,0,No roster of three distinct study participants
+X0038,low,0,0,0,No roster of three distinct study participants
+X0039,high,1,1,0,Role access missing for one or more participants
+X0040,high,0,1,0,No roster of three distinct study participants
+X0041,high,0,1,0,No roster of three distinct study participants
+X0042,low,0,0,0,No roster of three distinct study participants
+X0043,high,0,0,0,No roster of three distinct study participants
+X0044,low,0,1,0,No roster of three distinct study participants
+X0045,high,0,1,0,No roster of three distinct study participants
+X0046,low,0,1,0,No roster of three distinct study participants
+X0047,low,0,0,0,No roster of three distinct study participants
+X0048,low,0,0,0,No roster of three distinct study participants
+X0049,high,1,1,0,Role access missing for one or more participants
+X0050,high,0,0,0,No roster of three distinct study participants
+X0051,high,0,0,0,No roster of three distinct study participants
+X0052,high,0,1,0,No roster of three distinct study participants
+X0053,low,0,0,0,No roster of three distinct study participants
+X0054,high,0,1,0,No roster of three distinct study participants
+X0055,high,1,1,0,Role access missing for one or more participants
+X0056,low,0,1,0,No roster of three distinct study participants
+X0057,low,0,1,0,No roster of three distinct study participants
+X0058,high,0,1,0,No roster of three distinct study participants
+X0059,high,0,1,0,No roster of three distinct study participants
+X0060,high,1,1,2,Role access missing for one or more participants
+X0061,low,0,1,0,No roster of three distinct study participants
+X0062,high,0,1,0,No roster of three distinct study participants
+X0063,high,0,1,0,No roster of three distinct study participants
+X0064,high,0,0,0,No roster of three distinct study participants
+X0065,low,0,0,0,No roster of three distinct study participants
+X0066,low,0,0,0,No roster of three distinct study participants
+X0067,low,0,1,0,No roster of three distinct study participants
+X0068,low,0,0,0,No roster of three distinct study participants
+X0069,low,0,0,0,No roster of three distinct study participants
+X0070,low,0,0,0,No roster of three distinct study participants
+X0071,high,0,0,0,No roster of three distinct study participants
+X0072,low,0,1,0,No roster of three distinct study participants
+X0073,high,0,0,0,No roster of three distinct study participants
+X0074,low,0,0,0,No roster of three distinct study participants
+X0075,high,0,0,0,No roster of three distinct study participants
+X0076,high,0,1,0,No roster of three distinct study participants
+X0077,low,0,1,0,No roster of three distinct study participants
+X0078,high,0,1,0,No roster of three distinct study participants
+X0079,high,0,1,0,No roster of three distinct study participants
+X0080,high,1,1,1,Role access missing for one or more participants
+X0081,high,0,0,0,No roster of three distinct study participants
+X0082,high,1,1,1,Role access missing for one or more participants
+X0083,low,0,1,0,No roster of three distinct study participants
+X0084,high,0,0,0,No roster of three distinct study participants
+X0085,low,1,1,1,Role access missing for one or more participants
+X0086,low,0,1,0,No roster of three distinct study participants
+X0087,low,0,1,0,No roster of three distinct study participants
+X0088,low,1,1,0,Role access missing for one or more participants
+X0089,high,0,1,0,No roster of three distinct study participants
+X0090,high,0,0,0,No roster of three distinct study participants
+X0091,high,0,0,0,No roster of three distinct study participants
+X0092,low,0,1,0,No roster of three distinct study participants
+X0093,high,0,0,0,No roster of three distinct study participants
+X0094,high,0,0,0,No roster of three distinct study participants
+X0095,high,0,0,0,No roster of three distinct study participants
+X0096,low,0,0,0,No roster of three distinct study participants
+X0097,high,0,0,0,No roster of three distinct study participants
+X0098,low,0,1,0,No roster of three distinct study participants
+X0099,high,0,1,0,No roster of three distinct study participants
+X0100,low,0,0,0,No roster of three distinct study participants
+X0101,low,0,0,0,No roster of three distinct study participants
+X0102,high,0,1,0,No roster of three distinct study participants
+X0103,high,0,1,0,No roster of three distinct study participants
+X0104,high,0,0,0,No roster of three distinct study participants
+X0105,low,0,1,0,No roster of three distinct study participants
+X0106,low,0,0,0,No roster of three distinct study participants
+X0107,high,0,0,0,No roster of three distinct study participants
+X0108,low,0,0,0,No roster of three distinct study participants
+X0109,low,0,0,0,No roster of three distinct study participants
+X0110,high,0,0,0,No roster of three distinct study participants
+X0111,low,0,0,0,No roster of three distinct study participants
+X0112,low,1,1,0,Role access missing for one or more participants
+X0113,low,0,0,0,No roster of three distinct study participants
+X0114,low,0,1,0,No roster of three distinct study participants
+X0115,low,0,0,0,No roster of three distinct study participants
+X0116,low,0,0,0,No roster of three distinct study participants
+X0117,high,0,1,0,No roster of three distinct study participants
+X0118,high,0,0,0,No roster of three distinct study participants
+X0119,low,1,1,1,Role access missing for one or more participants
+X0120,high,0,0,0,No roster of three distinct study participants
+X0121,high,0,0,0,No roster of three distinct study participants
+X0122,low,1,1,0,Role access missing for one or more participants
+X0123,high,0,1,0,No roster of three distinct study participants
+X0124,high,0,0,0,No roster of three distinct study participants
+X0125,low,1,1,1,Role access missing for one or more participants
+X0126,low,0,0,0,No roster of three distinct study participants
+X0127,high,0,1,0,No roster of three distinct study participants
+X0128,high,0,1,0,No roster of three distinct study participants
+X0129,low,0,1,0,No roster of three distinct study participants
+X0130,low,0,1,0,No roster of three distinct study participants
+X0131,low,0,0,0,No roster of three distinct study participants
+X0132,high,0,1,0,No roster of three distinct study participants
+X0133,low,0,0,0,No roster of three distinct study participants
+X0134,high,0,1,0,No roster of three distinct study participants
+X0135,high,1,1,0,Role access missing for one or more participants
+X0136,low,1,1,2,Role access missing for one or more participants
+X0137,low,0,1,0,No roster of three distinct study participants
+X0138,high,0,0,0,No roster of three distinct study participants
+X0139,high,0,1,0,No roster of three distinct study participants
+X0140,low,1,1,2,Role access missing for one or more participants
+X0141,high,0,0,0,No roster of three distinct study participants
+X0142,low,0,0,0,No roster of three distinct study participants
+X0143,low,0,0,0,No roster of three distinct study participants
+X0144,low,0,0,0,No roster of three distinct study participants
+X0145,high,1,0,2,No session end or interruption documented
+X0146,low,0,1,0,No roster of three distinct study participants
+X0147,high,0,0,0,No roster of three distinct study participants
+X0148,low,0,0,0,No roster of three distinct study participants
+X0149,low,0,0,0,No roster of three distinct study participants
+X0150,low,0,0,0,No roster of three distinct study participants
+X0151,low,0,0,0,No roster of three distinct study participants
+X0152,high,0,0,0,No roster of three distinct study participants
+X0153,low,0,0,0,No roster of three distinct study participants
+X0154,low,0,1,0,No roster of three distinct study participants
+X0155,low,0,0,0,No roster of three distinct study participants
+X0156,low,0,1,0,No roster of three distinct study participants
+X0157,low,0,1,0,No roster of three distinct study participants
+X0158,low,0,1,0,No roster of three distinct study participants
+X0159,high,0,0,0,No roster of three distinct study participants
+X0160,high,1,1,2,Role access missing for one or more participants
+X0161,high,0,1,0,No roster of three distinct study participants
+X0162,low,0,1,0,No roster of three distinct study participants
+X0163,low,0,1,0,No roster of three distinct study participants
+X0164,high,0,0,0,No roster of three distinct study participants
+X0165,low,0,1,0,No roster of three distinct study participants
+X0166,high,0,0,0,No roster of three distinct study participants
+X0167,low,0,0,0,No roster of three distinct study participants
+X0168,low,0,0,0,No roster of three distinct study participants
+X0169,low,0,0,0,No roster of three distinct study participants
+X0170,low,0,0,0,No roster of three distinct study participants
+X0171,low,0,1,0,No roster of three distinct study participants
+X0172,low,0,1,0,No roster of three distinct study participants
+X0173,low,0,1,0,No roster of three distinct study participants
+X0174,high,0,0,0,No roster of three distinct study participants
+X0175,high,0,1,0,No roster of three distinct study participants
+X0176,high,0,1,0,No roster of three distinct study participants
+X0177,low,1,1,2,Role access missing for one or more participants
+X0178,high,0,0,0,No roster of three distinct study participants
+X0179,low,0,0,0,No roster of three distinct study participants
+X0180,high,0,0,0,No roster of three distinct study participants
+X0181,high,0,1,0,No roster of three distinct study participants
+X0182,low,1,1,0,Role access missing for one or more participants
+X0183,high,0,0,0,No roster of three distinct study participants
+X0184,high,0,1,0,No roster of three distinct study participants
+X0185,high,0,0,0,No roster of three distinct study participants
+X0186,high,0,1,0,No roster of three distinct study participants
+X0187,high,1,1,0,Role access missing for one or more participants
+X0188,high,1,1,0,Role access missing for one or more participants
+X0189,low,0,0,0,No roster of three distinct study participants
+X0190,high,1,1,1,Role access missing for one or more participants
+X0191,high,1,1,0,Role access missing for one or more participants
+X0192,high,0,0,0,No roster of three distinct study participants
+X0193,low,0,0,0,No roster of three distinct study participants
+X0194,low,1,1,0,Role access missing for one or more participants
+X0195,high,0,0,0,No roster of three distinct study participants
+X0196,high,0,0,0,No roster of three distinct study participants
+X0197,low,0,0,0,No roster of three distinct study participants
+X0198,low,0,1,0,No roster of three distinct study participants
+X0199,high,1,1,0,Role access missing for one or more participants
+X0200,low,1,0,0,No session end or interruption documented
+X0201,high,1,1,1,Role access missing for one or more participants
+X0202,high,0,0,0,No roster of three distinct study participants
+X0203,high,1,1,2,Role access missing for one or more participants
+X0204,high,1,1,3,Include
+X0205,low,0,1,0,No roster of three distinct study participants
+X0206,high,0,1,0,No roster of three distinct study participants
+X0207,low,0,0,0,No roster of three distinct study participants
+X0208,low,0,1,0,No roster of three distinct study participants
+X0209,low,0,0,0,No roster of three distinct study participants
+X0210,low,0,0,0,No roster of three distinct study participants
+X0211,low,1,1,0,Role access missing for one or more participants
+X0212,high,0,0,0,No roster of three distinct study participants
+X0213,low,0,0,0,No roster of three distinct study participants
+X0214,low,0,0,0,No roster of three distinct study participants
+X0215,high,0,0,0,No roster of three distinct study participants
+X0216,low,0,0,0,No roster of three distinct study participants
+X0217,low,0,1,0,No roster of three distinct study participants
+X0218,high,0,0,0,No roster of three distinct study participants
+X0219,low,0,1,0,No roster of three distinct study participants
+X0220,low,0,1,0,No roster of three distinct study participants
+X0221,high,0,0,0,No roster of three distinct study participants
+X0222,high,1,1,1,Role access missing for one or more participants
+X0223,low,0,1,0,No roster of three distinct study participants
+X0224,high,0,1,0,No roster of three distinct study participants
+X0225,high,0,0,0,No roster of three distinct study participants
+X0226,high,0,0,0,No roster of three distinct study participants
+X0227,high,0,1,0,No roster of three distinct study participants
+X0228,low,0,0,0,No roster of three distinct study participants
+X0229,low,0,1,0,No roster of three distinct study participants
+X0230,low,0,0,0,No roster of three distinct study participants
+X0231,high,0,0,0,No roster of three distinct study participants
+X0232,low,1,1,2,Role access missing for one or more participants
+X0233,low,0,1,0,No roster of three distinct study participants
+X0234,high,0,0,0,No roster of three distinct study participants
+X0235,low,0,1,0,No roster of three distinct study participants
+X0236,high,1,1,0,Role access missing for one or more participants
+X0237,high,0,1,0,No roster of three distinct study participants
+X0238,high,0,0,0,No roster of three distinct study participants
+X0239,high,0,1,0,No roster of three distinct study participants
+X0240,high,0,0,0,No roster of three distinct study participants
+X0241,low,1,1,1,Role access missing for one or more participants
+X0242,low,0,1,0,No roster of three distinct study participants
+X0243,low,0,1,0,No roster of three distinct study participants
+X0244,high,0,0,0,No roster of three distinct study participants
+X0245,high,1,1,0,Role access missing for one or more participants
+X0246,low,0,0,0,No roster of three distinct study participants
+X0247,low,0,1,3,No roster of three distinct study participants
+X0248,high,0,1,0,No roster of three distinct study participants
+X0249,high,0,1,0,No roster of three distinct study participants
+X0250,high,0,0,0,No roster of three distinct study participants
+X0251,low,0,0,0,No roster of three distinct study participants
+X0252,low,0,1,0,No roster of three distinct study participants
+X0253,low,0,1,0,No roster of three distinct study participants
+X0254,low,0,1,0,No roster of three distinct study participants
+X0255,low,0,0,0,No roster of three distinct study participants
+X0256,low,0,1,0,No roster of three distinct study participants
+X0257,high,0,1,0,No roster of three distinct study participants
+X0258,low,1,1,1,Role access missing for one or more participants
+X0259,high,0,1,0,No roster of three distinct study participants
+X0260,low,0,1,0,No roster of three distinct study participants
+X0261,high,0,0,0,No roster of three distinct study participants
+X0262,high,0,0,0,No roster of three distinct study participants
+X0263,high,0,0,0,No roster of three distinct study participants
+X0264,low,1,1,0,Role access missing for one or more participants
+X0265,high,0,0,0,No roster of three distinct study participants
+X0266,low,0,0,0,No roster of three distinct study participants
+X0267,low,1,1,0,Role access missing for one or more participants
+X0268,low,0,0,0,No roster of three distinct study participants
+X0269,low,0,0,0,No roster of three distinct study participants
+X0270,high,0,0,0,No roster of three distinct study participants
+X0271,low,1,1,3,Prior participation
+X0272,low,0,0,0,No roster of three distinct study participants
+X0273,high,0,1,0,No roster of three distinct study participants
+X0274,high,0,0,0,No roster of three distinct study participants
+X0275,low,0,0,0,No roster of three distinct study participants
+X0276,low,0,0,0,No roster of three distinct study participants
+X0277,low,0,1,0,No roster of three distinct study participants
+X0278,low,0,0,0,No roster of three distinct study participants
+X0279,high,0,1,0,No roster of three distinct study participants
+X0280,high,0,1,0,No roster of three distinct study participants
+X0281,low,0,1,0,No roster of three distinct study participants
+X0282,low,0,0,0,No roster of three distinct study participants
+X0283,low,0,0,0,No roster of three distinct study participants
+X0284,low,0,0,0,No roster of three distinct study participants
+X0285,high,0,0,0,No roster of three distinct study participants
+X0286,high,0,0,0,No roster of three distinct study participants
+X0287,high,0,0,0,No roster of three distinct study participants
+X0288,low,0,1,0,No roster of three distinct study participants
+X0289,low,0,0,0,No roster of three distinct study participants
+X0290,high,0,1,0,No roster of three distinct study participants
+X0291,low,1,1,1,Role access missing for one or more participants
+X0292,low,0,1,0,No roster of three distinct study participants
+X0293,low,1,1,2,Role access missing for one or more participants
+X0294,low,0,1,3,No roster of three distinct study participants
+X0295,high,0,0,0,No roster of three distinct study participants
+X0296,low,1,1,2,Role access missing for one or more participants
+X0297,high,0,0,0,No roster of three distinct study participants
+X0298,high,0,1,0,No roster of three distinct study participants
+X0299,high,0,0,0,No roster of three distinct study participants
+X0300,high,0,0,0,No roster of three distinct study participants
+X0301,low,0,0,0,No roster of three distinct study participants
+X0302,low,0,0,0,No roster of three distinct study participants
+X0303,low,0,0,0,No roster of three distinct study participants
+X0304,high,1,1,1,Role access missing for one or more participants
+X0305,high,0,0,0,No roster of three distinct study participants
+X0306,low,0,1,0,No roster of three distinct study participants
+X0307,high,0,0,0,No roster of three distinct study participants
+X0308,high,0,1,0,No roster of three distinct study participants
+X0309,low,0,0,0,No roster of three distinct study participants
+X0310,low,0,1,0,No roster of three distinct study participants
+X0311,high,0,0,0,No roster of three distinct study participants
+X0312,low,0,0,0,No roster of three distinct study participants
+X0313,low,0,0,0,No roster of three distinct study participants
+X0314,low,0,1,0,No roster of three distinct study participants
+X0315,high,0,0,0,No roster of three distinct study participants
+X0316,low,0,1,0,No roster of three distinct study participants
+X0317,high,0,0,0,No roster of three distinct study participants
+X0318,high,1,1,1,Role access missing for one or more participants
+X0319,high,0,1,0,No roster of three distinct study participants
+X0320,high,1,0,1,No session end or interruption documented
+X0321,low,0,0,0,No roster of three distinct study participants
+X0322,low,0,0,0,No roster of three distinct study participants
+X0323,high,1,1,2,Role access missing for one or more participants
+X0324,high,0,1,0,No roster of three distinct study participants
+X0325,high,0,0,0,No roster of three distinct study participants
+X0326,low,0,1,0,No roster of three distinct study participants
+X0327,low,1,1,2,Role access missing for one or more participants
+X0328,high,1,1,2,Role access missing for one or more participants
+X0329,high,0,0,0,No roster of three distinct study participants
+X0330,low,0,0,0,No roster of three distinct study participants
+X0331,low,0,0,0,No roster of three distinct study participants
+X0332,low,0,0,0,No roster of three distinct study participants
+X0333,high,0,1,0,No roster of three distinct study participants
+X0334,high,0,1,0,No roster of three distinct study participants
+X0335,high,0,0,0,No roster of three distinct study participants
+X0336,low,0,0,0,No roster of three distinct study participants
+X0337,high,1,1,0,Role access missing for one or more participants
+X0338,high,0,1,0,No roster of three distinct study participants
+X0339,high,0,0,0,No roster of three distinct study participants
+X0340,high,0,0,0,No roster of three distinct study participants
+X0341,low,0,0,0,No roster of three distinct study participants
+X0342,low,0,1,0,No roster of three distinct study participants
+X0343,high,0,1,0,No roster of three distinct study participants
+X0344,high,0,1,0,No roster of three distinct study participants
+X0345,low,0,0,0,No roster of three distinct study participants
+X0346,high,0,1,0,No roster of three distinct study participants
+X0347,low,0,1,0,No roster of three distinct study participants
+X0348,low,0,1,0,No roster of three distinct study participants
+X0349,high,0,0,0,No roster of three distinct study participants
+X0350,high,0,1,0,No roster of three distinct study participants
+X0351,high,0,0,0,No roster of three distinct study participants
+X0352,high,1,1,0,Role access missing for one or more participants
+X0353,high,0,0,0,No roster of three distinct study participants
+X0354,high,0,0,0,No roster of three distinct study participants
+X0355,low,0,0,0,No roster of three distinct study participants
+X0356,low,0,0,0,No roster of three distinct study participants
+X0357,high,0,0,0,No roster of three distinct study participants
+X0358,low,1,1,0,Role access missing for one or more participants
+X0359,high,0,0,0,No roster of three distinct study participants
+X0360,high,0,0,0,No roster of three distinct study participants
+X0361,low,0,0,0,No roster of three distinct study participants
+X0362,high,0,1,0,No roster of three distinct study participants
+X0363,high,0,0,0,No roster of three distinct study participants
+X0364,low,0,0,0,No roster of three distinct study participants
+X0365,high,1,1,0,Role access missing for one or more participants
+X0366,low,0,0,0,No roster of three distinct study participants
+X0367,low,1,1,0,Role access missing for one or more participants
+X0368,high,0,1,0,No roster of three distinct study participants
+X0369,low,0,0,0,No roster of three distinct study participants
+X0370,low,0,0,0,No roster of three distinct study participants
+X0371,low,1,1,0,Role access missing for one or more participants
+X0372,high,0,0,0,No roster of three distinct study participants
+X0373,low,1,1,1,Role access missing for one or more participants
+X0374,low,0,1,0,No roster of three distinct study participants
+X0375,high,0,0,0,No roster of three distinct study participants
+X0376,low,0,0,0,No roster of three distinct study participants
+X0377,low,0,0,0,No roster of three distinct study participants
+X0378,low,0,1,0,No roster of three distinct study participants
+X0379,high,1,0,0,No session end or interruption documented
+X0380,low,1,1,2,Role access missing for one or more participants
+X0381,high,1,1,1,Role access missing for one or more participants
+X0382,high,0,0,0,No roster of three distinct study participants
+X0383,low,0,0,0,No roster of three distinct study participants
+X0384,high,0,0,0,No roster of three distinct study participants
+X0385,high,0,0,0,No roster of three distinct study participants
+X0386,low,0,1,0,No roster of three distinct study participants
+X0387,high,0,0,0,No roster of three distinct study participants
+X0388,low,0,0,0,No roster of three distinct study participants
+X0389,high,1,1,1,Role access missing for one or more participants
+X0390,low,1,1,2,Role access missing for one or more participants
+X0391,low,0,0,0,No roster of three distinct study participants
+X0392,low,1,1,2,Role access missing for one or more participants
+X0393,high,0,1,0,No roster of three distinct study participants
+X0394,low,1,0,0,No session end or interruption documented
+X0395,high,0,1,0,No roster of three distinct study participants
+X0396,high,0,0,0,No roster of three distinct study participants
+X0397,low,0,1,0,No roster of three distinct study participants
+X0398,high,0,0,0,No roster of three distinct study participants
+X0399,high,1,1,0,Role access missing for one or more participants
+X0400,low,0,1,0,No roster of three distinct study participants
+X0401,low,0,1,0,No roster of three distinct study participants
+X0402,low,0,0,0,No roster of three distinct study participants
+X0403,low,0,0,0,No roster of three distinct study participants
+X0404,high,0,1,0,No roster of three distinct study participants
+X0405,low,0,0,0,No roster of three distinct study participants
+X0406,high,0,1,0,No roster of three distinct study participants
+X0407,low,0,0,0,No roster of three distinct study participants
+X0408,low,0,1,0,No roster of three distinct study participants
+X0409,low,0,0,0,No roster of three distinct study participants
+X0410,high,0,0,0,No roster of three distinct study participants
+X0411,low,1,1,2,Role access missing for one or more participants
+X0412,low,1,1,0,Role access missing for one or more participants
+X0413,high,0,1,0,No roster of three distinct study participants
+X0414,low,0,1,0,No roster of three distinct study participants
+X0415,low,0,0,0,No roster of three distinct study participants
+X0416,low,0,0,0,No roster of three distinct study participants
+X0417,high,0,0,0,No roster of three distinct study participants
+X0418,high,0,1,0,No roster of three distinct study participants
+X0419,low,0,1,0,No roster of three distinct study participants
+X0420,low,1,0,0,No session end or interruption documented
+X0421,low,0,1,0,No roster of three distinct study participants
+X0422,high,1,1,2,Role access missing for one or more participants
+X0423,low,0,0,0,No roster of three distinct study participants
+X0424,low,1,1,0,Role access missing for one or more participants
+X0425,high,1,1,1,Role access missing for one or more participants
+X0426,low,0,0,0,No roster of three distinct study participants
+X0427,low,0,1,0,No roster of three distinct study participants
+X0428,low,0,0,0,No roster of three distinct study participants
+X0429,high,0,0,0,No roster of three distinct study participants
+X0430,high,1,1,0,Role access missing for one or more participants
+X0431,high,1,1,1,Role access missing for one or more participants
+X0432,low,0,0,0,No roster of three distinct study participants
+X0433,low,0,0,0,No roster of three distinct study participants
+X0434,low,0,0,0,No roster of three distinct study participants
+X0435,high,0,0,0,No roster of three distinct study participants
+X0436,high,1,1,2,Role access missing for one or more participants
+X0437,low,1,1,0,Role access missing for one or more participants
+X0438,low,1,0,0,No session end or interruption documented
+X0439,low,0,0,0,No roster of three distinct study participants
+X0440,high,0,0,0,No roster of three distinct study participants
+X0441,high,0,1,0,No roster of three distinct study participants
+X0442,high,0,1,0,No roster of three distinct study participants
+X0443,low,0,0,0,No roster of three distinct study participants
+X0444,high,0,0,0,No roster of three distinct study participants
+X0445,low,0,0,0,No roster of three distinct study participants
+X0446,high,0,1,0,No roster of three distinct study participants
+X0447,high,0,0,0,No roster of three distinct study participants
+X0448,high,0,0,0,No roster of three distinct study participants
+X0449,high,1,1,0,Role access missing for one or more participants
+X0450,low,0,0,0,No roster of three distinct study participants
+X0451,high,0,0,0,No roster of three distinct study participants
+X0452,high,1,1,0,Role access missing for one or more participants
+X0453,low,0,0,0,No roster of three distinct study participants
+X0454,low,0,0,0,No roster of three distinct study participants
+X0455,high,0,0,0,No roster of three distinct study participants
+X0456,low,0,1,0,No roster of three distinct study participants
+X0457,low,0,0,0,No roster of three distinct study participants
+X0458,high,0,0,0,No roster of three distinct study participants
+X0459,high,0,0,0,No roster of three distinct study participants
+X0460,low,0,0,0,No roster of three distinct study participants
+X0461,low,0,1,0,No roster of three distinct study participants
+X0462,low,0,0,0,No roster of three distinct study participants
+X0463,high,0,1,0,No roster of three distinct study participants
+X0464,low,0,0,0,No roster of three distinct study participants
+X0465,low,1,1,1,Role access missing for one or more participants
+X0466,high,0,0,0,No roster of three distinct study participants
+X0467,high,0,1,0,No roster of three distinct study participants
+X0468,high,1,1,0,Role access missing for one or more participants
+X0469,high,1,1,0,Role access missing for one or more participants
+X0470,high,0,0,0,No roster of three distinct study participants
+X0471,low,0,0,0,No roster of three distinct study participants
+X0472,low,0,1,0,No roster of three distinct study participants
+X0473,high,0,0,0,No roster of three distinct study participants
+X0474,low,0,0,0,No roster of three distinct study participants
+X0475,high,1,0,0,No session end or interruption documented
+X0476,low,0,0,0,No roster of three distinct study participants
+X0477,low,0,0,0,No roster of three distinct study participants
+X0478,high,1,1,0,Role access missing for one or more participants
+X0479,low,0,1,0,No roster of three distinct study participants
+X0480,low,0,0,0,No roster of three distinct study participants
+X0481,high,0,0,0,No roster of three distinct study participants
+X0482,high,0,0,0,No roster of three distinct study participants
+X0483,high,0,1,0,No roster of three distinct study participants
+X0484,low,1,0,0,No session end or interruption documented
+X0485,low,0,0,0,No roster of three distinct study participants
+X0486,low,0,0,0,No roster of three distinct study participants
+X0487,low,0,0,0,No roster of three distinct study participants
+X0488,low,0,1,0,No roster of three distinct study participants
+X0489,low,1,1,0,Role access missing for one or more participants
+X0490,low,0,1,0,No roster of three distinct study participants
+X0491,low,0,0,0,No roster of three distinct study participants
+X0492,low,0,0,0,No roster of three distinct study participants
+X0493,low,0,1,0,No roster of three distinct study participants
+X0494,low,0,1,0,No roster of three distinct study participants
+X0495,low,1,1,0,Role access missing for one or more participants
+X0496,low,0,0,0,No roster of three distinct study participants
+X0497,high,0,1,0,No roster of three distinct study participants
+X0498,high,0,0,0,No roster of three distinct study participants
+X0499,high,1,1,1,Role access missing for one or more participants
+X0500,high,1,1,2,Role access missing for one or more participants
+X0501,high,0,0,0,No roster of three distinct study participants
+X0502,high,0,1,0,No roster of three distinct study participants
+X0503,low,0,1,0,No roster of three distinct study participants
+X0504,high,0,0,0,No roster of three distinct study participants
+X0505,low,0,0,0,No roster of three distinct study participants
+X0506,high,1,1,1,Role access missing for one or more participants
+X0507,high,1,1,2,Role access missing for one or more participants
+X0508,low,0,0,0,No roster of three distinct study participants
+X0509,high,0,1,0,No roster of three distinct study participants
+X0510,low,0,1,0,No roster of three distinct study participants
+X0511,low,0,0,0,No roster of three distinct study participants
+X0512,low,0,1,0,No roster of three distinct study participants
+X0513,high,0,1,0,No roster of three distinct study participants
+X0514,low,0,1,0,No roster of three distinct study participants
+X0515,low,0,0,0,No roster of three distinct study participants
+X0516,low,0,0,0,No roster of three distinct study participants
+X0517,low,0,0,0,No roster of three distinct study participants
+X0518,high,0,0,0,No roster of three distinct study participants
+X0519,low,0,1,0,No roster of three distinct study participants
+X0520,high,0,0,0,No roster of three distinct study participants
+X0521,low,0,0,0,No roster of three distinct study participants
+X0522,low,0,0,0,No roster of three distinct study participants
+X0523,low,0,0,0,No roster of three distinct study participants
+X0524,low,0,1,0,No roster of three distinct study participants
+X0525,high,0,0,0,No roster of three distinct study participants
+X0526,high,0,1,0,No roster of three distinct study participants
+X0527,low,0,0,0,No roster of three distinct study participants
+X0528,low,0,1,0,No roster of three distinct study participants
+X0529,low,0,0,0,No roster of three distinct study participants
+X0530,high,0,1,0,No roster of three distinct study participants
+X0531,high,1,1,0,Role access missing for one or more participants
+X0532,high,0,0,0,No roster of three distinct study participants
+X0533,high,0,1,0,No roster of three distinct study participants
+X0534,high,0,1,0,No roster of three distinct study participants
+X0535,low,0,0,0,No roster of three distinct study participants
+X0536,high,0,1,0,No roster of three distinct study participants
+X0537,low,0,0,0,No roster of three distinct study participants
+X0538,high,1,1,0,Role access missing for one or more participants
+X0539,high,0,1,0,No roster of three distinct study participants
+X0540,low,1,1,0,Role access missing for one or more participants
+X0541,high,0,1,0,No roster of three distinct study participants
+X0542,high,0,1,0,No roster of three distinct study participants
+X0543,high,0,1,0,No roster of three distinct study participants
+X0544,low,0,0,0,No roster of three distinct study participants
+X0545,low,0,0,0,No roster of three distinct study participants
+X0546,high,0,0,0,No roster of three distinct study participants
+X0547,low,1,1,0,Role access missing for one or more participants
+X0548,high,1,1,2,Role access missing for one or more participants
+X0549,low,0,0,0,No roster of three distinct study participants
+X0550,low,1,1,0,Role access missing for one or more participants
+X0551,low,0,0,0,No roster of three distinct study participants
+X0552,high,0,0,0,No roster of three distinct study participants
+X0553,high,0,1,0,No roster of three distinct study participants
+X0554,low,0,1,0,No roster of three distinct study participants
+X0555,low,1,1,2,Role access missing for one or more participants
+X0556,high,0,0,0,No roster of three distinct study participants
+X0557,high,0,1,0,No roster of three distinct study participants
+X0558,high,0,0,0,No roster of three distinct study participants
+X0559,high,1,1,1,Role access missing for one or more participants
+X0560,low,0,0,0,No roster of three distinct study participants
+X0561,low,0,1,0,No roster of three distinct study participants
+X0562,high,1,1,0,Role access missing for one or more participants
+X0563,high,1,1,2,Role access missing for one or more participants
+X0564,high,0,0,0,No roster of three distinct study participants
+X0565,low,0,1,0,No roster of three distinct study participants
+X0566,low,0,1,0,No roster of three distinct study participants
+X0567,high,0,1,0,No roster of three distinct study participants
+X0568,high,0,0,0,No roster of three distinct study participants
+X0569,low,0,0,0,No roster of three distinct study participants
+X0570,high,0,1,0,No roster of three distinct study participants
+X0571,high,0,0,0,No roster of three distinct study participants
+X0572,high,0,1,0,No roster of three distinct study participants
+X0573,high,0,0,0,No roster of three distinct study participants
+X0574,high,0,1,0,No roster of three distinct study participants
+X0575,low,0,0,0,No roster of three distinct study participants
+X0576,low,0,1,0,No roster of three distinct study participants
+X0577,low,0,1,0,No roster of three distinct study participants
+X0578,low,1,1,2,Role access missing for one or more participants
+X0579,low,1,0,2,No session end or interruption documented
+X0580,high,1,0,2,No session end or interruption documented
+X0581,high,0,0,0,No roster of three distinct study participants
+X0582,low,1,1,2,Role access missing for one or more participants
+X0583,low,0,1,0,No roster of three distinct study participants
+X0584,high,0,1,0,No roster of three distinct study participants
+X0585,low,1,1,0,Role access missing for one or more participants
+X0586,high,0,0,0,No roster of three distinct study participants
+X0587,high,0,0,0,No roster of three distinct study participants
+X0588,high,0,1,0,No roster of three distinct study participants
+X0589,high,0,1,0,No roster of three distinct study participants
+X0590,high,0,0,0,No roster of three distinct study participants
+X0591,high,0,1,0,No roster of three distinct study participants
+X0592,high,0,1,0,No roster of three distinct study participants
+X0593,low,0,0,0,No roster of three distinct study participants
+X0594,high,0,0,0,No roster of three distinct study participants
+X0595,low,0,1,0,No roster of three distinct study participants
+X0596,high,0,0,0,No roster of three distinct study participants
+X0597,high,1,1,0,Role access missing for one or more participants
+X0598,low,0,1,0,No roster of three distinct study participants
+X0599,high,0,1,0,No roster of three distinct study participants
+X0600,high,0,0,0,No roster of three distinct study participants
+X0601,low,1,1,0,Role access missing for one or more participants
+X0602,high,0,1,0,No roster of three distinct study participants
+X0603,high,0,0,0,No roster of three distinct study participants
+X0604,high,0,0,0,No roster of three distinct study participants
+X0605,low,0,0,0,No roster of three distinct study participants
+X0606,low,0,1,0,No roster of three distinct study participants
+X0607,high,1,1,2,Role access missing for one or more participants
+X0608,high,0,1,0,No roster of three distinct study participants
+X0609,high,0,1,0,No roster of three distinct study participants
+X0610,low,1,1,0,Role access missing for one or more participants
+X0611,low,0,0,0,No roster of three distinct study participants
+X0612,low,0,0,0,No roster of three distinct study participants
+X0613,low,0,0,0,No roster of three distinct study participants
+X0614,low,1,1,0,Role access missing for one or more participants
+X0615,high,0,0,0,No roster of three distinct study participants
+X0616,high,0,0,0,No roster of three distinct study participants
+X0617,high,0,0,0,No roster of three distinct study participants
+X0618,low,0,0,0,No roster of three distinct study participants
+X0619,low,0,0,0,No roster of three distinct study participants
+X0620,low,0,1,0,No roster of three distinct study participants
+X0621,high,0,0,0,No roster of three distinct study participants
+X0622,low,0,1,0,No roster of three distinct study participants
+X0623,low,1,1,0,Role access missing for one or more participants
+X0624,low,0,1,0,No roster of three distinct study participants
+X0625,high,0,0,0,No roster of three distinct study participants
+X0626,low,1,1,1,Role access missing for one or more participants
+X0627,low,0,1,0,No roster of three distinct study participants
+X0628,high,0,0,0,No roster of three distinct study participants
+X0629,low,0,1,0,No roster of three distinct study participants
+X0630,high,0,0,0,No roster of three distinct study participants
+X0631,high,1,1,2,Role access missing for one or more participants
+X0632,high,1,1,2,Role access missing for one or more participants
+X0633,high,0,0,0,No roster of three distinct study participants
+X0634,low,0,0,0,No roster of three distinct study participants
+X0635,high,0,0,0,No roster of three distinct study participants
+X0636,high,0,0,0,No roster of three distinct study participants
+X0637,high,0,0,0,No roster of three distinct study participants
+X0638,low,1,1,2,Role access missing for one or more participants
+X0639,high,0,0,0,No roster of three distinct study participants
+X0640,high,0,1,0,No roster of three distinct study participants
+X0641,low,1,1,0,Role access missing for one or more participants
+X0642,high,0,1,0,No roster of three distinct study participants
+X0643,high,1,0,0,No session end or interruption documented
+X0644,low,0,1,0,No roster of three distinct study participants
+X0645,low,0,1,0,No roster of three distinct study participants
+X0646,high,0,0,0,No roster of three distinct study participants
+X0647,low,0,0,0,No roster of three distinct study participants
+X0648,low,0,1,0,No roster of three distinct study participants
+X0649,high,0,1,0,No roster of three distinct study participants
+X0650,low,0,0,0,No roster of three distinct study participants
+X0651,low,0,0,0,No roster of three distinct study participants
+X0652,high,1,1,0,Role access missing for one or more participants
+X0653,low,0,1,0,No roster of three distinct study participants
+X0654,high,0,0,0,No roster of three distinct study participants
+X0655,low,0,0,0,No roster of three distinct study participants
+X0656,low,1,1,2,Role access missing for one or more participants
+X0657,high,0,1,0,No roster of three distinct study participants
+X0658,high,0,1,0,No roster of three distinct study participants
+X0659,low,0,0,0,No roster of three distinct study participants
+X0660,high,0,1,0,No roster of three distinct study participants
+X0661,high,0,1,0,No roster of three distinct study participants
+X0662,low,0,1,0,No roster of three distinct study participants
+X0663,high,0,0,0,No roster of three distinct study participants
+X0664,low,0,1,0,No roster of three distinct study participants
+X0665,low,0,1,0,No roster of three distinct study participants
+X0666,low,0,0,0,No roster of three distinct study participants
+X0667,high,0,1,0,No roster of three distinct study participants
+X0668,high,0,1,0,No roster of three distinct study participants
+X0669,high,0,0,0,No roster of three distinct study participants
+X0670,high,0,1,0,No roster of three distinct study participants
+X0671,high,0,0,0,No roster of three distinct study participants
+X0672,low,1,1,2,Role access missing for one or more participants
+X0673,high,0,1,0,No roster of three distinct study participants
+X0674,high,0,1,0,No roster of three distinct study participants
+X0675,low,0,1,0,No roster of three distinct study participants
+X0676,low,0,0,0,No roster of three distinct study participants
+X0677,high,0,0,0,No roster of three distinct study participants
+X0678,low,0,0,0,No roster of three distinct study participants
+X0679,low,0,0,0,No roster of three distinct study participants
+X0680,low,1,1,2,Role access missing for one or more participants
+X0681,low,0,0,0,No roster of three distinct study participants
+X0682,low,0,0,0,No roster of three distinct study participants
+X0683,low,0,0,0,No roster of three distinct study participants
+X0684,high,0,1,0,No roster of three distinct study participants
+X0685,high,0,0,0,No roster of three distinct study participants
+X0686,low,0,0,0,No roster of three distinct study participants
+X0687,high,1,1,0,Role access missing for one or more participants
+X0688,low,0,1,0,No roster of three distinct study participants
+X0689,low,1,1,0,Role access missing for one or more participants
+X0690,low,0,1,0,No roster of three distinct study participants
+X0691,high,0,0,0,No roster of three distinct study participants
+X0692,high,1,1,2,Role access missing for one or more participants
+X0693,low,0,0,0,No roster of three distinct study participants
+X0694,low,0,1,0,No roster of three distinct study participants
+X0695,low,0,0,0,No roster of three distinct study participants
+X0696,high,1,1,0,Role access missing for one or more participants
+X0697,low,0,0,0,No roster of three distinct study participants
+X0698,low,0,1,0,No roster of three distinct study participants
+X0699,low,0,0,0,No roster of three distinct study participants
+X0700,low,0,0,0,No roster of three distinct study participants
+X0701,low,0,1,0,No roster of three distinct study participants
+X0702,high,1,1,0,Role access missing for one or more participants
+X0703,low,1,1,1,Role access missing for one or more participants
+X0704,low,0,1,0,No roster of three distinct study participants
+X0705,low,0,1,0,No roster of three distinct study participants
+X0706,low,0,0,0,No roster of three distinct study participants
+X0707,high,0,1,0,No roster of three distinct study participants
+X0708,high,0,1,0,No roster of three distinct study participants
+X0709,low,0,1,0,No roster of three distinct study participants
+X0710,high,1,1,2,Role access missing for one or more participants
+X0711,high,0,0,0,No roster of three distinct study participants
+X0712,low,0,1,0,No roster of three distinct study participants
+X0713,high,0,0,0,No roster of three distinct study participants
+X0714,low,0,0,0,No roster of three distinct study participants
+X0715,low,0,0,0,No roster of three distinct study participants
+X0716,low,0,0,0,No roster of three distinct study participants
+X0717,high,1,1,1,Role access missing for one or more participants
+X0718,low,0,0,0,No roster of three distinct study participants
+X0719,low,0,0,0,No roster of three distinct study participants
+X0720,low,0,1,0,No roster of three distinct study participants
+X0721,low,0,0,0,No roster of three distinct study participants
+X0722,low,0,1,0,No roster of three distinct study participants
+X0723,low,0,0,0,No roster of three distinct study participants
+X0724,high,1,1,1,Role access missing for one or more participants
+X0725,low,1,1,2,Role access missing for one or more participants
+X0726,low,0,0,0,No roster of three distinct study participants
+X0727,low,0,0,0,No roster of three distinct study participants
+X0728,low,0,1,0,No roster of three distinct study participants
+X0729,high,0,0,0,No roster of three distinct study participants
+X0730,high,0,1,0,No roster of three distinct study participants
+X0731,low,0,0,0,No roster of three distinct study participants
+X0732,high,0,1,0,No roster of three distinct study participants
+X0733,high,1,1,0,Role access missing for one or more participants
+X0734,high,1,1,0,Role access missing for one or more participants
+X0735,low,0,1,0,No roster of three distinct study participants
+X0736,low,0,0,0,No roster of three distinct study participants
+X0737,low,0,1,0,No roster of three distinct study participants
+X0738,low,0,0,0,No roster of three distinct study participants
+X0739,high,0,1,0,No roster of three distinct study participants
+X0740,low,0,1,0,No roster of three distinct study participants
+X0741,low,0,1,0,No roster of three distinct study participants
+X0742,high,0,1,0,No roster of three distinct study participants
+X0743,high,0,1,0,No roster of three distinct study participants
+X0744,low,0,0,0,No roster of three distinct study participants
+X0745,low,0,1,0,No roster of three distinct study participants
+X0746,low,0,0,0,No roster of three distinct study participants
+X0747,low,0,0,0,No roster of three distinct study participants
+X0748,low,0,0,0,No roster of three distinct study participants
+X0749,low,0,1,0,No roster of three distinct study participants
+X0750,low,0,0,0,No roster of three distinct study participants
+X0751,low,0,1,0,No roster of three distinct study participants
+X0752,high,0,0,0,No roster of three distinct study participants
+X0753,high,0,0,0,No roster of three distinct study participants
+X0754,high,1,1,0,Role access missing for one or more participants
+X0755,high,0,1,0,No roster of three distinct study participants
+X0756,low,0,1,0,No roster of three distinct study participants
+X0757,low,0,1,0,No roster of three distinct study participants
+X0758,low,1,1,0,Role access missing for one or more participants
+X0759,low,0,0,0,No roster of three distinct study participants
+X0760,high,0,1,0,No roster of three distinct study participants
+X0761,high,0,1,0,No roster of three distinct study participants
+X0762,low,0,1,3,No roster of three distinct study participants
+X0763,low,0,0,0,No roster of three distinct study participants
+X0764,high,0,0,0,No roster of three distinct study participants
+X0765,low,0,1,0,No roster of three distinct study participants
+X0766,low,0,0,0,No roster of three distinct study participants
+X0767,high,0,0,0,No roster of three distinct study participants
+X0768,low,0,0,0,No roster of three distinct study participants
+X0769,high,1,0,0,No session end or interruption documented
+X0770,low,0,1,0,No roster of three distinct study participants
+X0771,low,0,0,0,No roster of three distinct study participants
+X0772,low,0,0,0,No roster of three distinct study participants
+X0773,high,1,1,0,Role access missing for one or more participants
+X0774,high,0,0,0,No roster of three distinct study participants
+X0775,low,0,0,0,No roster of three distinct study participants
+X0776,low,1,1,3,Prior participation
+X0777,low,0,1,0,No roster of three distinct study participants
+X0778,high,0,0,0,No roster of three distinct study participants
+X0779,low,0,1,0,No roster of three distinct study participants
+X0780,low,0,0,0,No roster of three distinct study participants
+X0781,high,1,1,2,Role access missing for one or more participants
+X0782,low,0,0,0,No roster of three distinct study participants
+X0783,low,0,0,0,No roster of three distinct study participants
+X0784,low,0,1,0,No roster of three distinct study participants
+X0785,high,0,0,0,No roster of three distinct study participants
+X0786,low,1,1,0,Role access missing for one or more participants
+X0787,high,0,0,0,No roster of three distinct study participants
+X0788,low,0,0,0,No roster of three distinct study participants
+X0789,high,0,0,0,No roster of three distinct study participants
+X0790,low,0,1,0,No roster of three distinct study participants
+X0791,low,0,0,0,No roster of three distinct study participants
+X0792,low,0,1,0,No roster of three distinct study participants
+X0793,low,0,0,0,No roster of three distinct study participants
+X0794,low,0,1,0,No roster of three distinct study participants
+X0795,low,1,1,0,Role access missing for one or more participants
+X0796,high,0,1,0,No roster of three distinct study participants
+X0797,high,0,1,0,No roster of three distinct study participants
+X0798,high,0,0,0,No roster of three distinct study participants
+X0799,high,0,0,0,No roster of three distinct study participants
+X0800,low,0,1,0,No roster of three distinct study participants
+X0801,low,0,1,0,No roster of three distinct study participants
+X0802,low,0,0,0,No roster of three distinct study participants
+X0803,high,1,1,1,Role access missing for one or more participants
+X0804,low,0,0,0,No roster of three distinct study participants
+X0805,high,0,0,0,No roster of three distinct study participants
+X0806,high,0,0,0,No roster of three distinct study participants
+X0807,low,0,0,0,No roster of three distinct study participants
+X0808,low,0,1,0,No roster of three distinct study participants
+X0809,low,0,0,0,No roster of three distinct study participants
+X0810,low,0,1,0,No roster of three distinct study participants
+X0811,low,1,1,1,Role access missing for one or more participants
+X0812,high,0,0,0,No roster of three distinct study participants
+X0813,low,0,0,0,No roster of three distinct study participants
+X0814,low,0,0,0,No roster of three distinct study participants
+X0815,high,0,1,0,No roster of three distinct study participants
+X0816,low,0,0,0,No roster of three distinct study participants
+X0817,high,0,1,0,No roster of three distinct study participants
+X0818,high,0,1,0,No roster of three distinct study participants
+X0819,low,0,1,0,No roster of three distinct study participants
+X0820,low,0,0,0,No roster of three distinct study participants
+X0821,high,0,0,0,No roster of three distinct study participants
+X0822,low,1,0,0,No session end or interruption documented
+X0823,low,1,0,0,No session end or interruption documented
+X0824,low,0,0,0,No roster of three distinct study participants
+X0825,high,0,1,0,No roster of three distinct study participants
+X0826,low,0,0,0,No roster of three distinct study participants
+X0827,low,0,1,0,No roster of three distinct study participants
+X0828,high,1,1,1,Role access missing for one or more participants
+X0829,high,0,0,0,No roster of three distinct study participants
+X0830,low,0,0,0,No roster of three distinct study participants
+X0831,low,1,1,1,Role access missing for one or more participants
+X0832,low,0,0,0,No roster of three distinct study participants
+X0833,low,0,1,0,No roster of three distinct study participants
+X0834,low,1,1,0,Role access missing for one or more participants
+X0835,high,0,0,0,No roster of three distinct study participants
+X0836,low,0,0,0,No roster of three distinct study participants
+X0837,high,0,0,0,No roster of three distinct study participants
+X0838,high,0,1,0,No roster of three distinct study participants
+X0839,low,0,1,0,No roster of three distinct study participants
+X0840,low,0,0,0,No roster of three distinct study participants
+X0841,low,0,1,0,No roster of three distinct study participants
+X0842,high,0,0,0,No roster of three distinct study participants
+X0843,high,1,1,0,Role access missing for one or more participants
+X0844,high,0,0,0,No roster of three distinct study participants
+X0845,high,0,0,0,No roster of three distinct study participants
+X0846,high,1,1,0,Role access missing for one or more participants
+X0847,high,1,1,1,Role access missing for one or more participants
+X0848,high,1,0,0,No session end or interruption documented
+X0849,low,0,1,0,No roster of three distinct study participants
+X0850,high,1,1,1,Role access missing for one or more participants
+X0851,high,0,1,0,No roster of three distinct study participants
+X0852,high,1,1,0,Role access missing for one or more participants
+X0853,low,0,0,0,No roster of three distinct study participants
+X0854,low,0,0,0,No roster of three distinct study participants
+X0855,low,0,1,0,No roster of three distinct study participants
+X0856,low,0,0,0,No roster of three distinct study participants
+X0857,high,0,0,0,No roster of three distinct study participants
+X0858,high,0,0,0,No roster of three distinct study participants
+X0859,low,0,1,0,No roster of three distinct study participants
+X0860,low,0,0,0,No roster of three distinct study participants
+X0861,high,1,1,0,Role access missing for one or more participants
+X0862,low,1,1,2,Role access missing for one or more participants
+X0863,high,0,0,0,No roster of three distinct study participants
+X0864,low,0,0,0,No roster of three distinct study participants
+X0865,low,0,0,0,No roster of three distinct study participants
+X0866,high,0,0,0,No roster of three distinct study participants
+X0867,low,0,0,0,No roster of three distinct study participants
+X0868,low,0,0,0,No roster of three distinct study participants
+X0869,high,1,1,0,Role access missing for one or more participants
+X0870,high,0,1,0,No roster of three distinct study participants
+X0871,low,0,0,0,No roster of three distinct study participants
+X0872,low,0,1,0,No roster of three distinct study participants
+X0873,low,1,1,0,Role access missing for one or more participants
+X0874,high,0,0,0,No roster of three distinct study participants
+X0875,high,1,1,1,Role access missing for one or more participants
+X0876,high,1,1,2,Role access missing for one or more participants
+X0877,high,1,1,2,Role access missing for one or more participants
+X0878,low,0,1,0,No roster of three distinct study participants
+X0879,high,0,0,0,No roster of three distinct study participants
+X0880,high,1,1,2,Role access missing for one or more participants
+X0881,low,0,0,0,No roster of three distinct study participants
+X0882,low,0,1,0,No roster of three distinct study participants
+X0883,high,0,1,0,No roster of three distinct study participants
+X0884,high,0,0,0,No roster of three distinct study participants
+X0885,low,1,1,0,Role access missing for one or more participants
+X0886,low,1,1,1,Role access missing for one or more participants
+X0887,high,0,0,0,No roster of three distinct study participants
+X0888,low,0,1,0,No roster of three distinct study participants
+X0889,low,0,1,0,No roster of three distinct study participants
+X0890,low,0,1,0,No roster of three distinct study participants
+X0891,high,1,1,0,Role access missing for one or more participants
+X0892,high,0,0,0,No roster of three distinct study participants
+X0893,high,0,0,0,No roster of three distinct study participants
+X0894,high,1,1,2,Role access missing for one or more participants
+X0895,high,0,1,0,No roster of three distinct study participants
+X0896,high,0,0,0,No roster of three distinct study participants
+X0897,low,0,0,0,No roster of three distinct study participants
+X0898,high,1,1,3,Prior participation
+X0899,low,0,1,0,No roster of three distinct study participants
+X0900,high,0,0,0,No roster of three distinct study participants
+X0901,high,0,0,0,No roster of three distinct study participants
+X0902,low,0,1,0,No roster of three distinct study participants
+X0903,low,0,0,0,No roster of three distinct study participants
+X0904,low,0,1,0,No roster of three distinct study participants
+X0905,low,0,1,0,No roster of three distinct study participants
+X0906,low,0,1,0,No roster of three distinct study participants
+X0907,high,0,0,0,No roster of three distinct study participants
+X0908,high,0,0,0,No roster of three distinct study participants
+X0909,low,0,1,0,No roster of three distinct study participants
+X0910,high,1,1,1,Role access missing for one or more participants
+X0911,low,0,0,0,No roster of three distinct study participants
+X0912,high,0,0,0,No roster of three distinct study participants
+X0913,low,0,1,0,No roster of three distinct study participants
+X0914,low,1,1,0,Role access missing for one or more participants
+X0915,high,0,0,0,No roster of three distinct study participants
+X0916,low,0,1,3,No roster of three distinct study participants
+X0917,low,1,1,1,Role access missing for one or more participants
+X0918,low,0,1,0,No roster of three distinct study participants
+X0919,low,0,0,0,No roster of three distinct study participants
+X0920,low,0,0,0,No roster of three distinct study participants
+X0921,low,0,0,0,No roster of three distinct study participants
+X0922,low,1,1,1,Role access missing for one or more participants
+X0923,low,0,0,0,No roster of three distinct study participants
+X0924,low,1,0,2,No session end or interruption documented
+X0925,high,0,0,0,No roster of three distinct study participants
+X0926,low,0,1,0,No roster of three distinct study participants
+X0927,high,0,1,0,No roster of three distinct study participants
+X0928,high,0,0,0,No roster of three distinct study participants
+X0929,low,0,1,0,No roster of three distinct study participants
+X0930,low,0,1,0,No roster of three distinct study participants
+X0931,low,0,0,0,No roster of three distinct study participants
+X0932,low,0,1,0,No roster of three distinct study participants
+X0933,low,0,1,0,No roster of three distinct study participants
+X0934,low,1,1,1,Role access missing for one or more participants
+X0935,high,0,0,0,No roster of three distinct study participants
+X0936,high,1,1,0,Role access missing for one or more participants
+X0937,high,0,1,0,No roster of three distinct study participants
+X0938,high,0,0,0,No roster of three distinct study participants
+X0939,high,0,0,0,No roster of three distinct study participants
+X0940,low,0,1,0,No roster of three distinct study participants
+X0941,high,1,1,0,Role access missing for one or more participants
+X0942,high,0,0,0,No roster of three distinct study participants
+X0943,high,0,1,0,No roster of three distinct study participants
+X0944,high,0,0,0,No roster of three distinct study participants
+X0945,low,1,1,1,Role access missing for one or more participants
+X0946,low,0,0,0,No roster of three distinct study participants
+X0947,low,0,0,0,No roster of three distinct study participants
+X0948,low,0,1,0,No roster of three distinct study participants
+X0949,high,0,1,0,No roster of three distinct study participants
+X0950,high,0,0,0,No roster of three distinct study participants
+X0951,high,0,1,0,No roster of three distinct study participants
+X0952,high,0,1,0,No roster of three distinct study participants
+X0953,high,0,1,0,No roster of three distinct study participants
+X0954,high,0,1,0,No roster of three distinct study participants
+X0955,high,0,1,0,No roster of three distinct study participants
+X0956,high,1,1,0,Role access missing for one or more participants
+X0957,low,0,1,0,No roster of three distinct study participants
+X0958,low,0,1,0,No roster of three distinct study participants
+X0959,high,0,1,0,No roster of three distinct study participants
+X0960,high,0,0,0,No roster of three distinct study participants
+X0961,high,0,0,0,No roster of three distinct study participants
+X0962,high,0,0,0,No roster of three distinct study participants
+X0963,high,0,0,0,No roster of three distinct study participants
+X0964,low,1,1,0,Role access missing for one or more participants
+X0965,low,0,0,0,No roster of three distinct study participants
+X0966,high,0,1,0,No roster of three distinct study participants
+X0967,high,0,0,0,No roster of three distinct study participants
+X0968,low,0,1,0,No roster of three distinct study participants
+X0969,high,0,0,0,No roster of three distinct study participants
+X0970,low,0,0,0,No roster of three distinct study participants
+X0971,low,0,0,0,No roster of three distinct study participants
+X0972,low,1,1,0,Role access missing for one or more participants
+X0973,low,1,0,0,No session end or interruption documented
+X0974,high,0,1,0,No roster of three distinct study participants
+X0975,low,1,1,2,Role access missing for one or more participants
+X0976,high,1,1,2,Role access missing for one or more participants
+X0977,low,0,1,0,No roster of three distinct study participants
+X0978,low,0,1,0,No roster of three distinct study participants
+X0979,low,0,0,0,No roster of three distinct study participants
+X0980,low,0,0,0,No roster of three distinct study participants
+X0981,low,0,0,0,No roster of three distinct study participants
+X0982,high,0,1,0,No roster of three distinct study participants
+X0983,low,0,0,0,No roster of three distinct study participants
+X0984,low,0,1,0,No roster of three distinct study participants
+X0985,low,0,1,0,No roster of three distinct study participants
+X0986,high,0,1,0,No roster of three distinct study participants
+X0987,high,0,0,0,No roster of three distinct study participants
+X0988,high,0,1,0,No roster of three distinct study participants
+X0989,high,1,1,3,Include
+X0990,low,0,0,0,No roster of three distinct study participants
+X0991,low,0,0,0,No roster of three distinct study participants
+X0992,high,0,1,0,No roster of three distinct study participants
+X0993,high,0,1,0,No roster of three distinct study participants
+X0994,low,0,0,0,No roster of three distinct study participants
+X0995,high,0,1,0,No roster of three distinct study participants
+X0996,low,0,1,0,No roster of three distinct study participants
+X0997,low,0,0,0,No roster of three distinct study participants
+X0998,low,0,0,0,No roster of three distinct study participants
+X0999,high,0,0,0,No roster of three distinct study participants
+X1000,high,0,0,0,No roster of three distinct study participants
+X1001,high,0,1,0,No roster of three distinct study participants
+X1002,high,0,0,0,No roster of three distinct study participants
+X1003,high,0,1,0,No roster of three distinct study participants
+X1004,low,0,0,0,No roster of three distinct study participants
+X1005,low,0,0,0,No roster of three distinct study participants
+X1006,low,0,0,0,No roster of three distinct study participants
+X1007,high,0,0,0,No roster of three distinct study participants
+X1008,low,0,0,0,No roster of three distinct study participants
+X1009,low,0,0,0,No roster of three distinct study participants
+X1010,high,0,1,0,No roster of three distinct study participants
+X1011,low,0,0,0,No roster of three distinct study participants
+X1012,low,0,0,0,No roster of three distinct study participants
+X1013,high,0,1,3,No roster of three distinct study participants
+X1014,low,0,0,0,No roster of three distinct study participants
+X1015,low,0,1,0,No roster of three distinct study participants
+X1016,high,0,0,0,No roster of three distinct study participants
+X1017,low,0,1,0,No roster of three distinct study participants
+X1018,high,0,1,0,No roster of three distinct study participants
+X1019,high,0,0,0,No roster of three distinct study participants
+X1020,high,0,1,0,No roster of three distinct study participants
+X1021,high,0,0,0,No roster of three distinct study participants
+X1022,low,0,0,0,No roster of three distinct study participants
+X1023,low,1,1,2,Role access missing for one or more participants
+X1024,low,0,0,0,No roster of three distinct study participants
+X1025,low,0,1,0,No roster of three distinct study participants
+X1026,low,0,0,0,No roster of three distinct study participants
+X1027,low,0,0,0,No roster of three distinct study participants
+X1028,high,0,0,0,No roster of three distinct study participants
+X1029,low,0,1,1,No roster of three distinct study participants
+X1030,low,0,0,0,No roster of three distinct study participants
+X1031,low,0,0,0,No roster of three distinct study participants
+X1032,high,0,1,0,No roster of three distinct study participants
+X1033,high,0,1,0,No roster of three distinct study participants
+X1034,low,1,1,2,Role access missing for one or more participants
+X1035,high,1,0,0,No session end or interruption documented
+X1036,low,1,1,0,Role access missing for one or more participants
+X1037,low,0,0,0,No roster of three distinct study participants
+X1038,low,0,0,0,No roster of three distinct study participants
+X1039,low,0,1,0,No roster of three distinct study participants
+X1040,low,1,1,0,Role access missing for one or more participants
+X1041,high,0,0,0,No roster of three distinct study participants
+X1042,low,0,1,0,No roster of three distinct study participants
+X1043,high,0,0,0,No roster of three distinct study participants
+X1044,low,1,1,2,Role access missing for one or more participants
+X1045,high,0,1,0,No roster of three distinct study participants
+X1046,low,0,1,0,No roster of three distinct study participants
+X1047,low,0,1,0,No roster of three distinct study participants
+X1048,high,0,1,0,No roster of three distinct study participants
+X1049,low,0,0,0,No roster of three distinct study participants
+X1050,high,1,1,0,Role access missing for one or more participants
+X1051,high,0,0,0,No roster of three distinct study participants
+X1052,high,0,0,0,No roster of three distinct study participants
+X1053,high,1,1,1,Role access missing for one or more participants
+X1054,low,0,0,0,No roster of three distinct study participants
+X1055,high,0,0,0,No roster of three distinct study participants
+X1056,high,0,1,0,No roster of three distinct study participants
+X1057,high,0,0,0,No roster of three distinct study participants
+X1058,low,0,1,0,No roster of three distinct study participants
+X1059,high,0,1,3,No roster of three distinct study participants
+X1060,high,0,0,0,No roster of three distinct study participants
+X1061,high,0,0,0,No roster of three distinct study participants
+X1062,low,0,1,3,No roster of three distinct study participants
+X1063,low,0,0,0,No roster of three distinct study participants
+X1064,low,0,0,0,No roster of three distinct study participants
+X1065,low,0,1,0,No roster of three distinct study participants
+X1066,low,0,0,0,No roster of three distinct study participants
+X1067,high,0,1,0,No roster of three distinct study participants
+X1068,high,0,0,0,No roster of three distinct study participants
+X1069,high,0,0,0,No roster of three distinct study participants
+X1070,high,0,0,0,No roster of three distinct study participants
+X1071,high,0,1,0,No roster of three distinct study participants
+X1072,low,1,1,1,Role access missing for one or more participants
+X1073,high,0,0,0,No roster of three distinct study participants
+X1074,high,0,1,0,No roster of three distinct study participants
+X1075,high,0,1,0,No roster of three distinct study participants
+X1076,high,0,0,0,No roster of three distinct study participants
+X1077,low,1,1,0,Role access missing for one or more participants
+X1078,high,1,1,0,Role access missing for one or more participants
+X1079,high,0,0,0,No roster of three distinct study participants
+X1080,high,0,0,0,No roster of three distinct study participants
+X1081,high,0,0,0,No roster of three distinct study participants
+X1082,high,0,0,0,No roster of three distinct study participants
+X1083,low,1,1,2,Role access missing for one or more participants
+X1084,low,0,0,0,No roster of three distinct study participants
+X1085,low,0,0,0,No roster of three distinct study participants
+X1086,high,0,0,0,No roster of three distinct study participants
+X1087,high,0,0,0,No roster of three distinct study participants
+X1088,high,0,0,0,No roster of three distinct study participants
+X1089,high,0,1,0,No roster of three distinct study participants
+X1090,low,0,1,0,No roster of three distinct study participants
+X1091,high,0,1,0,No roster of three distinct study participants
+X1092,low,0,0,0,No roster of three distinct study participants
+X1093,low,0,0,0,No roster of three distinct study participants
+X1094,high,0,0,0,No roster of three distinct study participants
+X1095,high,0,1,0,No roster of three distinct study participants
+X1096,high,0,1,0,No roster of three distinct study participants
+X1097,low,0,1,0,No roster of three distinct study participants
+X1098,low,0,0,0,No roster of three distinct study participants
+X1099,low,0,0,0,No roster of three distinct study participants
+X1100,low,0,0,0,No roster of three distinct study participants
+X1101,low,0,0,0,No roster of three distinct study participants
+X1102,low,1,1,2,Role access missing for one or more participants
+X1103,high,1,1,0,Role access missing for one or more participants
+X1104,high,0,0,0,No roster of three distinct study participants
+X1105,low,0,1,0,No roster of three distinct study participants
+X1106,low,1,1,0,Role access missing for one or more participants
+X1107,low,0,1,0,No roster of three distinct study participants
+X1108,low,0,0,0,No roster of three distinct study participants
+X1109,low,0,0,0,No roster of three distinct study participants
+X1110,high,0,1,0,No roster of three distinct study participants
+X1111,high,0,1,0,No roster of three distinct study participants
+X1112,low,0,1,0,No roster of three distinct study participants
+X1113,low,0,1,0,No roster of three distinct study participants
+X1114,low,0,0,0,No roster of three distinct study participants
+X1115,low,0,1,0,No roster of three distinct study participants
+X1116,low,0,0,0,No roster of three distinct study participants
+X1117,low,0,0,0,No roster of three distinct study participants
+X1118,low,0,1,3,No roster of three distinct study participants
+X1119,low,0,0,0,No roster of three distinct study participants
+X1120,high,0,0,0,No roster of three distinct study participants
+X1121,low,0,0,0,No roster of three distinct study participants
+X1122,low,1,0,0,No session end or interruption documented
+X1123,high,0,0,0,No roster of three distinct study participants
+X1124,high,0,0,0,No roster of three distinct study participants
+X1125,high,0,1,0,No roster of three distinct study participants
+X1126,high,0,0,0,No roster of three distinct study participants
+X1127,low,0,1,0,No roster of three distinct study participants
+X1128,low,0,0,0,No roster of three distinct study participants
+X1129,high,0,0,0,No roster of three distinct study participants
+X1130,high,1,1,0,Role access missing for one or more participants
+X1131,high,1,1,1,Role access missing for one or more participants
+X1132,low,0,0,0,No roster of three distinct study participants
+X1133,high,1,1,1,Role access missing for one or more participants
+X1134,high,0,0,0,No roster of three distinct study participants
+X1135,high,0,1,3,No roster of three distinct study participants
+X1136,low,0,1,0,No roster of three distinct study participants
+X1137,high,1,1,2,Role access missing for one or more participants
+X1138,high,0,0,0,No roster of three distinct study participants
+X1139,high,0,1,0,No roster of three distinct study participants
+X1140,high,0,1,0,No roster of three distinct study participants
+X1141,low,1,1,1,Role access missing for one or more participants
+X1142,high,0,1,0,No roster of three distinct study participants
+X1143,low,0,0,0,No roster of three distinct study participants
+X1144,high,0,1,0,No roster of three distinct study participants
+X1145,low,0,1,0,No roster of three distinct study participants
+X1146,low,0,1,0,No roster of three distinct study participants
+X1147,high,0,1,0,No roster of three distinct study participants
+X1148,low,0,1,0,No roster of three distinct study participants
+X1149,high,0,0,0,No roster of three distinct study participants
+X1150,low,0,0,0,No roster of three distinct study participants
+X1151,low,1,1,1,Role access missing for one or more participants
+X1152,low,1,1,0,Role access missing for one or more participants
+X1153,high,1,1,0,Role access missing for one or more participants
+X1154,low,0,1,0,No roster of three distinct study participants
+X1155,high,0,1,0,No roster of three distinct study participants
+X1156,high,0,0,0,No roster of three distinct study participants
+X1157,low,0,1,0,No roster of three distinct study participants
+X1158,low,0,0,0,No roster of three distinct study participants
+X1159,high,0,1,0,No roster of three distinct study participants
+X1160,high,0,0,0,No roster of three distinct study participants
+X1161,low,0,0,0,No roster of three distinct study participants
+X1162,high,0,1,0,No roster of three distinct study participants
+X1163,high,0,1,0,No roster of three distinct study participants
+X1164,high,0,0,0,No roster of three distinct study participants
+X1165,high,1,1,2,Role access missing for one or more participants
+X1166,low,0,0,0,No roster of three distinct study participants
+X1167,low,0,1,0,No roster of three distinct study participants
+X1168,low,0,1,0,No roster of three distinct study participants
+X1169,high,0,0,0,No roster of three distinct study participants
+X1170,low,0,0,0,No roster of three distinct study participants
+X1171,high,0,0,0,No roster of three distinct study participants
+X1172,high,1,1,3,Include
+X1173,high,0,1,0,No roster of three distinct study participants
+X1174,high,1,1,0,Role access missing for one or more participants
+X1175,high,1,1,0,Role access missing for one or more participants
+X1176,high,1,1,2,Role access missing for one or more participants
+X1177,low,0,1,0,No roster of three distinct study participants
+X1178,low,0,0,0,No roster of three distinct study participants
+X1179,high,0,0,0,No roster of three distinct study participants
+X1180,high,0,0,0,No roster of three distinct study participants
+X1181,low,0,1,0,No roster of three distinct study participants
+X1182,high,0,1,0,No roster of three distinct study participants
+X1183,low,0,0,0,No roster of three distinct study participants
+X1184,high,1,1,0,Role access missing for one or more participants
+X1185,high,0,1,0,No roster of three distinct study participants
+X1186,low,0,1,0,No roster of three distinct study participants
+X1187,high,1,1,0,Role access missing for one or more participants
+X1188,high,0,1,0,No roster of three distinct study participants
+X1189,low,0,0,0,No roster of three distinct study participants
+X1190,low,0,0,0,No roster of three distinct study participants
+X1191,low,1,1,0,Role access missing for one or more participants
+X1192,high,1,1,0,Role access missing for one or more participants
+X1193,high,1,1,0,Role access missing for one or more participants
+X1194,high,0,0,0,No roster of three distinct study participants
+X1195,low,0,1,0,No roster of three distinct study participants
+X1196,high,0,1,0,No roster of three distinct study participants
+X1197,low,1,1,0,Role access missing for one or more participants
+X1198,low,1,1,2,Role access missing for one or more participants
+X1199,high,0,0,0,No roster of three distinct study participants
+X1200,low,0,1,0,No roster of three distinct study participants
+X1201,high,0,0,0,No roster of three distinct study participants
+X1202,high,0,1,0,No roster of three distinct study participants
+X1203,high,0,0,0,No roster of three distinct study participants
+X1204,high,0,1,0,No roster of three distinct study participants
+X1205,low,0,0,0,No roster of three distinct study participants
+X1206,low,0,0,0,No roster of three distinct study participants
+X1207,low,1,1,0,Role access missing for one or more participants
+X1208,low,0,0,0,No roster of three distinct study participants
+X1209,high,1,1,0,Role access missing for one or more participants
+X1210,low,1,1,0,Role access missing for one or more participants
+X1211,low,0,0,0,No roster of three distinct study participants
+X1212,high,0,0,0,No roster of three distinct study participants
+X1213,high,0,0,0,No roster of three distinct study participants
+X1214,low,0,0,0,No roster of three distinct study participants
+X1215,low,0,0,0,No roster of three distinct study participants
+X1216,high,0,0,0,No roster of three distinct study participants
+X1217,high,0,1,0,No roster of three distinct study participants
+X1218,low,0,1,0,No roster of three distinct study participants
+X1219,high,0,1,0,No roster of three distinct study participants
+X1220,low,0,0,0,No roster of three distinct study participants
+X1221,low,0,1,0,No roster of three distinct study participants
+X1222,low,1,1,0,Role access missing for one or more participants
+X1223,low,0,0,0,No roster of three distinct study participants

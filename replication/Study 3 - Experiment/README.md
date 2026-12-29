@@ -1,15 +1,49 @@
-# Study 3 replication · Experiment
+# Study 3 · Search complexity and agreement
 
-[Browser preview](03_experiment_preview.html) · [Notebook](03_experiment_replication.ipynb) · [Methods and formulas](METHODS.md)
+[Open the notebook](03_experiment_replication.ipynb) · [Read the HTML preview](03_experiment_preview.html) · [Read the commented Python script](scripts/replicate.py) · [Open the results table](outputs/results_table.csv)
 
-Selects the two negotiation structures, prepares the group data, and compares agreement and bargaining zone discovery.
+We compare two negotiations with the same bargaining zone size and different search complexity. A group reached agreement if all three participants accepted the same terms proposed during the negotiation and those terms gave everyone more than zero points.
 
-To check who had already taken part, open the [earlier participation CSV](data/prior_exposure.csv). The [data guide](data/README.md#how-to-check-earlier-participation) explains how to reproduce these exclusions without Python.
+**Main result.** Of the 179 eligible groups assigned to low complexity, 60 reached agreement (33.5%). Of the 175 assigned to high complexity, 41 reached agreement (23.4%). The difference was 10.09 percentage points (95% CI 0.68 to 19.25, two-sided *p* = .0355).
 
-## Run this study
+## Reproduce the table without Python
 
-Set up Python 3.12 using the [replication guide](../README.md). From the replication folder, run `python run_replication.py 3` with that environment's Python. From this study's folder, run `python scripts/run_notebook.py` instead. Both commands save the executed notebook and the browser preview.
+Open [trials.csv](data/processed/trials.csv) in a spreadsheet. Each row represents one negotiation. You can use a pivot table or filter the columns directly.
 
-To regenerate the negotiation structures and rerun the checks, uncomment the line in code block 1.1.2.
+1. Put `condition` in the rows. Count `trial` to get the denominators. All 354 groups enter the intention-to-treat (ITT) analysis.
+2. Sum `agreement` for the numerators. Its average is the agreement rate. Repeat with `bargaining_zone_reached` for the second outcome.
+3. Filter to `negotiation_active = 1` to repeat both comparisons for groups where all three members participated.
+4. Subtract the high-complexity rate from the low-complexity rate. Multiply by 100 for percentage points. The [calculation guide](METHODS.md) gives the formulas for the confidence interval and p value.
 
-[Data guide](data/README.md) · [Payoff materials](materials/README.md) · [Code guide](scripts/README.md) · [Results](outputs)
+To check the results from the source data, follow the [data guide](data/README.md). It walks through the group counts, the nine choices in each offer, the payoff calculation and the three votes.
+
+## Who enters the analysis?
+
+[Empirica data](data/raw/empirica.json) contains the de-identified tables for the 354 eligible groups. We combined repeated downloads using the latest copy of each row. The [eligibility file](data/eligibility.csv) also covers the groups left out. It lets you reconstruct the sample without opening the JSON.
+
+**Earlier participation.** Our preregistration states that anyone who took part in an earlier pilot was ineligible. We applied the same exclusion to previous waves of the main experiment. Since this exclusion concerns our recruitment criteria, we define participation in the same terms we used to decide whether a group counted towards our recruitment target. For an individual, this means evidence that they **uttered a sentence, responded to a proposal or made a proposal themselves during the negotiation**.
+
+We chose this interpretation after reviewing the data. The preregistration specifies these behaviours for the recruitment target and leaves “took part” undefined for earlier pilots. We matched Prolific IDs across visits before removing them. If any member met the criterion on an earlier visit, we exclude the later group. Opening the materials, taking notes or having a browser check-in alone is insufficient.
+
+The [earlier participation file](data/prior_exposure.csv) shows which visits met that definition. Of 358 otherwise eligible groups, we excluded four. Ten groups experienced an interruption after everyone had access to their roles but before negotiations began. They stay in ITT as impasses. Another interrupted group, T255, had already agreed.
+
+## Why check the votes separately?
+
+Empirica’s final list of proposals can differ from what the server saved during the negotiation. The [commented data corrections script](scripts/data_corrections.py) applies the same checks to both conditions. We determine agreement from the votes before looking at the app flag. [Five groups](outputs/agreement_review.csv) differ from a count of explicit app flags. Two of them require information beyond the final list.
+
+- **T242.** All three acceptances appear together on offer `111001100` in an earlier save. A later save omits that proposal.
+- **T258.** Two participants proposed exactly the same nine choices, `111101101`. One copy shows C’s acceptance. The other shows A’s and B’s. We count the shared terms as accepted. This involves a judgement about what counts as the same offer. Neither copy by itself shows all three acceptances.
+- **T239, T255 and T268.** Their final lists already show all three acceptances. The last acceptance for T239 and T268 was saved after the negotiation closed. Our timing rule concerns when the offer was proposed. We cannot infer the exact click time from the server save. T255 has no final app flag.
+
+[Earlier votes](data/vote_events.csv) and [participant reports](data/participant_reports.csv) let you inspect the evidence. The reports provide context only. [Sensitivity checks](outputs/sensitivity.csv) show what changes with different treatments of earlier participation, role access, interrupted sessions, votes and discovery.
+
+## Run the analysis
+
+Extract the full download. In this study’s folder, use a Python 3.12 environment and run `python -m pip install -r requirements.txt` once. Then choose either route.
+
+- **Script.** Run `python scripts/replicate.py`. It prints the table and saves the results and figure.
+- **Notebook.** Run `python scripts/run_notebook.py` to save the executed notebook and HTML preview, or open the notebook in Jupyter with the same environment and choose **Run All**.
+
+Both routes load saved scores for 10,000 negotiation structures, select the pair, rebuild the payoff tables and analyse the experiment. To repeat the generation and simulations as well, run `python scripts/replicate.py --rebuild-design` or uncomment the last line of block 1.1.2 in the notebook. Allow a few minutes.
+
+[Code guide](scripts/README.md) · [Payoff tables and study materials](materials/README.md) · [Full estimates](outputs/comparisons.csv) · [Figure](outputs/agreement_and_discovery.png)

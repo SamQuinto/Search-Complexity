@@ -11,3 +11,9 @@ How does search complexity affect whether negotiators reach agreement? These thr
 [Download the full replication ZIP](https://github.com/SamQuinto/Search-Complexity/raw/refs/heads/main/downloads/Beyond-the-Bargaining-Zone-Replication.zip) · [Run instructions](replication/README.md)
 
 Extract the ZIP to open the HTML previews in a browser or rerun the notebooks. It includes the data used in the analyses, the scripts, the methods guides, and the saved results. Use Python 3.12 and install the packages listed in the replication folder's `requirements.txt`. [See the setup commands](replication/README.md#run-the-replication)
+
+## Study 3 resources
+
+[Commented Python script](replication/Study%203%20-%20Experiment/scripts/replicate.py) · [Data corrections](replication/Study%203%20-%20Experiment/scripts/data_corrections.py) · [Check the results without Python](replication/Study%203%20-%20Experiment/README.md) · [Results table](replication/Study%203%20-%20Experiment/outputs/results_table.csv)
+
+The experiment folder contains one de-identified Empirica JSON file for all eligible groups. Separate CSVs show how earlier participation, role access, technical interruptions and saved votes enter the analysis. The notebook and script share the same calculations.

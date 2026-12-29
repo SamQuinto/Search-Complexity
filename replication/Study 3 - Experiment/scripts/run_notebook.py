@@ -71,7 +71,15 @@ def save_preview(notebook, notebook_name, output):
     nav.append(results)
     page.body.insert(0, nav)
     style = page.new_tag("style")
-    style.string = ".jp-CodePreview > summary { cursor: pointer; margin: .25rem 1rem .5rem; }"
+    style.string = """
+        body { max-width: 1030px; margin: auto; }
+        .jp-CodePreview > summary { cursor: pointer; margin: .3rem 1rem .7rem; color: #4b345e; }
+        .jp-OutputArea-output { overflow-x:auto; }
+        .jp-RenderedHTMLCommon table { font-size: .94rem; }
+        .jp-RenderedHTMLCommon table th, .jp-RenderedHTMLCommon table td { padding: .5em .75em; }
+        .jp-RenderedHTMLCommon table th { background: #f4eff7; color: #32174f; }
+        @media print { .jp-CodePreview,nav {display:none;} table,img {break-inside:avoid;} }
+    """
     page.head.append(style)
     output.write_text(str(page), encoding="utf-8")
 

@@ -1,358 +1,355 @@
-trial,vote_agreement,acceptances,vote_agreement_offer,seconds_after_close,vote_evidence,app_agreement,role_opening_itt,negotiation_active,discrepancy
-T001,True,3,001011010,,Timestamped vote events,True,True,True,False
-T002,True,3,001011010,,Timestamped vote events,True,True,True,False
-T003,False,1,,16.675107971191405,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T004,True,3,001101010,,Timestamped vote events,True,True,True,False
-T005,True,3,111101101,,Timestamped vote events,True,True,True,False
-T006,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T007,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T008,True,3,001101010,,Timestamped vote events,True,True,True,False
-T009,False,2,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T010,True,3,001101010,,Timestamped vote events,True,True,True,False
-T011,False,1,,12.890745971679687,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T012,True,3,111101110,,Timestamped vote events,True,True,True,False
-T013,True,3,111001100,,Timestamped vote events,True,True,True,False
-T014,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T015,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T016,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T017,False,2,,9.664987976074219,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T018,True,3,111101110,,Timestamped vote events,True,True,True,False
-T019,False,2,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T020,True,3,011101011,,Timestamped vote events,True,True,True,False
-T021,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T022,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T023,False,0,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,False,False,False
-T024,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T025,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T026,False,2,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T027,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,False,False
-T028,False,2,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,False,False
-T029,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,False,False,False
-T030,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T031,True,3,011101011,,Timestamped vote events,True,True,True,False
-T032,False,2,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,False,False
-T033,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T034,True,3,111001100,,Timestamped vote events,True,True,True,False
-T035,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,False,False
-T036,False,2,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,False,False
-T037,True,3,111001100,,Timestamped vote events,True,True,True,False
-T038,False,2,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T039,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T040,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T041,True,3,111001100,,Timestamped vote events,True,True,True,False
-T042,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T043,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,False,False
-T044,False,2,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T045,False,1,,13.393085021972656,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T046,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,False,False
-T047,False,2,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T048,True,3,011101011,,Timestamped vote events,True,True,True,False
-T049,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,False,False
-T050,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,False,False
-T051,False,2,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T052,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T053,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T054,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,False,False
-T055,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T056,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T057,False,1,,18.746429016113282,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T058,False,0,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,False,False,False
-T059,False,0,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,False,False
-T060,True,3,011101011,,Timestamped vote events,True,True,True,False
-T061,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T062,True,3,001101010,,Timestamped vote events,True,True,True,False
-T063,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T064,False,2,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T065,True,3,001011010,,Timestamped vote events,True,True,True,False
-T066,False,1,,15.788460021972655,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T067,True,3,011101011,,Timestamped vote events,True,True,True,False
-T068,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T069,False,1,,17.011844055175782,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T070,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,False,False
-T071,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T072,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T073,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,False,False
-T074,True,3,001101010,,Timestamped vote events,True,True,True,False
-T075,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T076,True,3,111101110,,Timestamped vote events,True,True,True,False
-T077,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,False,False
-T078,False,1,,18.750963012695312,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T079,False,2,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T080,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T081,False,0,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,False,False,False
-T082,True,3,111101101,,Timestamped vote events,True,True,True,False
-T083,True,3,011101011,,Timestamped vote events,True,True,True,False
-T084,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,False,False
-T085,False,2,,18.281890991210936,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T086,True,3,001011010,,Timestamped vote events,True,True,True,False
-T087,False,0,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,False,False,False
-T088,True,3,111101101,,Timestamped vote events,True,True,True,False
-T089,False,1,,16.52082598876953,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T090,True,3,001101010,,Timestamped vote events,True,True,True,False
-T091,True,3,011001010,,Timestamped vote events,True,True,True,False
-T092,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T093,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,False,False
-T094,False,1,,11.583942993164062,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T095,False,1,,11.972828063964844,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T096,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,False,False
-T097,False,2,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T098,True,3,001101010,,Timestamped vote events,True,True,True,False
-T099,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,False,False
-T100,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T101,False,2,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T102,False,1,,5.468984008789063,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T103,False,0,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,False,False,False
-T104,True,3,001101010,,Timestamped vote events,True,True,True,False
-T105,True,3,011001010,,Timestamped vote events,True,True,True,False
-T106,True,3,011101011,,Timestamped vote events,True,True,True,False
-T107,False,2,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,False,False
-T108,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T109,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,False,False
-T110,False,2,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T111,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T112,False,2,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T113,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,False,False
-T114,True,3,011001010,,Timestamped vote events,True,True,True,False
-T115,False,0,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,False,False,False
-T116,False,1,,13.23628790283203,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T117,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T118,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T119,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,False,False
-T120,False,2,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T121,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T122,False,2,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T123,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T124,True,3,111101101,,Timestamped vote events,True,True,True,False
-T125,False,1,,5.4633090209960935,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T126,False,2,,6.882434997558594,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T127,True,3,011001010,,Timestamped vote events,True,True,True,False
-T128,True,3,111101101,,Timestamped vote events,True,True,True,False
-T129,False,2,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T130,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,False,False
-T131,False,2,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T132,True,3,111001100,,Timestamped vote events,True,True,True,False
-T133,False,2,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,False,False
-T134,False,1,,9.341654968261718,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T135,False,1,,6.122591003417969,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T136,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T137,True,3,111101110,,Timestamped vote events,True,True,True,False
-T138,False,2,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T139,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,False,False
-T140,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T141,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T142,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,False,False
-T143,False,2,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T144,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T145,True,3,011001010,,Timestamped vote events,True,True,True,False
-T146,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,False,False
-T147,True,3,001011010,,Timestamped vote events,True,True,True,False
-T148,False,2,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T149,True,3,111101110,,Timestamped vote events,True,True,True,False
-T150,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,False,False
-T151,True,3,111101101,,Timestamped vote events,True,True,True,False
-T152,False,2,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T153,True,3,011001010,,Timestamped vote events,True,True,True,False
-T154,True,3,111101101,,Timestamped vote events,True,True,True,False
-T155,False,2,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T156,False,2,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,False,False,False
-T157,False,1,,0.6978739624023438,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T158,True,3,001011010,,Timestamped vote events,True,True,True,False
-T159,False,2,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,False,False
-T160,True,3,111001100,,Timestamped vote events,True,True,True,False
-T161,True,3,001011010,,Timestamped vote events,True,True,True,False
-T162,False,1,,1.6441080322265624,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T163,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T164,False,0,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T165,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T166,True,3,111001100,,Timestamped vote events,True,True,True,False
-T167,False,0,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,False,False
-T168,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T169,False,2,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T170,False,2,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T171,True,3,111001100,,Timestamped vote events,True,True,True,False
-T172,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T173,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T174,False,1,,18.55433801269531,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T175,True,3,111001100,,Timestamped vote events,True,True,True,False
-T176,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T177,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,False,False
-T178,False,1,,13.006968994140625,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T179,False,0,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,False,False,False
-T180,False,1,,15.790280029296875,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T181,False,1,,18.508481079101564,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T182,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,False,False,False
-T183,False,2,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,False,False
-T184,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T185,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T186,True,3,011001010,,Timestamped vote events,True,True,True,False
-T187,False,2,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T188,False,1,,17.303995971679687,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T189,False,1,,0.21447601318359374,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T190,True,3,011001010,,Timestamped vote events,True,True,True,False
-T191,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T192,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T193,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T194,False,2,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,False,False
-T195,True,3,011101011,,Timestamped vote events,True,True,True,False
-T196,False,2,,6.352310974121094,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T197,True,3,011001010,,Timestamped vote events,True,True,True,False
-T198,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,False,False
-T199,True,3,011001010,,Timestamped vote events,True,True,True,False
-T200,True,3,111101110,,Timestamped vote events,True,True,True,False
-T201,False,2,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,False,False
-T202,True,3,001101010,,Timestamped vote events,True,True,True,False
-T203,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,False,False
-T204,True,3,001101010,,Timestamped vote events,True,True,True,False
-T205,True,3,011101011,,Timestamped vote events,True,True,True,False
-T206,False,2,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,False,False
-T207,True,3,111001100,,Timestamped vote events,True,True,True,False
-T208,False,2,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,False,False
-T209,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T210,False,2,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,False,False,False
-T211,False,1,,18.005146057128908,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T212,True,3,011101011,,Timestamped vote events,True,True,True,False
-T213,True,3,111101101,,Timestamped vote events,True,True,True,False
-T214,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T215,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,False,False
-T216,True,3,111001100,,Timestamped vote events,True,True,True,False
-T217,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,False,False
-T218,False,1,,1.1112560424804687,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T219,False,1,,18.02233898925781,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T220,False,2,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,False,False
-T221,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T222,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T223,True,3,111101110,,Timestamped vote events,True,True,True,False
-T224,True,3,111101101,,Timestamped vote events,True,True,True,False
-T225,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,False,False
-T226,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T227,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T228,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,False,False
-T229,False,2,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T230,True,3,011101011,,Timestamped vote events,True,True,True,False
-T231,True,3,001011010,,Timestamped vote events,True,True,True,False
-T232,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,False,False
-T233,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,False,False
-T234,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T235,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,False,False
-T236,False,1,,9.600909973144532,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T237,False,2,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T238,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T239,True,3,011001010,5.194909023925781,"Offer made during negotiation, last acceptance saved after it closed",False,True,True,True
-T240,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T241,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,False,False
-T242,True,3,111001100,,Vote history recovered an offer missing from the final list,False,True,True,True
-T243,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T244,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,False,False,False
-T245,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,False,False
-T246,True,3,011101011,,Timestamped vote events,True,True,True,False
-T247,False,2,,6.385447021484375,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T248,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T249,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T250,False,2,,11.488323974609376,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T251,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T252,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T253,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T254,True,3,111101101,,Timestamped vote events,True,True,True,False
-T255,True,3,011001010,,Saved vote events,False,True,True,True
-T256,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T257,False,2,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T258,True,3,111101101,,Votes on two offers with identical terms,False,True,True,True
-T259,True,3,001110010,,Timestamped vote events,True,True,True,False
-T260,False,1,,12.881320007324218,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T261,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,False,False
-T262,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,False,False
-T263,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,False,False
-T264,False,1,,8.276282043457032,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T265,False,2,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T266,False,0,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,False,False,False
-T267,True,3,011001010,,Timestamped vote events,True,True,True,False
-T268,True,3,011101011,6.266173023925782,"Offer made during negotiation, last acceptance saved after it closed",False,True,True,True
-T269,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,False,False
-T270,True,3,111101101,,Timestamped vote events,True,True,True,False
-T271,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T272,False,2,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T273,True,3,111101101,,Timestamped vote events,True,True,True,False
-T274,True,3,111101101,,Timestamped vote events,True,True,True,False
-T275,True,3,011101011,,Timestamped vote events,True,True,True,False
-T276,True,3,111101101,,Timestamped vote events,True,True,True,False
-T277,True,3,001011010,,Timestamped vote events,True,True,True,False
-T278,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T279,True,3,111101101,,Timestamped vote events,True,True,True,False
-T280,True,3,001101010,,Timestamped vote events,True,True,True,False
-T281,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T282,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T283,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,False,False
-T284,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T285,True,3,111101110,,Timestamped vote events,True,True,True,False
-T286,True,3,011001010,,Timestamped vote events,True,True,True,False
-T287,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,False,False
-T288,False,2,,0.291218994140625,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T289,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,False,False
-T290,False,1,,14.970169982910157,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T291,False,1,,16.550602966308595,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T292,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,False,False
-T293,False,1,,11.852738037109376,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T294,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T295,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,False,False
-T296,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T297,False,2,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T298,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,False,False,False
-T299,True,3,111001100,,Timestamped vote events,True,True,True,False
-T300,False,2,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,False,False
-T301,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T302,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T303,False,2,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T304,False,2,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T305,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T306,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,False,False
-T307,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,False,False
-T308,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T309,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T310,True,3,011101011,,Timestamped vote events,True,True,True,False
-T311,True,3,111101101,,Timestamped vote events,True,True,True,False
-T312,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T313,False,0,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,False,False,False
-T314,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T315,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T316,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,False,False
-T317,False,2,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,False,False
-T318,True,3,001110010,,Timestamped vote events,True,True,True,False
-T319,True,3,111101101,,Timestamped vote events,True,True,True,False
-T320,False,2,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T321,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T322,False,2,,2.689041015625,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T323,False,1,,1.9763289794921874,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T324,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,False,False
-T325,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,False,False
-T326,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,False,False
-T327,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,False,False
-T328,False,2,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T329,False,2,,15.176081970214844,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T330,True,3,011001010,,Timestamped vote events,True,True,True,False
-T331,False,1,,9.066507995605468,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T332,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T333,True,3,111001100,,Timestamped vote events,True,True,True,False
-T334,False,0,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,False,False
-T335,False,2,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T336,True,3,011101011,,Timestamped vote events,True,True,True,False
-T337,False,2,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T338,True,3,111001100,,Timestamped vote events,True,True,True,False
-T339,True,3,011101011,,Timestamped vote events,True,True,True,False
-T340,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T341,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,False,False
-T342,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T343,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,False,False
-T344,True,3,011001010,,Timestamped vote events,True,True,True,False
-T345,False,1,,17.384779968261718,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T346,True,3,111001100,,Timestamped vote events,True,True,True,False
-T347,True,3,001101010,,Timestamped vote events,True,True,True,False
-T348,False,1,,19.970510009765626,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T349,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,False,False
-T350,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T351,False,2,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,False,False
-T352,True,3,111101101,,Timestamped vote events,True,True,True,False
-T353,False,0,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,False,False,False
-T354,False,1,,14.311501037597656,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
-T355,True,3,011001010,,Timestamped vote events,True,True,True,False
-T356,True,3,001110010,,Timestamped vote events,True,True,True,False
-T357,False,1,,,Saved votes do not establish acceptance of a qualifying offer made during negotiation,False,True,True,False
+trial,agreement,agreement_offer,votes_for_same_terms,final_list_unanimous,proposal_ids,vote_evidence,last_required_save_s,negotiation_duration_s,late_save,zone_in_final_list,zone_in_event_log,app_flag,discrepancy
+T001,1,001011010,3,1,O0006,Three acceptances in final proposal history,1657.8332,1692.779058959961,0,1,1,true,0
+T002,1,001011010,3,1,O0015,Three acceptances in final proposal history,1770.2806,1790.3933850097656,0,1,1,true,0
+T003,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0010990600586,0,0,0,false,0
+T004,1,001101010,3,1,O0007,Three acceptances in final proposal history,1773.0334,1793.0326240234374,0,1,1,true,0
+T005,1,111101101,3,1,O0013,Three acceptances in final proposal history,1409.6792,1424.560059020996,0,1,1,true,0
+T006,0,,0,0,,No verified unanimous acceptance of eligible terms,,1083.6129799804687,0,0,0,false,0
+T007,0,,0,0,,No verified unanimous acceptance of eligible terms,,955.487283996582,0,0,0,false,0
+T008,1,001101010,3,1,O0003,Three acceptances in final proposal history,984.6089,1004.3291380004882,0,1,1,true,0
+T009,0,,0,0,,No verified unanimous acceptance of eligible terms,,895.4407630004882,0,0,0,false,0
+T010,1,001101010,3,1,O0017,Three acceptances in final proposal history,710.6265,744.6279050292969,0,1,1,true,0
+T011,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0061530151368,0,0,0,false,0
+T012,1,111101110,3,1,O0018,Three acceptances in final proposal history,1491.3723,1514.0645139770509,0,1,1,true,0
+T013,1,111001100,3,1,O0010,Three acceptances in final proposal history,1789.634,1800.3226369628906,0,1,1,true,0
+T014,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0010379638672,0,0,0,false,0
+T015,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.2583470458985,0,0,0,false,0
+T016,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.3376279907227,0,0,0,false,0
+T017,0,,0,0,,No verified unanimous acceptance of eligible terms,,191.05823400878907,0,0,0,false,0
+T018,1,111101110,3,1,O0008,Three acceptances in final proposal history,1372.9101,1392.9058720092773,0,1,1,true,0
+T019,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.009214050293,0,0,0,false,0
+T020,1,011101011,3,1,O0016,Three acceptances in final proposal history,903.1565,939.4154860229493,0,1,1,true,0
+T021,0,,0,0,,No verified unanimous acceptance of eligible terms,,1245.4459100341796,0,0,0,false,0
+T022,0,,0,0,,No verified unanimous acceptance of eligible terms,,991.9972119750977,0,0,0,false,0
+T023,0,,0,0,,No verified unanimous acceptance of eligible terms,,,0,0,0,missing,0
+T024,0,,0,0,,No verified unanimous acceptance of eligible terms,,1799.9966049804686,0,0,0,false,0
+T025,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0004400024413,0,0,0,false,0
+T026,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0008810424804,0,0,0,false,0
+T027,0,,0,0,,No verified unanimous acceptance of eligible terms,,279.37697100830076,0,0,0,false,0
+T028,0,,0,0,,No verified unanimous acceptance of eligible terms,,606.3039389648437,0,0,0,false,0
+T030,0,,0,0,,No verified unanimous acceptance of eligible terms,,1799.9954039916993,0,0,0,false,0
+T031,1,011101011,3,1,O0008,Three acceptances in final proposal history,1782.7784,1794.4533649902344,0,1,1,true,0
+T032,0,,0,0,,No verified unanimous acceptance of eligible terms,,751.673416015625,0,0,0,false,0
+T033,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.006390991211,0,0,0,false,0
+T034,1,111001100,3,1,O0000,Three acceptances in final proposal history,974.0248,989.1170239868164,0,1,1,true,0
+T035,0,,0,0,,No verified unanimous acceptance of eligible terms,,265.30841204833985,0,0,0,false,0
+T036,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0011430053712,0,0,0,false,0
+T037,1,111001100,3,1,O0019,Three acceptances in final proposal history,1539.8832,1555.1044370117188,0,1,1,true,0
+T038,0,,0,0,,No verified unanimous acceptance of eligible terms,,937.1682420043945,0,0,0,false,0
+T039,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0374700317384,0,0,0,false,0
+T040,0,,2,0,,No verified unanimous acceptance of eligible terms,,1802.3871419677735,0,1,1,false,0
+T041,1,111001100,3,1,O0000,Three acceptances in final proposal history,941.7758,961.6860309448242,0,1,1,true,0
+T042,0,,0,0,,No verified unanimous acceptance of eligible terms,,1799.9999510498046,0,0,0,false,0
+T043,0,,0,0,,No verified unanimous acceptance of eligible terms,,804.4611189575195,0,0,0,false,0
+T044,0,,0,0,,No verified unanimous acceptance of eligible terms,,518.3792260131836,0,0,0,false,0
+T045,0,,0,0,,No verified unanimous acceptance of eligible terms,,1799.9979189453124,0,0,0,false,0
+T046,0,,0,0,,No verified unanimous acceptance of eligible terms,,752.8721630249023,0,0,0,false,0
+T047,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0115079956054,0,0,0,false,0
+T048,1,011101011,3,1,O0000,Three acceptances in final proposal history,1249.3101,1284.8764309692383,0,1,1,true,0
+T049,0,,0,0,,No verified unanimous acceptance of eligible terms,,434.3842869873047,0,0,0,false,0
+T050,0,,0,0,,No verified unanimous acceptance of eligible terms,,989.0430789794922,0,0,0,false,0
+T051,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0046579589844,0,0,0,false,0
+T052,0,,0,0,,No verified unanimous acceptance of eligible terms,,268.75199200439454,0,0,0,false,0
+T053,0,,0,0,,No verified unanimous acceptance of eligible terms,,1138.7104199829103,0,0,0,false,0
+T054,0,,0,0,,No verified unanimous acceptance of eligible terms,,560.9488890380859,0,0,0,false,0
+T055,0,,0,0,,No verified unanimous acceptance of eligible terms,,1218.3029059448243,0,0,0,false,0
+T056,0,,0,0,,No verified unanimous acceptance of eligible terms,,1489.8072329711913,0,0,0,false,0
+T057,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0111459960938,0,0,0,false,0
+T058,0,,0,0,,No verified unanimous acceptance of eligible terms,,,0,0,0,missing,0
+T059,0,,0,0,,No verified unanimous acceptance of eligible terms,,,0,0,0,false,0
+T060,1,011101011,3,1,O0011,Three acceptances in final proposal history,1721.3458,1742.3782150268555,0,1,1,true,0
+T061,0,,0,0,,No verified unanimous acceptance of eligible terms,,1472.4336209716796,0,0,0,false,0
+T062,1,001101010,3,1,O0008,Three acceptances in final proposal history,1744.829,1764.6795139770509,0,1,1,true,0
+T063,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0363950195313,0,0,0,false,0
+T064,0,,2,0,,No verified unanimous acceptance of eligible terms,,1800.059867980957,0,1,1,false,0
+T065,1,001011010,3,1,O0004,Three acceptances in final proposal history,1773.3449,1799.9984049682616,0,1,1,true,0
+T066,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0064669799804,0,0,0,false,0
+T067,1,011101011,3,1,O0002,Three acceptances in final proposal history,541.0654,576.531339050293,0,1,1,true,0
+T068,0,,0,0,,No verified unanimous acceptance of eligible terms,,250.97077697753906,0,0,0,false,0
+T069,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.3677979736328,0,0,0,false,0
+T070,0,,0,0,,No verified unanimous acceptance of eligible terms,,683.0735780029297,0,0,0,false,0
+T071,0,,2,0,,No verified unanimous acceptance of eligible terms,,1617.73204498291,0,1,1,false,0
+T072,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.005200012207,0,0,0,false,0
+T073,0,,0,0,,No verified unanimous acceptance of eligible terms,,780.486442993164,0,0,0,false,0
+T074,1,001101010,3,1,O0010,Three acceptances in final proposal history,1754.3454,1777.2043020019532,0,1,1,true,0
+T075,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.02745703125,0,0,0,false,0
+T076,1,111101110,3,1,O0020,Three acceptances in final proposal history,1110.2849,1125.0417010498047,0,1,1,true,0
+T077,0,,0,0,,No verified unanimous acceptance of eligible terms,,579.8782199707031,0,0,0,false,0
+T078,0,,1,0,,No verified unanimous acceptance of eligible terms,,1800.0159259643556,0,0,1,false,0
+T079,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.015234008789,0,0,0,false,0
+T080,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0247269897461,0,0,0,false,0
+T081,0,,0,0,,No verified unanimous acceptance of eligible terms,,,0,0,0,missing,0
+T082,1,111101101,3,1,O0007,Three acceptances in final proposal history,1693.5208,1708.48195703125,0,1,1,true,0
+T083,1,011101011,3,1,O0001,Three acceptances in final proposal history,1752.5848,1787.18091204834,0,1,1,true,0
+T084,0,,0,0,,No verified unanimous acceptance of eligible terms,,596.761458984375,0,0,0,false,0
+T085,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0057969360353,0,0,0,false,0
+T086,1,001011010,3,1,O0025,Three acceptances in final proposal history,1774.7301,1789.7644150390624,0,1,1,true,0
+T087,0,,0,0,,No verified unanimous acceptance of eligible terms,,,0,0,0,missing,0
+T088,1,111101101,3,1,O0000,Three acceptances in final proposal history,856.9342,871.9335369873047,0,1,1,true,0
+T089,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.1847130126953,0,0,0,false,0
+T090,1,001101010,3,1,O0000,Three acceptances in final proposal history,740.9434,761.3336500854492,0,1,1,true,0
+T091,1,011001010,3,1,O0008,Three acceptances in final proposal history,509.8913,549.4926340332031,0,1,1,true,0
+T092,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.038210083008,0,0,0,false,0
+T093,0,,0,0,,No verified unanimous acceptance of eligible terms,,126.31998303222656,0,0,0,false,0
+T094,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0010310058594,0,0,0,false,0
+T095,0,,0,0,,No verified unanimous acceptance of eligible terms,,776.8121789550781,0,0,0,false,0
+T096,0,,0,0,,No verified unanimous acceptance of eligible terms,,431.5560159912109,0,0,0,false,0
+T097,0,,0,0,,No verified unanimous acceptance of eligible terms,,954.3186319580078,0,0,0,false,0
+T098,1,001101010,3,1,O0001,Three acceptances in final proposal history,468.9284,488.9438579101562,0,1,1,true,0
+T099,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0022280273438,0,0,0,false,0
+T100,0,,2,0,,No verified unanimous acceptance of eligible terms,,951.2228170166015,0,1,1,false,0
+T101,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0037580566407,0,0,0,false,0
+T102,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0265419921875,0,0,0,false,0
+T103,0,,0,0,,No verified unanimous acceptance of eligible terms,,,0,0,0,missing,0
+T104,1,001101010,3,1,O0005,Three acceptances in final proposal history,1463.6307,1496.2569360351563,0,1,1,true,0
+T105,1,011001010,3,1,O0009,Three acceptances in final proposal history,1728.5674,1748.664883972168,0,1,1,true,0
+T106,1,011101011,3,1,O0005,Three acceptances in final proposal history,947.7396,977.4609330444335,0,1,1,true,0
+T107,0,,0,0,,No verified unanimous acceptance of eligible terms,,943.0809689331055,0,0,0,false,0
+T108,0,,0,0,,No verified unanimous acceptance of eligible terms,,1258.9554129638673,0,0,0,false,0
+T109,0,,0,0,,No verified unanimous acceptance of eligible terms,,389.5067490234375,0,0,0,false,0
+T110,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0052440185548,0,0,0,false,0
+T111,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0033629760742,0,0,0,false,0
+T112,0,,0,0,,No verified unanimous acceptance of eligible terms,,1801.1121549682616,0,0,0,false,0
+T113,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.056541015625,0,0,0,false,0
+T114,1,011001010,3,1,O0005,Three acceptances in final proposal history,964.0989,979.293505065918,0,1,1,true,0
+T115,0,,0,0,,No verified unanimous acceptance of eligible terms,,,0,0,0,missing,0
+T116,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0365490722656,0,0,0,false,0
+T117,0,,0,0,,No verified unanimous acceptance of eligible terms,,692.5460240478516,0,0,0,false,0
+T118,0,,0,0,,No verified unanimous acceptance of eligible terms,,373.0257829589844,0,0,0,false,0
+T119,0,,0,0,,No verified unanimous acceptance of eligible terms,,1490.7574099731446,0,0,0,false,0
+T120,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0055190429687,0,0,0,false,0
+T121,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0200830078124,0,0,0,false,0
+T122,0,,0,0,,No verified unanimous acceptance of eligible terms,,420.87249896240235,0,0,0,false,0
+T123,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0025980834962,0,0,0,false,0
+T124,1,111101101,3,1,O0004,Three acceptances in final proposal history,1592.138,1608.1897310180664,0,1,1,true,0
+T125,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0019899902343,0,0,0,false,0
+T126,0,,0,0,,No verified unanimous acceptance of eligible terms,,131.09936297607422,0,0,0,false,0
+T127,1,011001010,3,1,O0001,Three acceptances in final proposal history,434.8015,449.7740419921875,0,1,1,true,0
+T128,1,111101101,3,1,O0004,Three acceptances in final proposal history,3079.9788,3095.0569790039062,0,1,1,true,0
+T129,0,,0,0,,No verified unanimous acceptance of eligible terms,,1799.9937100830077,0,0,0,false,0
+T130,0,,0,0,,No verified unanimous acceptance of eligible terms,,393.39924896240234,0,0,0,false,0
+T131,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0146320800782,0,0,0,false,0
+T132,1,111001100,3,1,O0010,Three acceptances in final proposal history,1724.9274,1760.521291015625,0,1,1,true,0
+T133,0,,0,0,,No verified unanimous acceptance of eligible terms,,399.45802502441404,0,0,0,false,0
+T134,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.225671020508,0,0,0,false,0
+T135,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0100419921876,0,0,0,false,0
+T136,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0055849609375,0,0,0,false,0
+T137,1,111101110,3,1,O0001,Three acceptances in final proposal history,1157.1639,1191.9907030029296,0,1,1,true,0
+T138,0,,0,0,,No verified unanimous acceptance of eligible terms,,200.90433905029298,0,0,0,false,0
+T139,0,,0,0,,No verified unanimous acceptance of eligible terms,,571.1571830444336,0,0,0,false,0
+T140,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0048579711913,0,0,0,false,0
+T141,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0165310058594,0,0,0,false,0
+T142,0,,0,0,,No verified unanimous acceptance of eligible terms,,545.9502960205078,0,0,0,false,0
+T143,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0211700439454,0,0,0,false,0
+T144,0,,0,0,,No verified unanimous acceptance of eligible terms,,1799.9998300170898,0,0,0,false,0
+T145,1,011001010,3,1,O0001,Three acceptances in final proposal history,322.3073,356.1001140136719,0,1,1,true,0
+T146,0,,0,0,,No verified unanimous acceptance of eligible terms,,594.3843480224609,0,0,0,false,0
+T147,1,001011010,3,1,O0001,Three acceptances in final proposal history,1141.3264,1176.4652349853516,0,1,1,true,0
+T148,0,,0,0,,No verified unanimous acceptance of eligible terms,,1325.6536619262695,0,0,0,false,0
+T149,1,111101110,3,1,O0003,Three acceptances in final proposal history,1454.006,1495.0021560058594,0,1,1,true,0
+T150,0,,0,0,,No verified unanimous acceptance of eligible terms,,371.53234295654295,0,0,0,false,0
+T151,1,111101101,3,1,O0007,Three acceptances in final proposal history,1347.1793,1367.3804959716797,0,1,1,true,0
+T152,0,,0,0,,No verified unanimous acceptance of eligible terms,,759.1990150146485,0,0,0,false,0
+T153,1,011001010,3,1,O0004,Three acceptances in final proposal history,168.7741,183.84140197753905,0,1,1,true,0
+T154,1,111101101,3,1,O0006,Three acceptances in final proposal history,1095.7003,1115.317403930664,0,1,1,true,0
+T155,0,,0,0,,No verified unanimous acceptance of eligible terms,,572.6253939819336,0,0,0,false,0
+T157,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0041090698242,0,0,0,false,0
+T158,1,001011010,3,1,O0024,Three acceptances in final proposal history,1187.6748,1207.4625650024414,0,1,1,true,0
+T159,0,,0,0,,No verified unanimous acceptance of eligible terms,,558.7978020629882,0,0,0,false,0
+T160,1,111001100,3,1,O0005,Three acceptances in final proposal history,512.2115,527.0418809814453,0,1,1,true,0
+T161,1,001011010,3,1,O0019,Three acceptances in final proposal history,1536.3245,1568.1837100219727,0,1,1,true,0
+T162,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.013144958496,0,0,0,false,0
+T163,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0240560302734,0,0,0,false,0
+T164,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0162260131835,0,0,0,false,0
+T165,0,,0,0,,No verified unanimous acceptance of eligible terms,,1799.9994940185547,0,0,0,false,0
+T166,1,111001100,3,1,O0013,Three acceptances in final proposal history,1776.6097,1800.0043459472656,0,1,1,true,0
+T167,0,,0,0,,No verified unanimous acceptance of eligible terms,,,0,0,0,false,0
+T168,0,,0,0,,No verified unanimous acceptance of eligible terms,,319.31049700927736,0,0,0,false,0
+T169,0,,0,0,,No verified unanimous acceptance of eligible terms,,1119.0563729858397,0,0,0,false,0
+T170,0,,0,0,,No verified unanimous acceptance of eligible terms,,785.3225889892578,0,0,0,false,0
+T171,1,111001100,3,1,O0004,Three acceptances in final proposal history,852.0324,886.7334390258789,0,1,1,true,0
+T172,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0389920043945,0,0,0,false,0
+T173,0,,0,0,,No verified unanimous acceptance of eligible terms,,1799.937724975586,0,0,0,false,0
+T174,0,,1,0,,No verified unanimous acceptance of eligible terms,,1799.998923034668,0,1,1,false,0
+T175,1,111001100,3,1,O0011,Three acceptances in final proposal history,216.0486,231.65309197998047,0,1,1,true,0
+T176,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0063850097656,0,0,0,false,0
+T177,0,,0,0,,No verified unanimous acceptance of eligible terms,,197.24925,0,0,0,false,0
+T178,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0055130004882,0,0,0,false,0
+T179,0,,0,0,,No verified unanimous acceptance of eligible terms,,,0,0,0,missing,0
+T180,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0030460205078,0,0,0,false,0
+T181,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0238469238282,0,0,0,false,0
+T183,0,,0,0,,No verified unanimous acceptance of eligible terms,,971.3264860229492,0,0,0,false,0
+T184,0,,0,0,,No verified unanimous acceptance of eligible terms,,1740.6797559814454,0,0,0,false,0
+T185,0,,0,0,,No verified unanimous acceptance of eligible terms,,1801.0618060302734,0,0,0,false,0
+T186,1,011001010,3,1,O0097,Three acceptances in final proposal history,1051.5092,1066.7755219726562,0,1,1,true,0
+T187,0,,0,0,,No verified unanimous acceptance of eligible terms,,812.0756130371094,0,0,0,false,0
+T188,0,,1,0,,No verified unanimous acceptance of eligible terms,,1799.9995209960937,0,0,1,false,0
+T189,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0368910522461,0,0,0,false,0
+T190,1,011001010,3,1,O0003,Three acceptances in final proposal history,576.4303,604.684658996582,0,1,1,true,0
+T191,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0704459838867,0,0,0,false,0
+T192,0,,0,0,,No verified unanimous acceptance of eligible terms,,1055.3555670166015,0,0,0,false,0
+T193,0,,0,0,,No verified unanimous acceptance of eligible terms,,1799.9943080444336,0,0,0,false,0
+T194,0,,0,0,,No verified unanimous acceptance of eligible terms,,184.84969696044922,0,0,0,false,0
+T195,1,011101011,3,1,O0019,Three acceptances in final proposal history,1694.1084,1729.3497319946289,0,1,1,true,0
+T196,0,,2,0,,No verified unanimous acceptance of eligible terms,,1800.0031110229493,0,1,1,false,0
+T197,1,011001010,3,1,O0007,Three acceptances in final proposal history,1129.9116,1151.0989239501953,0,1,1,true,0
+T198,0,,0,0,,No verified unanimous acceptance of eligible terms,,430.31626403808593,0,0,0,false,0
+T199,1,011001010,3,1,O0003,Three acceptances in final proposal history,1515.8835,1530.753428955078,0,1,1,true,0
+T200,1,111101110,3,1,O0012,Three acceptances in final proposal history,1500.2348,1515.1150919799804,0,1,1,true,0
+T201,0,,0,0,,No verified unanimous acceptance of eligible terms,,392.6469210205078,0,0,0,false,0
+T202,1,001101010,3,1,O0015,Three acceptances in final proposal history,1398.5679,1418.415914001465,0,1,1,true,0
+T203,0,,0,0,,No verified unanimous acceptance of eligible terms,,619.3341170043946,0,0,0,false,0
+T204,1,001101010,3,1,O0002,Three acceptances in final proposal history,563.4102,579.4881080322266,0,1,1,true,0
+T205,1,011101011,3,1,O0009,Three acceptances in final proposal history,1144.8046,1161.9128849487304,0,1,1,true,0
+T206,0,,0,0,,No verified unanimous acceptance of eligible terms,,420.5124370727539,0,0,0,false,0
+T207,1,111001100,3,1,O0004,Three acceptances in final proposal history,1716.8061,1736.7823770141601,0,1,1,true,0
+T208,0,,0,0,,No verified unanimous acceptance of eligible terms,,572.7131550292969,0,0,0,false,0
+T209,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.009384033203,0,0,0,false,0
+T211,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0568209838866,0,0,0,false,0
+T212,1,011101011,3,1,O0007,Three acceptances in final proposal history,1161.7435,1190.4894190063476,0,1,1,true,0
+T213,1,111101101,3,1,O0000,Three acceptances in final proposal history,921.7983,956.9247369995118,0,1,1,true,0
+T214,0,,0,0,,No verified unanimous acceptance of eligible terms,,1028.9085490112304,0,0,0,false,0
+T215,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0004400024413,0,0,0,false,0
+T216,1,111001100,3,1,O0002,Three acceptances in final proposal history,862.1355,877.0605050048828,0,1,1,true,0
+T217,0,,0,0,,No verified unanimous acceptance of eligible terms,,179.82913500976562,0,0,0,false,0
+T218,0,,0,0,,No verified unanimous acceptance of eligible terms,,953.6647759399414,0,0,0,false,0
+T219,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0032550048827,0,0,0,false,0
+T220,0,,0,0,,No verified unanimous acceptance of eligible terms,,276.2641199951172,0,0,0,false,0
+T221,0,,0,0,,No verified unanimous acceptance of eligible terms,,1190.9306629638672,0,0,0,false,0
+T222,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0420889892578,0,0,0,false,0
+T223,1,111101110,3,1,O0007,Three acceptances in final proposal history,1313.5569,1486.5573079833985,0,1,1,true,0
+T224,1,111101101,3,1,O0004,Three acceptances in final proposal history,1761.3993,1776.5080580444335,0,1,1,true,0
+T225,0,,0,0,,No verified unanimous acceptance of eligible terms,,360.132323059082,0,0,0,false,0
+T226,0,,0,0,,No verified unanimous acceptance of eligible terms,,1103.3824440307617,0,0,0,false,0
+T227,0,,0,0,,No verified unanimous acceptance of eligible terms,,1396.2259780273437,0,0,0,false,0
+T228,0,,0,0,,No verified unanimous acceptance of eligible terms,,285.80868298339846,0,0,0,false,0
+T229,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.003149963379,0,0,0,false,0
+T230,1,011101011,3,1,O0012,Three acceptances in final proposal history,1366.3463,1381.2560560302734,0,1,1,true,0
+T231,1,001011010,3,1,O0025,Three acceptances in final proposal history,1741.3165,1761.6189970092773,0,1,1,true,0
+T232,0,,0,0,,No verified unanimous acceptance of eligible terms,,394.62082403564455,0,0,0,false,0
+T233,0,,0,0,,No verified unanimous acceptance of eligible terms,,353.4482969970703,0,0,0,false,0
+T234,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0358420410157,0,0,0,false,0
+T235,0,,0,0,,No verified unanimous acceptance of eligible terms,,738.09641796875,0,0,0,false,0
+T236,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.029248046875,0,0,0,false,0
+T237,0,,0,0,,No verified unanimous acceptance of eligible terms,,1181.3996780395507,0,0,0,false,0
+T238,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0235050048827,0,0,0,false,0
+T239,1,011001010,3,1,O0009,Three acceptances in final proposal history,1805.9279,1800.7329879760741,1,1,1,false,1
+T240,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0106450195312,0,0,0,false,0
+T241,0,,0,0,,No verified unanimous acceptance of eligible terms,,516.0282520141601,0,0,0,false,0
+T242,1,111001100,3,0,J2,Three acceptances together in an earlier save,1488.5757,1508.6119760131835,0,1,1,false,1
+T243,0,,1,0,,No verified unanimous acceptance of eligible terms,,1800.0214579467774,0,1,1,false,0
+T245,0,,0,0,,No verified unanimous acceptance of eligible terms,,425.118617980957,0,0,0,false,0
+T246,1,011101011,3,1,O0003,Three acceptances in final proposal history,1571.1408,1602.0542039794923,0,1,1,true,0
+T247,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.005203979492,0,0,0,false,0
+T248,0,,0,0,,No verified unanimous acceptance of eligible terms,,1381.151498046875,0,0,0,false,0
+T249,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0343509521485,0,0,0,false,0
+T250,0,,0,0,,No verified unanimous acceptance of eligible terms,,1799.995690979004,0,0,0,false,0
+T251,0,,0,0,,No verified unanimous acceptance of eligible terms,,1433.519841003418,0,0,0,false,0
+T252,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.021566040039,0,0,0,false,0
+T253,0,,0,0,,No verified unanimous acceptance of eligible terms,,875.336298034668,0,0,0,false,0
+T254,1,111101101,3,1,O0007,Three acceptances in final proposal history,632.5962,647.6592969970703,0,1,1,true,0
+T255,1,011001010,3,1,O0002,Three acceptances in final proposal history,1434.3696,1454.2875030517578,0,1,1,missing,1
+T256,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.1743859863282,0,0,0,false,0
+T257,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0071799926757,0,0,0,false,0
+T258,1,111101101,3,0,J2+J3,Three acceptances across two simultaneous copies of identical terms,1772.9735,1800.0034790039062,0,1,1,false,1
+T259,1,001110010,3,1,O0008,Three acceptances in final proposal history,473.6113,488.7831060180664,0,1,1,true,0
+T260,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0953450317384,0,0,0,false,0
+T261,0,,0,0,,No verified unanimous acceptance of eligible terms,,411.1339050292969,0,0,0,false,0
+T262,0,,0,0,,No verified unanimous acceptance of eligible terms,,610.2127550048829,0,0,0,false,0
+T263,0,,0,0,,No verified unanimous acceptance of eligible terms,,1199.4491110839845,0,0,0,false,0
+T264,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0203329467774,0,0,0,false,0
+T265,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0047040405273,0,0,0,false,0
+T266,0,,0,0,,No verified unanimous acceptance of eligible terms,,,0,0,0,missing,0
+T267,1,011001010,3,1,O0000,Three acceptances in final proposal history,1310.3195,1335.9240780029297,0,1,1,true,0
+T268,1,011101011,3,1,O0016,Three acceptances in final proposal history,1806.2845,1800.0183629760743,1,1,1,false,1
+T269,0,,0,0,,No verified unanimous acceptance of eligible terms,,351.5404899902344,0,0,0,false,0
+T270,1,111101101,3,1,O0004,Three acceptances in final proposal history,1167.8815,1187.7148889770508,0,1,1,true,0
+T271,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.4136959838868,0,0,0,false,0
+T272,0,,0,0,,No verified unanimous acceptance of eligible terms,,1088.347591003418,0,0,0,false,0
+T273,1,111101101,3,1,O0003,Three acceptances in final proposal history,578.2439,593.3006729736328,0,1,1,true,0
+T274,1,111101101,3,1,O0004,Three acceptances in final proposal history,973.7447,988.8431489868165,0,1,1,true,0
+T275,1,011101011,3,1,O0008,Three acceptances in final proposal history,489.3106,509.36078302001954,0,1,1,true,0
+T276,1,111101101,3,1,O0013,Three acceptances in final proposal history,900.4185,920.188976989746,0,1,1,true,0
+T277,1,001011010,3,1,O0004,Three acceptances in final proposal history,322.5959,468.2812710571289,0,1,1,true,0
+T278,0,,0,0,,No verified unanimous acceptance of eligible terms,,1442.3847279663087,0,0,0,false,0
+T279,1,111101101,3,1,O0003,Three acceptances in final proposal history,350.7765,367.5905230102539,0,1,1,true,0
+T280,1,001101010,3,1,O0005,Three acceptances in final proposal history,626.7434,662.669375,0,1,1,true,0
+T281,0,,0,0,,No verified unanimous acceptance of eligible terms,,939.0199779663086,0,0,0,false,0
+T282,0,,0,0,,No verified unanimous acceptance of eligible terms,,945.9985799560546,0,0,0,false,0
+T283,0,,0,0,,No verified unanimous acceptance of eligible terms,,604.8694979248047,0,0,0,false,0
+T284,0,,0,0,,No verified unanimous acceptance of eligible terms,,640.2453779907227,0,0,0,false,0
+T285,1,111101110,3,1,O0001,Three acceptances in final proposal history,1482.3083,1502.1140610351563,0,1,1,true,0
+T286,1,011001010,3,1,O0003,Three acceptances in final proposal history,197.0867,212.11078594970704,0,1,1,true,0
+T287,0,,0,0,,No verified unanimous acceptance of eligible terms,,829.6886630249023,0,0,0,false,0
+T288,0,,0,0,,No verified unanimous acceptance of eligible terms,,1799.9928239135743,0,0,0,false,0
+T289,0,,0,0,,No verified unanimous acceptance of eligible terms,,465.43903198242185,0,0,0,false,0
+T290,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0018330078126,0,0,0,false,0
+T291,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0242630615235,0,0,0,false,0
+T292,0,,0,0,,No verified unanimous acceptance of eligible terms,,1039.4824509887696,0,0,0,false,0
+T293,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.006137939453,0,0,0,false,0
+T294,0,,0,0,,No verified unanimous acceptance of eligible terms,,638.104150024414,0,0,0,false,0
+T295,0,,0,0,,No verified unanimous acceptance of eligible terms,,376.88483795166013,0,0,0,false,0
+T296,0,,0,0,,No verified unanimous acceptance of eligible terms,,1801.9118290405274,0,0,0,false,0
+T297,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0103959960938,0,0,0,false,0
+T299,1,111001100,3,1,O0009,Three acceptances in final proposal history,962.6495,997.5010030517578,0,1,1,true,0
+T300,0,,0,0,,No verified unanimous acceptance of eligible terms,,282.5326050415039,0,0,0,false,0
+T301,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0105900268554,0,0,0,false,0
+T302,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0019439697267,0,0,0,false,0
+T303,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0258859863281,0,0,0,false,0
+T304,0,,0,0,,No verified unanimous acceptance of eligible terms,,616.7800780029297,0,0,0,false,0
+T305,0,,0,0,,No verified unanimous acceptance of eligible terms,,564.0596459960938,0,0,0,false,0
+T306,0,,0,0,,No verified unanimous acceptance of eligible terms,,738.6694240112305,0,0,0,false,0
+T307,0,,0,0,,No verified unanimous acceptance of eligible terms,,507.59073400878907,0,0,0,false,0
+T308,0,,0,0,,No verified unanimous acceptance of eligible terms,,1402.4010250244141,0,0,0,false,0
+T309,0,,0,0,,No verified unanimous acceptance of eligible terms,,244.5375650024414,0,0,0,false,0
+T310,1,011101011,3,1,O0005,Three acceptances in final proposal history,1538.0526,1559.0563880004884,0,1,1,true,0
+T311,1,111101101,3,1,O0019,Three acceptances in final proposal history,827.4409,842.7148739624023,0,1,1,true,0
+T312,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0081380004883,0,0,0,false,0
+T313,0,,0,0,,No verified unanimous acceptance of eligible terms,,,0,0,0,missing,0
+T314,0,,1,0,,No verified unanimous acceptance of eligible terms,,1800.0072919921874,0,1,1,false,0
+T315,0,,0,0,,No verified unanimous acceptance of eligible terms,,1234.115798034668,0,0,0,false,0
+T316,0,,0,0,,No verified unanimous acceptance of eligible terms,,380.5136389770508,0,0,0,false,0
+T317,0,,0,0,,No verified unanimous acceptance of eligible terms,,530.8573160400391,0,0,0,false,0
+T318,1,001110010,3,1,O0033,Three acceptances in final proposal history,1402.7642,1437.4857260131837,0,1,1,true,0
+T319,1,111101101,3,1,O0006,Three acceptances in final proposal history,1776.624,1800.028201965332,0,1,1,true,0
+T320,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0059540405273,0,0,0,false,0
+T321,0,,0,0,,No verified unanimous acceptance of eligible terms,,452.35528796386717,0,0,0,false,0
+T322,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0212879638673,0,0,0,false,0
+T323,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0027489624024,0,0,0,false,0
+T324,0,,0,0,,No verified unanimous acceptance of eligible terms,,725.4679799804687,0,0,0,false,0
+T325,0,,0,0,,No verified unanimous acceptance of eligible terms,,535.7390580444336,0,0,0,false,0
+T326,0,,0,0,,No verified unanimous acceptance of eligible terms,,694.7120479736328,0,0,0,false,0
+T327,0,,0,0,,No verified unanimous acceptance of eligible terms,,417.6719039306641,0,0,0,false,0
+T328,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0195059814453,0,0,0,false,0
+T329,0,,1,0,,No verified unanimous acceptance of eligible terms,,674.500908996582,0,1,1,false,0
+T330,1,011001010,3,1,O0008,Three acceptances in final proposal history,817.0428,833.3779609985352,0,1,1,true,0
+T331,0,,2,0,,No verified unanimous acceptance of eligible terms,,1800.0392850341798,0,1,1,false,0
+T332,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0184949340821,0,0,0,false,0
+T333,1,111001100,3,1,O0021,Three acceptances in final proposal history,1615.9655,1650.313955932617,0,1,1,true,0
+T334,0,,0,0,,No verified unanimous acceptance of eligible terms,,,0,0,0,false,0
+T335,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0006059570312,0,0,0,false,0
+T336,1,011101011,3,1,O0024,Three acceptances in final proposal history,389.5067,406.1990219726562,0,1,1,true,0
+T337,0,,0,0,,No verified unanimous acceptance of eligible terms,,1021.1486900024414,0,0,0,false,0
+T338,1,111001100,3,1,O0008,Three acceptances in final proposal history,1173.6742,1215.2943930053711,0,1,1,true,0
+T339,1,011101011,3,1,O0000,Three acceptances in final proposal history,1176.5806,1196.5782810058595,0,1,1,true,0
+T340,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0059909667968,0,0,0,false,0
+T341,0,,0,0,,No verified unanimous acceptance of eligible terms,,1172.326865966797,0,0,0,false,0
+T342,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0526119995118,0,0,0,false,0
+T343,0,,0,0,,No verified unanimous acceptance of eligible terms,,680.3182490234375,0,0,0,false,0
+T344,1,011001010,3,1,O0005,Three acceptances in final proposal history,1611.8114,1626.6619670410157,0,1,1,true,0
+T345,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0178560180664,0,0,0,false,0
+T346,1,111001100,3,1,O0007,Three acceptances in final proposal history,1505.1812,1540.126473022461,0,1,1,true,0
+T347,1,001101010,3,1,O0004,Three acceptances in final proposal history,1024.8563,1040.7208190307617,0,1,1,true,0
+T348,0,,2,0,,No verified unanimous acceptance of eligible terms,,1800.0071489868164,0,1,1,false,0
+T349,0,,0,0,,No verified unanimous acceptance of eligible terms,,810.0570460205079,0,0,0,false,0
+T350,0,,0,0,,No verified unanimous acceptance of eligible terms,,1799.9940970458983,0,0,0,false,0
+T351,0,,0,0,,No verified unanimous acceptance of eligible terms,,373.6248790283203,0,0,0,false,0
+T352,1,111101101,3,1,O0008,Three acceptances in final proposal history,1355.8044,1370.9874129638672,0,1,1,true,0
+T353,0,,0,0,,No verified unanimous acceptance of eligible terms,,,0,0,0,missing,0
+T354,0,,2,0,,No verified unanimous acceptance of eligible terms,,1800.0111559448242,0,1,1,false,0
+T355,1,011001010,3,1,O0010,Three acceptances in final proposal history,1522.5334,1539.412674987793,0,1,1,true,0
+T356,1,001110010,3,1,O0033,Three acceptances in final proposal history,1232.3116,1257.8477470703126,0,1,1,true,0
+T357,0,,0,0,,No verified unanimous acceptance of eligible terms,,1037.8124190063477,0,0,0,false,0
+X0204,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.038966003418,0,0,0,false,0
+X0989,0,,0,0,,No verified unanimous acceptance of eligible terms,,279.80153900146485,0,0,0,false,0
+X1172,0,,0,0,,No verified unanimous acceptance of eligible terms,,509.52428900146487,0,0,0,false,0

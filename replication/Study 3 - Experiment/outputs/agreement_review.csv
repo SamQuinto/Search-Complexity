@@ -1,6 +1,6 @@
-trial,vote_agreement,app_agreement,offer,seconds_after_close,decision
-T239,True,False,011001010,5.194909023925781,"Offer made during negotiation, last acceptance saved after it closed"
-T242,True,False,111001100,,Vote history recovered an offer missing from the final list
-T255,True,False,011001010,,Saved vote events
-T258,True,False,111101101,,Votes on two offers with identical terms
-T268,True,False,011101011,6.266173023925782,"Offer made during negotiation, last acceptance saved after it closed"
+trial,agreement,agreement_offer,votes_for_same_terms,final_list_unanimous,proposal_ids,vote_evidence,last_required_save_s,negotiation_duration_s,late_save,zone_in_final_list,zone_in_event_log,app_flag,discrepancy
+T239,1,011001010,3,1,O0009,Three acceptances in final proposal history,1805.9279,1800.7329879760741,1,1,1,false,1
+T242,1,111001100,3,0,J2,Three acceptances together in an earlier save,1488.5757,1508.6119760131835,0,1,1,false,1
+T255,1,011001010,3,1,O0002,Three acceptances in final proposal history,1434.3696,1454.2875030517578,0,1,1,missing,1
+T258,1,111101101,3,0,J2+J3,Three acceptances across two simultaneous copies of identical terms,1772.9735,1800.0034790039062,0,1,1,false,1
+T268,1,011101011,3,1,O0016,Three acceptances in final proposal history,1806.2845,1800.0183629760743,1,1,1,false,1

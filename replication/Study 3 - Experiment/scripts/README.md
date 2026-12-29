@@ -1,19 +1,15 @@
 # Study 3 code
 
-The [notebook](../03_experiment_replication.ipynb) uses the scripts below. The tables and code can also be opened in the [browser preview](../03_experiment_preview.html).
+[Standalone analysis](replicate.py) · [Notebook](../03_experiment_replication.ipynb) · [Saved results](../outputs/results_table.csv)
 
-| Notebook step | Script | What it does |
-| --- | --- | --- |
-| 1.1–1.2 | [design.py](design.py) | Recreates the original payoff tables, checks the design rules, calculates the two structural measures, ranks the pairs, and scales the selected payoffs for bonuses. |
-| 1.1–1.2 | [negotiation_as_search_model.py](negotiation_as_search_model.py) | Runs simulated negotiations. Start at `prepare_scenario` for offer payoffs and `simulate_once` for the offers and outcome of one run. |
-| Before 2.1 | [deidentify_empirica.py](deidentify_empirica.py) | Makes the de-identified CSVs from the private exports. |
-| 2.1 | [empirica_exports.py](empirica_exports.py) | Combines dated exports and selects the Study 3 sessions. |
-| 2.2 | [prepare_experiment.py](prepare_experiment.py) | Joins group members, offers, and timing and applies the sample rules. The notebook saves the group CSV. |
-| 2.3 | [vote_audit.py](vote_audit.py) and [score_offers.py](score_offers.py) | Check proposals, votes, and payoffs, then save whether each group reached agreement and found the bargaining zone. |
-| 3.1 | [run.py](run.py) | Computes rates, differences, confidence intervals, and p values for the two group samples. |
+Run `python scripts/replicate.py` from the study folder. The notebook calls the same functions, so the two routes use one set of rules. The comments in [replicate.py](replicate.py) follow the three parts of the notebook.
 
-## How search complexity is scored
+| Step | Where to look |
+| --- | --- |
+| Generate the 10,000 structures and rank the pairs | [design.py](design.py) and [negotiation_as_search_model.py](negotiation_as_search_model.py) |
+| Enumerate the payoffs, find the bargaining zone and calculate search complexity | [score_offers.py](score_offers.py) |
+| Check earlier participation and compare votes on the same terms | [data_corrections.py](data_corrections.py) |
+| Assemble the participant and group rows, compute the estimates and draw the figure | [replicate.py](replicate.py) |
+| Execute the notebook and save the HTML preview | [run_notebook.py](run_notebook.py) |
 
-For every possible offer, the code adds each party's points and counts how many parties would receive more than zero. Offers that give everyone positive points form the bargaining zone. The path check starts from those offers and works backwards. It marks a starting offer as reachable if changing one issue increases the number of parties who would accept and leads to an offer already marked. Search complexity is the share of starting offers left unmarked.
-
-The model uses these same payoff tables. On each turn it chooses an earlier offer according to the saved settings, considers changes within the allowed number of issues, and tries the eligible change that gives the proposer the highest payoff. A run for this study stops at the first mutually beneficial offer or on exhaustion of eligible changes. The [simulation settings and results](../materials/design_simulation_counts.csv) include the random starting values for the runs.
+The two other scripts support preparation and verification. [deidentify_empirica.py](deidentify_empirica.py) documents the steps that require the private downloads. They have already been applied. [validate_materials.py](validate_materials.py) checks the participant materials against the payoff calculations. Run `python -m scripts.validate_materials` from the study folder to repeat that check.

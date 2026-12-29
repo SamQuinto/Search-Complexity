@@ -1,4 +1,4 @@
-"""Write one de-identified folder per original Empirica export.
+"""De-identify each private Empirica export, then combine the eligible trials.
 
 Supply consistent replacement IDs and a common time shift for all input ZIPs.
 The export step leaves rows and their order intact. It replaces IDs and removes
@@ -162,3 +162,48 @@ def write_exports(exports, destination, aliases, participant_labels, shift_ms, i
                 writer = csv.DictWriter(file, fieldnames=fields, lineterminator='\n')
                 writer.writeheader()
                 writer.writerows({field: scrub(field, row[field], row) for field in fields} for row in rows)
+
+
+def combine_for_release(folders, eligible, destination):
+    """Combine the de-identified tables before publishing the study.
+
+    This step requires the original exports after the privacy edits above.
+    The public replication begins with its output. Supply folders in time
+    order and the set of eligible group IDs from the eligibility review.
+    """
+    names = ('game', 'player', 'playerGame', 'round', 'playerRound',
+             'stage', 'playerStage', 'batch')
+    merged = {name: {} for name in names}
+    for folder in folders:
+        for name in names:
+            path = Path(folder) / (name + '.csv')
+            if not path.exists():
+                continue
+            with path.open(encoding='utf-8-sig', newline='') as stream:
+                # A later download can include votes missing from an earlier one.
+                # Matching by ID also preserves separate proposals with equal terms.
+                for row in csv.DictReader(stream):
+                    merged[name][row['id']] = row
+
+    players = {r['playerID'] for r in merged['playerGame'].values() if r['gameID'] in eligible}
+    batches = {merged['game'][key]['batchID'] for key in eligible}
+    keys = {'game': eligible, 'player': players, 'batch': batches}
+    included = {}
+    for name in names:
+        rows = []
+        for key, row in sorted(merged[name].items()):
+            keep = key in keys[name] if name in keys else row.get('gameID') in eligible
+            if not keep:
+                continue
+            # Expand nested JSON into lists and dictionaries for direct inspection.
+            # Retain the original field names and empty scalar fields.
+            for field in ('proposalHistory', 'heartbeat', 'quitLog', 'roleScoresheet',
+                          'treatment', 'urlParams'):
+                if field in row:
+                    row[field] = unpack(row[field], [] if field in ('proposalHistory', 'heartbeat', 'quitLog') else {})
+            rows.append(row)
+        included[name] = rows
+    if {r['id'] for r in included['game']} != set(eligible):
+        raise ValueError('Missing eligible trial in the original downloads.')
+    Path(destination).write_text(json.dumps(included, ensure_ascii=False, indent=2) + '\n',
+                                 encoding='utf-8', newline='\n')

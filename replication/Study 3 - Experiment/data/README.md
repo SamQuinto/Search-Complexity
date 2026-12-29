@@ -1,42 +1,68 @@
-# Study 3 data
+# Study 3 data · A guide to checking the analysis
 
-Start with the [replication notebook](../03_experiment_replication.ipynb). [Part 2](../03_experiment_replication.ipynb#data-preparation) shows how to combine the Empirica tables. [Part 3](../03_experiment_replication.ipynb#outcomes) shows the results.
+[Notebook](../03_experiment_replication.ipynb) · [Study guide](../README.md) · [Results](../outputs/results_table.csv)
 
-| File | What's in it |
+## 1. Reconstruct the sample
+
+Start with [eligibility.csv](eligibility.csv). The 1,580 entries are unique Empirica game IDs, including unfilled places and test sessions. They do not represent 1,580 completed negotiations. Apply these checks in order.
+
+| Check | Groups remaining |
+| --- | ---: |
+| Three distinct study participants, excluding developer links | 585 |
+| A session end or a documented interruption | 563 |
+| Evidence of role access for all three members | 358 |
+| No one who participated on an earlier visit | 354 |
+
+A participant counts as having opened the materials when `hasSeenReadRoleModal` is true. In seven cases the opening was missing. We inferred access from the combination of a **Let’s Go** click during negotiation, the assigned role and payoff table being available, and a proposal or response. Filter [participant_checks.csv](../outputs/participant_checks.csv) to `role_opening = inferred` to identify those people.
+
+### How to check earlier participation
+
+We matched Prolific IDs across the available pilot and main downloads before replacing the IDs with study codes. [prior_exposure.csv](prior_exposure.csv) lists earlier visits with evidence of a role opening, a check-in during negotiation, a proposal, a response or attributable speech among otherwise eligible groups. Only evidence about the returning person counts. Each row identifies the **later** trial. Two people in T082 had earlier visits, so count distinct trial IDs.
+
+- Mark a row if `offer_or_response` or `verified_sentence` equals 1. Exclude its later trial. The four IDs are **X0025, X0271, X0776 and X0898**. X0025 made one earlier offer. X0271 rejected one earlier proposal and X0776 rejected three. X0898 made one proposal and rejected two in T155. Keep T155 and exclude the later trial. The last column gives the time in seconds from the start of the earlier negotiation to the first proposal the returning person made or answered.
+- Keep T082, T200 and T321. Four people had accessed pilot role materials without verified participation in a negotiation. Some made preparation notes. T193 had an earlier browser check-in without a verified action.
+- Keep X0204, X0989 and X1172. We previously excluded these groups using role access and a live check-in. The earlier offers and responses do not establish participation by the returning people. No sentence was attributed to either returning participant in the first two pilots. The available audio for X1172’s earlier pilot could not be linked to a particular speaker.
+
+A zero for speech means we could not verify a sentence by that participant. It does not establish silence. The leading letter of a trial ID carries no inclusion rule. The [main guide](../README.md) explains when and why we chose this interpretation.
+
+**Interruptions.** [interruptions.csv](interruptions.csv) lists 11 groups affected by the same interruption. Ten have no negotiation start. T255 has all three submissions and votes. In the JSON, a timestamp beside a false flag may reflect when the flag was first created. Use the flag itself before interpreting the timestamp.
+
+## 2. Read the source data
+
+[empirica.json](raw/empirica.json) contains one copy of each eligible game and the linked Empirica tables. The [preparation script](../scripts/deidentify_empirica.py) shows the privacy edits and how the rows were combined. Identifiers were replaced, dates shifted together, and free text, media links, credentials and private fields removed. Nested lists such as `proposalHistory` are expanded for reading. The shifted calendar dates have no substantive meaning.
+
+| Table | What to look for |
 | --- | --- |
-| [Dated Empirica exports](raw/) | One folder per original export. The CSVs include groups, participants, offers, votes and stages, including rows left out of the analysis. |
-| [Export list](empirica_exports.json) | The order of the downloads, their role in the merge, and the start of the experiment on the de-identified timeline. |
-| [Earlier participation](prior_exposure.csv) | One row for each group with a returning participant. The last column shows whether excluding that group changes the sample. |
-| [Eligibility and activity checks](analysis_evidence.json) | Earlier exposure, documented interruptions, and activity confirmed separately from saved offers and votes. |
-| [Vote event times](vote_timing_evidence.json) | De-identified event times for offers with saved unanimous acceptance. |
-| [Saved votes for review](agreement_review_evidence.json) | Votes and timing used to check recording errors. The [participant reports](participant_reports.csv) give the messages and their times. |
-| [Group checks](../outputs/group_checks.csv) | One row per group in the Empirica data with the eligibility and activity checks. |
-| [Scored groups](processed/trials.csv) | One row per group considered for analysis, with its offer history, eligibility checks, and outcomes. `vote_agreement` is the agreement outcome used in the notebook. |
-| [Results](../outputs/comparisons.csv) | Counts, rates, differences, intervals, and tests. |
-| [Agreement cross-check](../outputs/agreement_vote_checks.csv) | Group-level vote and app outcomes, and the evidence for the vote decision. [Overall rates](../outputs/agreement_vote_rate_comparison.csv) |
+| `game` | `id` is the trial. `3-party-easy` means low complexity and `3-party-hard` means high complexity. |
+| `playerGame` and `player` | Join `gameID` to the trial and `playerID` to the player's `id`. A P code identifies a visit. An S code identifies a participant. |
+| `round` | Each group's final `proposalHistory`, with choices, proposer and `initialVotes`. The app's separate outcome is `agreementReached`. |
+| `stage` and `playerStage` | Start, end and individual submission times. Use the stage named `Time To Negotiate`. |
+| `batch` and `playerRound` | The collection batch and links between people and rounds. |
 
-## Combine the original exports
+[Speech checks](speech_checks.csv) supply times for 22 people whose participation was established from speech. We checked the speaker and the negotiation interval before including a sentence. Personal transcripts and the private ID key are withheld. These annotations and earlier participation checks are supplied inputs. The public data allow a reader to reproduce the decisions but cannot independently identify a speaker in private footage.
 
-The folder dates are the UTC export times. We keep each export's rows in its own folder. The [de-identification script](../scripts/deidentify_empirica.py) replaces IDs, removes fields with personal text, media links and private server data, and shifts saved times by the same amount. Time intervals are preserved.
+## 3. Check offers and votes
 
-The [merge script](../scripts/empirica_exports.py) uses the latest saved row for each ID. The script then selects the two experimental treatments from the start of Study 3. The notebook applies the group eligibility rules and writes the group CSV after this step.
+Import `terms`, `proposal` in the payoff table and `agreement_offer` as **text** to preserve leading zeroes. A blank vote means no vote was available in that save.
 
-The [saved vote evidence](agreement_review_evidence.json) gives vote updates from the Empirica event log used to check agreement. The [participant reports](participant_reports.csv) describe the technical problems.
+1. Open [proposals.csv](processed/proposals.csv). This is the final proposal list, with one row per proposal. A, B and C are the three roles. Match the trial to its condition using [trials.csv](processed/trials.csv).
+2. Read the choices in the order in [payoff_inputs.json](../materials/payoff_inputs.json). A zero includes a feature, a one leaves it out, and omitted features are excluded. Add the nine values separately for each party. Alternatively, match both condition and the nine digits in [joint_payoffs.csv](processed/joint_payoffs.csv). All three amounts must be positive.
+3. Find proposals made during the negotiation with `accept` from all three parties. This gives **99 groups**. The proposer counts once. The additional evidence below explains why the final count is **101**.
+4. For discovery, count any group with a positive offer for all three in the final list or one verified through agreement. The broader check in [sensitivity.csv](../outputs/sensitivity.csv) also counts T078 and T188, whose event histories contain beneficial proposals missing from the final list without three acceptances.
 
-## How to check earlier participation
+### How to read vote_events.csv
 
-We matched Prolific IDs across sessions before removing the IDs. The [earlier participation CSV](prior_exposure.csv) lets you apply those matches without running Python. Repeating the identity match itself requires the private source files.
+[Vote events](vote_events.csv) come from the server's earlier saves of the proposal history. We retained changes in votes on mutually beneficial terms, keeping the earliest save of each distinct vote pattern per proposal. Times are seconds since negotiation began. The `J` labels identify proposals within the event file. The `O` labels identify proposals in the final list. Match across files by trial, terms, proposer and proposal time. Do not count repeated versions as additional votes.
 
-1. Open [group_checks.csv](../outputs/group_checks.csv). Keep groups with three distinct study participants, a closed session and `opened_instructions = 3`. This last field counts participants with evidence of role access, including the alternative evidence described in Section 2.2 of the notebook.
-2. Match the `group` column to [prior_exposure.csv](prior_exposure.csv). Each match should have `prior_exposure = True` in the group checks. Exclude the later group. A participant’s first group stays eligible if it meets the other requirements.
-3. Compare the matches with the column `exclusion_changes_sample` in the earlier participation CSV. A group already excluded for lack of role access cannot reduce the sample again.
+| Trial | Evidence to inspect | How we count it |
+| --- | --- | --- |
+| T242 | J2 at 1,488.58 seconds, before the session ended at 1,508.61 seconds | A, B and C accepted together. The final list lost this proposal. |
+| T258 | J2 from C and J3 from B. The saves at 1,771.58 and 1,772.97 seconds concern the same terms. | C accepted one copy. A and B accepted the other. The final list retained B’s copy. |
 
-### How to read the earlier participation CSV
+For a split vote we look for two different proposers, identical choices and votes saved within 60 seconds of one another. Each proposer must accept their own proposal, the two saves must cover all three roles, and the final list must retain one matching set of votes. T064 illustrates why simply adding votes across saves would be misleading. The same person made both proposals there.
 
-In a yes or no column, 1 means yes and 0 means no evidence was found. Each row describes one later group. We omit individual identifiers.
+The [vote checks](../outputs/agreement_vote_checks.csv) compare each decision with the app flag. The [five discrepancies](../outputs/agreement_review.csv) include two late saves and one missing app flag. [Participant reports](participant_reports.csv) are quoted as supplied, with masked identifiers. Neither participant claims nor payment information determine agreement.
 
-- **Where did the earlier exposure occur?** `earlier_study` identifies the pilot or main experiment. `earlier_main_group` links to the first group when both sessions were in the main experiment. Pilot groups have no main experiment ID.
-- **What did the returning participant do?** The three earlier activity columns show whether they opened their role materials, checked in during negotiation, or made an offer or voted. An offer or vote qualifies in any session. An earlier role opening qualifies in the main experiment. In a pilot, a role opening also needs a live check-in if there was no offer or vote. Waiting for a match alone never qualifies.
-- **Does this change the sample?** `members_with_role_access_now` counts members of the later group with evidence of role access. `exclusion_changes_sample = 1` identifies groups that met the other requirements. Five of the twelve groups had fewer than three members with role access. The remaining seven are the only exclusions that change the sample.
+## 4. Recalculate the table
 
-For example, X0898 includes someone who had already opened their materials and participated in T155. We keep T155 and exclude X0898. The preregistration rules out earlier pilot participants. Keeping the first appearance in the main experiment is a separate decision to avoid counting the same person twice.
+Use the [spreadsheet steps](../README.md#reproduce-the-table-without-python) and the [formulas](../METHODS.md). The [scored trial file](processed/trials.csv) has the six essential fields first. `itt` and `negotiation_active` indicate which sample includes the group. `agreement` and `bargaining_zone_reached` are the two binary outcomes. For each, 1 means yes and 0 means no.

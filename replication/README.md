@@ -31,3 +31,7 @@ python3.12 -m venv .venv
 ```
 
 Add `1`, `2`, or `3` to the last command to run just that study. The run saves updated notebooks and browser previews in the study folders. To run a notebook interactively, open it from its study folder and select this Python environment.
+
+## Study 3 without Jupyter
+
+You can also reproduce the experimental results with the [commented Python script](<Study 3 - Experiment/scripts/replicate.py>). After installing the libraries above, run `python "Study 3 - Experiment/scripts/replicate.py"` from this folder. For a spreadsheet check, start with the [sample and vote decisions](<Study 3 - Experiment/README.md>) and [the final table](<Study 3 - Experiment/outputs/results_table.csv>).
