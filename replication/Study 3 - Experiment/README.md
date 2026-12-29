@@ -29,6 +29,8 @@ The [earlier participation file](data/prior_exposure.csv) shows which visits met
 
 ## Why check the votes separately?
 
+[`empirica.json`](data/raw/empirica.json) contains the final proposal lists. [`tajriba.json`](data/raw/tajriba.json) contains the de-identified history of those lists. Both analysis routes use [`rebuild_votes.py`](scripts/rebuild_votes.py) to recreate [`vote_events.csv`](data/vote_events.csv) from these files. You can independently check the CSV by running `python scripts/rebuild_votes.py --check` from the Study 3 folder.
+
 Empirica’s final list of proposals can differ from what the server saved during the negotiation. Part 2 of the [notebook](03_experiment_replication.ipynb) and Part 2 of the [Python script](scripts/replicate.py) both apply the following checks to every group. We determine agreement from the votes before looking at the app flag. [Five groups](outputs/agreement_review.csv) differ from a count of explicit app flags. Two of them require information beyond the final list.
 
 - **T242.** All three acceptances appear together on offer `111001100` in an earlier save. A later save omits that proposal.

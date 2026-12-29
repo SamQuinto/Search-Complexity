@@ -734,6 +734,10 @@ def main():
     points, zones = make_payoffs(design)
     tables, eligibility, previous = load_inputs()
     groups, offers = prepare_groups(tables, points)
+    # Part 2.3. Rebuild the earlier votes before scoring. The server kept a
+    # list after each update. Its last list must match the final export.
+    from scripts.rebuild_votes import rebuild_votes
+    rebuild_votes(tables)
     trials, audit = score_groups(groups, offers, zones)
     results = results_from_csv()
     print('Table 1. Agreement and bargaining zone discovery')

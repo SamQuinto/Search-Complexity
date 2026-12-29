@@ -207,3 +207,105 @@ def combine_for_release(folders, eligible, destination):
         raise ValueError('Missing eligible trial in the original downloads.')
     Path(destination).write_text(json.dumps(included, ensure_ascii=False, indent=2) + '\n',
                                  encoding='utf-8', newline='\n')
+
+
+def write_proposal_updates(journals, destination, round_ids, aliases, shift_ms, issues, public):
+    """Prepare data/raw/tajriba.json from private server backups.
+
+    Supply the same ID substitutions, issue names and date shift as above.
+    round_ids maps original round IDs to eligible trial labels. 'public' is
+    the de-identified empirica.json just produced by the preceding step.
+    Neither the private backups nor the ID key belong in the download.
+    """
+    published = {row['gameID']: row for row in public['round']}
+    if set(round_ids.values()) != set(published) or len(round_ids) != len(published):
+        raise ValueError('Expected exactly one round per eligible trial.')
+
+    # Retain every proposal list. Multiple backups can contain the same event.
+    # Do not filter by votes, payoff, agreement, or the end of the negotiation.
+    saves = defaultdict(dict)
+    for path in journals:
+        with Path(path).open('rb') as stream:
+            for line in stream:
+                if b'"proposalHistory"' not in line:
+                    continue
+                event = json.loads(line).get('obj', {})
+                trial = round_ids.get(event.get('nodeID'))
+                if not trial or event.get('key') != 'proposalHistory':
+                    continue
+                history = unpack(event['val'], [])
+                if not isinstance(history, list):
+                    raise ValueError(f'Unexpected proposal list in {trial}')
+                when = shift_time(event['createdAt'], shift_ms)
+                if saves[trial].setdefault(when, history) != history:
+                    raise ValueError(f'Conflicting copies of a save in {trial}')
+
+    # Never copy a complete server event. Only keep structured choices, votes
+    # and times. The user and server IDs, names and other fields stay private.
+    def safe_offer(o, labels):
+        who = aliases[o['submittedBy']]
+        t = o['timestamp'] + shift_ms
+        choices = o['options']
+        if not set(choices) <= set(issues) or not all(type(v) is int and v in (0, 1)
+                                                     for v in choices.values()):
+            raise ValueError('Unexpected proposal options')
+        row = dict(id=labels[o['id']], submittedBy=who, timestamp=t, options=choices)
+        if 'agreedAt' in o:
+            row['agreedAt'] = o['agreedAt'] + shift_ms
+        for key in ('initialVotes', 'finalVotes'):
+            if key in o:
+                votes = o[key] or {}
+                if not set(votes.values()) <= VOTES:
+                    raise ValueError('Unexpected vote')
+                row[key] = {aliases[p]: v for p, v in votes.items()}
+        return row
+
+    output = {}
+    for trial, rd in sorted(published.items()):
+        # Reuse the O IDs from the final list by matching proposer and time.
+        # Give proposals absent from that list their own H IDs. Keep distinct
+        # submissions separate even if all nine choices are the same.
+        existing = {(o['submittedBy'], o['timestamp']): o['id'] for o in rd['proposalHistory']}
+        updates = sorted(saves[trial].items(), key=lambda pair: datetime.fromisoformat(pair[0]))
+        labels = {}
+        extra = 0
+        for _, offers in updates:
+            for o in offers:
+                if o['id'] in labels:
+                    continue
+                label = existing.get((aliases[o['submittedBy']], o['timestamp'] + shift_ms))
+                if label is None:
+                    extra += 1
+                    label = f'H{extra:04d}'
+                labels[o['id']] = label
+        if len(set(labels.values())) != len(labels):
+            raise ValueError(f'Proposals with indistinguishable labels in {trial}')
+
+        # An update repeats the entire list even when only one vote changes.
+        # Store identical versions once. The ordered references reconstruct
+        # the full list at each save, including omissions and reappearances.
+        keys, versions, history = {}, {}, []
+        for when, offers in updates:
+            sequence = []
+            for o in offers:
+                copy = safe_offer(o, labels)
+                signature = json.dumps(copy, sort_keys=True, separators=COMPACT)
+                version = keys.setdefault(signature, f'V{len(keys) + 1}')
+                versions[version] = copy
+                sequence.append(version)
+            history.append(dict(createdAt=when, proposalHistory=sequence))
+        output[trial] = dict(nodeID=rd['id'], versions=versions, updates=history)
+
+    # Keep one version or save per line to make individual events easy to find.
+    def encode(row):
+        return json.dumps(row, separators=COMPACT, allow_nan=False)
+    with Path(destination).open('w', encoding='utf-8', newline='\n') as stream:
+        stream.write('{\n')
+        for i, (trial, data) in enumerate(output.items()):
+            if i:
+                stream.write(',\n')
+            stream.write(encode(trial) + ': {\n"nodeID":' + encode(data['nodeID']) + ',\n')
+            stream.write('"versions":{\n' + ',\n'.join(
+                encode(k) + ':' + encode(v) for k, v in data['versions'].items()))
+            stream.write('\n},\n"updates":[\n' + ',\n'.join(map(encode, data['updates'])) + '\n]}')
+        stream.write('\n}\n')

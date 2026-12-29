@@ -50,6 +50,24 @@ Import `terms`, `proposal` in the payoff table and `agreement_offer` as **text**
 3. Find proposals made during the negotiation with `accept` from all three parties. This gives **99 groups**. The proposer counts once. The additional evidence below explains why the final count is **101**.
 4. For discovery, count any group with a positive offer for all three in the final list or one verified through agreement. Two other groups, T078 and T188, had beneficial proposals in earlier saves only, without three acceptances. The final-list rule omits these from the discovery count. This limitation affects discovery and leaves the agreement coding unchanged.
 
+### Where the earlier votes come from
+
+[`raw/tajriba.json`](raw/tajriba.json) contains the de-identified `proposalHistory` updates from the Empirica server logs for the main study. We removed duplicate copies of each save across backups. We kept each ordered list, including proposals that disappeared, proposals that gave someone zero or negative points, and votes to reject. There are 12,119 lists across 340 of the 354 groups. The other 14 have no saved lists. The private server logs contain identifying information, so only the relevant fields are shared.
+
+The file uses the same anonymous player labels and date shift as `empirica.json`. Each group has a round ID (`nodeID`), a list of `updates` in time order and a set of `versions`. Each update gives the save time and the ordered `proposalHistory`. To keep the download small, we store each distinct version of a proposal once and refer to it by a V label each time it appears. The proposal ID stays the same when its votes change. O labels match the final list. H labels identify proposals absent from that list. All labels for proposals and versions are local to the group.
+
+**Check T242 by hand.** In `raw/tajriba.json`, find `"T242":`. The next-to-last update ends in `V57`. Look up `V57` under this group’s `versions`. It shows proposal `H0008` with three `accept` entries in `initialVotes`. In the last update, position 12 points to `V56`, a different proposal. For a table of those changes, run the second command below or open Section 2.3.2 of the notebook.
+
+From the Study 3 folder, the first command verifies the supplied CSV without changing it. The second also prints every save that reached position 12 in T242. The third rebuilds the CSV even if it is missing.
+
+```sh
+python scripts/rebuild_votes.py --check
+python scripts/rebuild_votes.py --check --trial T242 --position 12
+python scripts/rebuild_votes.py
+```
+
+The [rebuilding script](../scripts/rebuild_votes.py) checks that the last saved list for every group matches `empirica.json`, uses the points assigned to each person and reads the issue order from [payoff_inputs.json](../materials/payoff_inputs.json). It does not use any group’s agreement outcome.
+
 ### How to read vote_events.csv
 
 [Vote events](vote_events.csv) come from the server's earlier saves of the proposal history. We retained changes in votes on mutually beneficial terms, keeping the earliest save of each distinct vote pattern per proposal. Times are seconds since negotiation began. The `J` labels identify proposals within the event file. The `O` labels identify proposals in the final list. Match across files by trial, terms, proposer and proposal time. Do not count repeated versions as additional votes.
