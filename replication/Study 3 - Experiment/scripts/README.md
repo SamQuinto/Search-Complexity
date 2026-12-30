@@ -8,7 +8,7 @@ Run `python scripts/replicate.py` from the study folder. The notebook and script
 | --- | --- |
 | Generate the 10,000 structures and rank the pairs | [design.py](design.py) and [negotiation_as_search_model.py](negotiation_as_search_model.py) |
 | Enumerate the payoffs, find the bargaining zone and calculate search complexity | [score_offers.py](score_offers.py) |
-| Recreate `vote_events.csv` from the two de-identified Empirica files | [rebuild_votes.py](rebuild_votes.py), called by both routes. Use `python scripts/rebuild_votes.py --check` for a comparison without writing files. |
+| Recreate `vote_events.csv` from the final export and earlier server saves | [rebuild_votes.py](rebuild_votes.py), called by both routes. Use `python scripts/rebuild_votes.py --check` for a comparison without writing files. |
 | Check earlier participation, role access and votes on the same terms | Part 2 of the [notebook](../03_experiment_replication.ipynb) or [script](replicate.py) |
 | Produce Table 1, pool the seven waves and estimate six indirect associations in both samples | Part 3 of either version |
 | Draw Figure 1 and display the supplementary tables | [Notebook](../03_experiment_replication.ipynb) |

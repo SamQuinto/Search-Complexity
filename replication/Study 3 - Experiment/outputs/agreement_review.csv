@@ -1,6 +1,6 @@
-trial,agreement,agreement_offer,votes_for_same_terms,final_list_unanimous,proposal_ids,vote_evidence,last_required_save_s,negotiation_duration_s,late_save,zone_in_final_list,zone_in_event_log,app_flag,discrepancy
-T239,1,011001010,3,1,O0009,Three acceptances in final proposal history,1805.9279,1800.7329879760741,1,1,1,false,1
-T242,1,111001100,3,0,J2,Three acceptances together in an earlier save,1488.5757,1508.6119760131835,0,1,1,false,1
-T255,1,011001010,3,1,O0002,Three acceptances in final proposal history,1434.3696,1454.2875030517578,0,1,1,missing,1
-T258,1,111101101,3,0,J2+J3,Three acceptances across two simultaneous copies of identical terms,1772.9735,1800.0034790039062,0,1,1,false,1
-T268,1,011101011,3,1,O0016,Three acceptances in final proposal history,1806.2845,1800.0183629760743,1,1,1,false,1
+case,trial,gameID,roundID,app_flag,agreement_offer,agreement,votes_for_same_terms,final_list_unanimous,proposal_ids,vote_evidence,last_required_save_s,negotiation_duration_s,late_save,zone_in_final_list,zone_in_event_log,discrepancy
+1,T239,01M89QGRXZRH5SCC2561DZGFZZ,01M8A93T7FC3B9SJJBJR2BZ4JA,false,011001010,1,3,1,1795643549654-01M8A8X1CY3EMW7FBWMTPVJ2J7,Three acceptances in final proposal history,1805.9279,1800.73298828125,1,1,1,1
+2,T242,01M8CKT1Z6Q08335R5WCW67NBE,01M8CQVVF84KCYAWV0TFRCFE71,false,111001100,1,3,0,1795725744301-01M8CQC734CXRASA9Z9JJETT5F,Three acceptances together in an earlier save,1488.5757,1508.611975830078,0,1,1,1
+3,T255,01M8EEY1XCK57M9YN87DZ4ZVFQ,01M8EGD1VA08WTXTCQHWDDVBAQ,missing,011001010,1,3,1,1795784983570-01M8EG0W54FP79TMW5SXM2B2VP,Three acceptances in final proposal history,1434.3696,1454.2875029296874,0,1,1,1
+4,T258,01M87B9SFWZW7PK9RQJHE4MNWS,01M87F1VJ8K936BXM72E8KK30V,false,111101101,1,3,0,1795549067483-01M87ENMDDYMPPNJTR76RMV27B+1795549072352-01M87EMQFYDMYVXEZP6P52FGSV,Three acceptances across two proposals with identical terms,1772.9735,1800.0034790039062,0,1,1,1
+5,T268,01M8CKT1MPK3AEF3G2ZWX8VW0N,01M8CQA0P393SEAZ71CZN4W8R3,false,011101011,1,3,1,1795725507814-01M8CPS7RAHCPRM9B017WG12T1,Three acceptances in final proposal history,1806.2845,1800.0183630371093,1,1,1,1

@@ -136,10 +136,18 @@ def load_inputs():
     for name, rows in tables.items():
         if len({r['id'] for r in rows}) != len(rows):
             raise ValueError(f'Duplicate ID in {name}.')
-    if {r['id'] for r in tables['game']} != keep:
-        raise ValueError('Groups in the JSON differ from the eligibility calculation.')
+    # T268 is a short label for a game, never a replacement for its ID.
+    # Require the same one-to-one pairing in the eligibility file and JSON.
+    expected = eligibility.set_index('trial').gameID.to_dict()
+    games = {r['trial']: r['id'] for r in tables['game']}
+    if (len(games) != len(tables['game']) or set(games) != keep or
+            any(games[t] != expected[t] for t in keep)):
+        raise ValueError('Check the game IDs against the eligibility file.')
+    for table in ('round', 'stage', 'player', 'playerGame', 'playerStage', 'playerRound'):
+        if any(games[r['trial']] != r['gameID'] for r in tables[table]):
+            raise ValueError(f'Game ID and group label disagree in {table}.')
     arms = eligibility.set_index('trial').condition.to_dict()
-    if any(arms[r['id']] != CONDITIONS[r['treatmentName']] for r in tables['game']):
+    if any(arms[r['trial']] != CONDITIONS[r['treatmentName']] for r in tables['game']):
         raise ValueError('Check the experimental condition in the screening file.')
     return tables, eligibility, previous
 
@@ -247,7 +255,7 @@ def check_member(person, key, arm, points, actors, sentences, start, end):
 
 # 2.2.3. Keep one row per group and save the underlying offers.
 def assemble_groups(tables, points):
-    # The visit ID links the player to their submissions. The participant
+    # Empirica player IDs link people to submissions. The participant
     # alias stays the same across visits, allowing a separate uniqueness test.
     people = {p['id']: p for p in tables['player']}
     if len(set(p['participantIdentifier'] for p in people.values())) != len(people):
@@ -259,18 +267,20 @@ def assemble_groups(tables, points):
     for row in pd.read_csv(DATA / 'speech_checks.csv').itertuples():
         speech[row.trial][row.player] = row.sentence_seconds_from_negotiation_start
     groups, raw_offers, participant_rows = [], defaultdict(list), []
-    for game in sorted(tables['game'], key=lambda row: row['id']):
-        key = game['id']
+    for game in sorted(tables['game'], key=lambda row: row['trial']):
+        # Join the original tables by game ID. Use the short label to find
+        # the speech checks, interruptions and group in the results table.
+        gid, key = game['id'], game['trial']
         arm = CONDITIONS[game['treatmentName']]
-        players = [people[r['playerID']] for r in links[key]]
+        players = [people[r['playerID']] for r in links[gid]]
         roles = {p['id']: p['roleName'][-1] for p in players}
         if len(players) != 3 or set(roles.values()) != set('ABC') or game['start'] != 'true':
             raise ValueError(f'Check the three assigned roles in {key}.')
         if not (game['ended'] == 'true' or key in gaps):
             raise ValueError(f'No session end or interruption in {key}.')
-        start, end = read_window(game, stages[key], submits[key], gaps.get(key))
+        start, end = read_window(game, stages[gid], submits[gid], gaps.get(key))
         duration = (end - start)/1000 if start is not None else None
-        round_row, = rounds[key]
+        round_row, = rounds[gid]
         actors, raw_offers[key] = offer_history(
             round_row['proposalHistory'], roles, points, start, end)
         if not set(speech[key]) <= set(roles) or not actors <= roles.keys():
@@ -281,7 +291,8 @@ def assemble_groups(tables, points):
         # All eligible groups contribute to ITT, including interrupted groups.
         # Only the secondary comparison requires three participating members.
         members = len(actors | set(speech[key]))
-        groups.append(dict(trial=key, condition=arm, itt=1, negotiation_active=int(members==3),
+        groups.append(dict(trial=key, gameID=gid, roundID=round_row['id'],
+                           condition=arm, itt=1, negotiation_active=int(members==3),
                            negotiating_members=members, interruption=int(key in gaps),
                            negotiation_started=int(start is not None), duration_s=duration,
                            app_flag=round_row['agreementReached'] or 'missing',
@@ -308,9 +319,11 @@ def prepare_groups(tables, points):
 
 # 2.3.1. Decide agreement from the terms and votes alone.
 def identical_terms(saved, submitted):
-    # If two people submit identical terms, Empirica can divide their votes
-    # between two proposal IDs. T258 illustrates the rule. C accepted one copy,
-    # A and B the other. We apply the same check in every group.
+    # This is our interpretation of “same offer”. We test it only when no
+    # single save contains three yes votes together. Two different people
+    # must have submitted the same nine choices. We never add the votes
+    # from successive versions of ONE proposal. A later vote can change.
+    # In T258, C accepted one copy and A and B accepted the other.
     for a, b in combinations(saved, 2):
         if a['terms'] != b['terms'] or a['proposal'] == b['proposal']:
             continue
@@ -372,7 +385,7 @@ def agreement_check(offers, journal, zone, duration):
             a, b = pair
             accepted, ids = a['terms'], a['proposal'] + '+' + b['proposal']
             when = max(a['saved_s'], b['saved_s'])
-            evidence = 'Three acceptances across two simultaneous copies of identical terms'
+            evidence = 'Three acceptances across two proposals with identical terms'
 
     # The app can show a different outcome even for groups with three votes.
     # Keep a time flag to document when the server saved the last vote.
@@ -409,7 +422,14 @@ def score_groups(groups, offers, zones):
     audit = pd.DataFrame(decisions)
     audit = audit[['trial'] + [col for col in audit if col!='trial']]
     save(audit, OUTPUT / 'agreement_vote_checks.csv')
-    save(audit.loc[audit.discrepancy.eq(1)], OUTPUT / 'agreement_review.csv')
+    # Give readers both identifiers on each of the five rows. The number
+    # labels the case in the notebook and has no effect on classification.
+    review = audit.loc[audit.discrepancy.eq(1)].merge(
+        groups[['trial', 'gameID', 'roundID']], on='trial', validate='one_to_one')
+    review = review.sort_values('trial')
+    review.insert(0, 'case', range(1, len(review) + 1))
+    first = ['case', 'trial', 'gameID', 'roundID', 'app_flag', 'agreement_offer']
+    save(review[first + [k for k in review if k not in first]], OUTPUT / 'agreement_review.csv')
 
     # Discovery uses the final proposals plus a proposal verified by agreement.
 

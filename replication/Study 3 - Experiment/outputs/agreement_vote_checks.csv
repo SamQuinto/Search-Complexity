@@ -1,355 +1,355 @@
 trial,agreement,agreement_offer,votes_for_same_terms,final_list_unanimous,proposal_ids,vote_evidence,last_required_save_s,negotiation_duration_s,late_save,zone_in_final_list,zone_in_event_log,app_flag,discrepancy
-T001,1,001011010,3,1,O0006,Three acceptances in final proposal history,1657.8332,1692.779058959961,0,1,1,true,0
-T002,1,001011010,3,1,O0015,Three acceptances in final proposal history,1770.2806,1790.3933850097656,0,1,1,true,0
-T003,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0010990600586,0,0,0,false,0
-T004,1,001101010,3,1,O0007,Three acceptances in final proposal history,1773.0334,1793.0326240234374,0,1,1,true,0
-T005,1,111101101,3,1,O0013,Three acceptances in final proposal history,1409.6792,1424.560059020996,0,1,1,true,0
+T001,1,001011010,3,1,1795702183156-01M8C0YACK9KMH0CZ2CN1EKAFC,Three acceptances in final proposal history,1657.8332,1692.7790593261718,0,1,1,true,0
+T002,1,001011010,3,1,1795794321583-01M8ERN38RS5KBJN98XFNW7Z5T,Three acceptances in final proposal history,1770.2806,1790.3933850097656,0,1,1,true,0
+T003,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0010988769532,0,0,0,false,0
+T004,1,001101010,3,1,1795717133536-01M8CEQMK1DATBAQ2NA5VEKQGK,Three acceptances in final proposal history,1773.0334,1793.0326240234374,0,1,1,true,0
+T005,1,111101101,3,1,1795886510140-01M8HH0CY98332MJEC2Z9VKJT0,Three acceptances in final proposal history,1409.6792,1424.5600590820313,0,1,1,true,0
 T006,0,,0,0,,No verified unanimous acceptance of eligible terms,,1083.6129799804687,0,0,0,false,0
-T007,0,,0,0,,No verified unanimous acceptance of eligible terms,,955.487283996582,0,0,0,false,0
-T008,1,001101010,3,1,O0003,Three acceptances in final proposal history,984.6089,1004.3291380004882,0,1,1,true,0
-T009,0,,0,0,,No verified unanimous acceptance of eligible terms,,895.4407630004882,0,0,0,false,0
-T010,1,001101010,3,1,O0017,Three acceptances in final proposal history,710.6265,744.6279050292969,0,1,1,true,0
-T011,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0061530151368,0,0,0,false,0
-T012,1,111101110,3,1,O0018,Three acceptances in final proposal history,1491.3723,1514.0645139770509,0,1,1,true,0
-T013,1,111001100,3,1,O0010,Three acceptances in final proposal history,1789.634,1800.3226369628906,0,1,1,true,0
-T014,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0010379638672,0,0,0,false,0
-T015,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.2583470458985,0,0,0,false,0
-T016,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.3376279907227,0,0,0,false,0
-T017,0,,0,0,,No verified unanimous acceptance of eligible terms,,191.05823400878907,0,0,0,false,0
-T018,1,111101110,3,1,O0008,Three acceptances in final proposal history,1372.9101,1392.9058720092773,0,1,1,true,0
-T019,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.009214050293,0,0,0,false,0
-T020,1,011101011,3,1,O0016,Three acceptances in final proposal history,903.1565,939.4154860229493,0,1,1,true,0
-T021,0,,0,0,,No verified unanimous acceptance of eligible terms,,1245.4459100341796,0,0,0,false,0
-T022,0,,0,0,,No verified unanimous acceptance of eligible terms,,991.9972119750977,0,0,0,false,0
+T007,0,,0,0,,No verified unanimous acceptance of eligible terms,,955.4872839355469,0,0,0,false,0
+T008,1,001101010,3,1,1795545463376-01M87BYD8EEP69Q4GK499K82GB,Three acceptances in final proposal history,984.6089,1004.3291379394532,0,1,1,true,0
+T009,0,,0,0,,No verified unanimous acceptance of eligible terms,,895.4407629394532,0,0,0,false,0
+T010,1,001101010,3,1,1795811957820-01M8FA9T9Z4472362M3SXVV4RD,Three acceptances in final proposal history,710.6265,744.6279047851563,0,1,1,true,0
+T011,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0061530761718,0,0,0,false,0
+T012,1,111101110,3,1,1795880971803-01M8HBDRFAVRN6BTCMRAMJ8GTV,Three acceptances in final proposal history,1491.3723,1514.0645141601562,0,1,1,true,0
+T013,1,111001100,3,1,1795714943485-01M8CD1RX67V5E4EZAFXWP0PVM,Three acceptances in final proposal history,1789.634,1800.3226369628906,0,1,1,true,0
+T014,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.001037841797,0,0,0,false,0
+T015,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.2583469238282,0,0,0,false,0
+T016,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.337628173828,0,0,0,false,0
+T017,0,,0,0,,No verified unanimous acceptance of eligible terms,,191.05823413085938,0,0,0,false,0
+T018,1,111101110,3,1,1795547199775-01M87D3AARNRRTSWDM61Y19DA6,Three acceptances in final proposal history,1372.9101,1392.9058720703124,0,1,1,true,0
+T019,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0092138671876,0,0,0,false,0
+T020,1,011101011,3,1,1795641558608-01M8A7TN6KN6Z3PJ2HYS88BCA4,Three acceptances in final proposal history,903.1565,939.4154860839843,0,1,1,true,0
+T021,0,,0,0,,No verified unanimous acceptance of eligible terms,,1245.4459099121093,0,0,0,false,0
+T022,0,,0,0,,No verified unanimous acceptance of eligible terms,,991.9972119140625,0,0,0,false,0
 T023,0,,0,0,,No verified unanimous acceptance of eligible terms,,,0,0,0,missing,0
-T024,0,,0,0,,No verified unanimous acceptance of eligible terms,,1799.9966049804686,0,0,0,false,0
-T025,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0004400024413,0,0,0,false,0
-T026,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0008810424804,0,0,0,false,0
-T027,0,,0,0,,No verified unanimous acceptance of eligible terms,,279.37697100830076,0,0,0,false,0
+T024,0,,0,0,,No verified unanimous acceptance of eligible terms,,1799.9966047363282,0,0,0,false,0
+T025,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.000440185547,0,0,0,false,0
+T026,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.000880859375,0,0,0,false,0
+T027,0,,0,0,,No verified unanimous acceptance of eligible terms,,279.37697094726565,0,0,0,false,0
 T028,0,,0,0,,No verified unanimous acceptance of eligible terms,,606.3039389648437,0,0,0,false,0
-T030,0,,0,0,,No verified unanimous acceptance of eligible terms,,1799.9954039916993,0,0,0,false,0
-T031,1,011101011,3,1,O0008,Three acceptances in final proposal history,1782.7784,1794.4533649902344,0,1,1,true,0
+T030,0,,0,0,,No verified unanimous acceptance of eligible terms,,1799.9954040527343,0,0,0,false,0
+T031,1,011101011,3,1,1795803637181-01M8F17EH6X8RTGCD8JREFV6N0,Three acceptances in final proposal history,1782.7784,1794.453365234375,0,1,1,true,0
 T032,0,,0,0,,No verified unanimous acceptance of eligible terms,,751.673416015625,0,0,0,false,0
-T033,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.006390991211,0,0,0,false,0
-T034,1,111001100,3,1,O0000,Three acceptances in final proposal history,974.0248,989.1170239868164,0,1,1,true,0
-T035,0,,0,0,,No verified unanimous acceptance of eligible terms,,265.30841204833985,0,0,0,false,0
-T036,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0011430053712,0,0,0,false,0
-T037,1,111001100,3,1,O0019,Three acceptances in final proposal history,1539.8832,1555.1044370117188,0,1,1,true,0
-T038,0,,0,0,,No verified unanimous acceptance of eligible terms,,937.1682420043945,0,0,0,false,0
-T039,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0374700317384,0,0,0,false,0
-T040,0,,2,0,,No verified unanimous acceptance of eligible terms,,1802.3871419677735,0,1,1,false,0
-T041,1,111001100,3,1,O0000,Three acceptances in final proposal history,941.7758,961.6860309448242,0,1,1,true,0
-T042,0,,0,0,,No verified unanimous acceptance of eligible terms,,1799.9999510498046,0,0,0,false,0
-T043,0,,0,0,,No verified unanimous acceptance of eligible terms,,804.4611189575195,0,0,0,false,0
-T044,0,,0,0,,No verified unanimous acceptance of eligible terms,,518.3792260131836,0,0,0,false,0
+T033,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0063911132813,0,0,0,false,0
+T034,1,111001100,3,1,1795722364271-01M8CMW9RHFYRFMJWRD44CKM1D,Three acceptances in final proposal history,974.0248,989.1170239257813,0,1,1,true,0
+T035,0,,0,0,,No verified unanimous acceptance of eligible terms,,265.30841186523435,0,0,0,false,0
+T036,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0011430664063,0,0,0,false,0
+T037,1,111001100,3,1,1795956342558-01M8KKK4PGZT4Q5SG8AE364TSK,Three acceptances in final proposal history,1539.8832,1555.1044367675781,0,1,1,true,0
+T038,0,,0,0,,No verified unanimous acceptance of eligible terms,,937.1682419433594,0,0,0,false,0
+T039,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0374699707031,0,0,0,false,0
+T040,0,,2,0,,No verified unanimous acceptance of eligible terms,,1802.3871420898438,0,1,1,false,0
+T041,1,111001100,3,1,1795803759806-01M8F2ETY600PJD92C101EHRPK,Three acceptances in final proposal history,941.7758,961.68603125,0,1,1,true,0
+T042,0,,0,0,,No verified unanimous acceptance of eligible terms,,1799.9999509277343,0,0,0,false,0
+T043,0,,0,0,,No verified unanimous acceptance of eligible terms,,804.4611188964843,0,0,0,false,0
+T044,0,,0,0,,No verified unanimous acceptance of eligible terms,,518.3792260742188,0,0,0,false,0
 T045,0,,0,0,,No verified unanimous acceptance of eligible terms,,1799.9979189453124,0,0,0,false,0
-T046,0,,0,0,,No verified unanimous acceptance of eligible terms,,752.8721630249023,0,0,0,false,0
-T047,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0115079956054,0,0,0,false,0
-T048,1,011101011,3,1,O0000,Three acceptances in final proposal history,1249.3101,1284.8764309692383,0,1,1,true,0
-T049,0,,0,0,,No verified unanimous acceptance of eligible terms,,434.3842869873047,0,0,0,false,0
-T050,0,,0,0,,No verified unanimous acceptance of eligible terms,,989.0430789794922,0,0,0,false,0
+T046,0,,0,0,,No verified unanimous acceptance of eligible terms,,752.8721630859375,0,0,0,false,0
+T047,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0115080566407,0,0,0,false,0
+T048,1,011101011,3,1,1795545312780-01M87C0NYDZ2EZAE22V93NK09X,Three acceptances in final proposal history,1249.3101,1284.8764311523437,0,1,1,true,0
+T049,0,,0,0,,No verified unanimous acceptance of eligible terms,,434.384287109375,0,0,0,false,0
+T050,0,,0,0,,No verified unanimous acceptance of eligible terms,,989.0430793457032,0,0,0,false,0
 T051,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0046579589844,0,0,0,false,0
-T052,0,,0,0,,No verified unanimous acceptance of eligible terms,,268.75199200439454,0,0,0,false,0
-T053,0,,0,0,,No verified unanimous acceptance of eligible terms,,1138.7104199829103,0,0,0,false,0
-T054,0,,0,0,,No verified unanimous acceptance of eligible terms,,560.9488890380859,0,0,0,false,0
-T055,0,,0,0,,No verified unanimous acceptance of eligible terms,,1218.3029059448243,0,0,0,false,0
-T056,0,,0,0,,No verified unanimous acceptance of eligible terms,,1489.8072329711913,0,0,0,false,0
+T052,0,,0,0,,No verified unanimous acceptance of eligible terms,,268.75199194335937,0,0,0,false,0
+T053,0,,0,0,,No verified unanimous acceptance of eligible terms,,1138.710419921875,0,0,0,false,0
+T054,0,,0,0,,No verified unanimous acceptance of eligible terms,,560.9488889160157,0,0,0,false,0
+T055,0,,0,0,,No verified unanimous acceptance of eligible terms,,1218.3029060058593,0,0,0,false,0
+T056,0,,0,0,,No verified unanimous acceptance of eligible terms,,1489.8072329101562,0,0,0,false,0
 T057,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0111459960938,0,0,0,false,0
 T058,0,,0,0,,No verified unanimous acceptance of eligible terms,,,0,0,0,missing,0
 T059,0,,0,0,,No verified unanimous acceptance of eligible terms,,,0,0,0,false,0
-T060,1,011101011,3,1,O0011,Three acceptances in final proposal history,1721.3458,1742.3782150268555,0,1,1,true,0
-T061,0,,0,0,,No verified unanimous acceptance of eligible terms,,1472.4336209716796,0,0,0,false,0
-T062,1,001101010,3,1,O0008,Three acceptances in final proposal history,1744.829,1764.6795139770509,0,1,1,true,0
-T063,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0363950195313,0,0,0,false,0
-T064,0,,2,0,,No verified unanimous acceptance of eligible terms,,1800.059867980957,0,1,1,false,0
-T065,1,001011010,3,1,O0004,Three acceptances in final proposal history,1773.3449,1799.9984049682616,0,1,1,true,0
-T066,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0064669799804,0,0,0,false,0
-T067,1,011101011,3,1,O0002,Three acceptances in final proposal history,541.0654,576.531339050293,0,1,1,true,0
-T068,0,,0,0,,No verified unanimous acceptance of eligible terms,,250.97077697753906,0,0,0,false,0
-T069,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.3677979736328,0,0,0,false,0
-T070,0,,0,0,,No verified unanimous acceptance of eligible terms,,683.0735780029297,0,0,0,false,0
-T071,0,,2,0,,No verified unanimous acceptance of eligible terms,,1617.73204498291,0,1,1,false,0
-T072,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.005200012207,0,0,0,false,0
-T073,0,,0,0,,No verified unanimous acceptance of eligible terms,,780.486442993164,0,0,0,false,0
-T074,1,001101010,3,1,O0010,Three acceptances in final proposal history,1754.3454,1777.2043020019532,0,1,1,true,0
+T060,1,011101011,3,1,1795554790691-01M87M97K86N90MCG33DJES3Y3,Three acceptances in final proposal history,1721.3458,1742.3782150878906,0,1,1,true,0
+T061,0,,0,0,,No verified unanimous acceptance of eligible terms,,1472.4336208496093,0,0,0,false,0
+T062,1,001101010,3,1,1795809129989-01M8F6WKPZA93B53YNYNX5H17D,Three acceptances in final proposal history,1744.829,1764.6795139160156,0,1,1,true,0
+T063,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0363947753906,0,0,0,false,0
+T064,0,,2,0,,No verified unanimous acceptance of eligible terms,,1800.0598679199218,0,1,1,false,0
+T065,1,001011010,3,1,1795886220053-01M8HGNXGBC8XZKDXZR878VXT1,Three acceptances in final proposal history,1773.3449,1799.998405029297,0,1,1,true,0
+T066,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0064672851563,0,0,0,false,0
+T067,1,011101011,3,1,1795955800473-01M8KKQA1MG6VYNTQ5ZWVWAYH9,Three acceptances in final proposal history,541.0654,576.5313388671875,0,1,1,true,0
+T068,0,,0,0,,No verified unanimous acceptance of eligible terms,,250.97077709960936,0,0,0,false,0
+T069,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.3677980957032,0,0,0,false,0
+T070,0,,0,0,,No verified unanimous acceptance of eligible terms,,683.0735778808594,0,0,0,false,0
+T071,0,,2,0,,No verified unanimous acceptance of eligible terms,,1617.7320451660157,0,1,1,false,0
+T072,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0051999511718,0,0,0,false,0
+T073,0,,0,0,,No verified unanimous acceptance of eligible terms,,780.4864428710938,0,0,0,false,0
+T074,1,001101010,3,1,1795725564900-01M8CQ47XYWA4WB0A7FY40R3CV,Three acceptances in final proposal history,1754.3454,1777.2043017578126,0,1,1,true,0
 T075,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.02745703125,0,0,0,false,0
-T076,1,111101110,3,1,O0020,Three acceptances in final proposal history,1110.2849,1125.0417010498047,0,1,1,true,0
-T077,0,,0,0,,No verified unanimous acceptance of eligible terms,,579.8782199707031,0,0,0,false,0
-T078,0,,1,0,,No verified unanimous acceptance of eligible terms,,1800.0159259643556,0,0,1,false,0
-T079,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.015234008789,0,0,0,false,0
-T080,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0247269897461,0,0,0,false,0
+T076,1,111101110,3,1,1795880433127-01M8HBFMVYHW4F4X6X4EE6BDH9,Three acceptances in final proposal history,1110.2849,1125.0417009277344,0,1,1,true,0
+T077,0,,0,0,,No verified unanimous acceptance of eligible terms,,579.8782202148437,0,0,0,false,0
+T078,0,,1,0,,No verified unanimous acceptance of eligible terms,,1800.0159260253906,0,0,1,false,0
+T079,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0152341308594,0,0,0,false,0
+T080,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0247268066407,0,0,0,false,0
 T081,0,,0,0,,No verified unanimous acceptance of eligible terms,,,0,0,0,missing,0
-T082,1,111101101,3,1,O0007,Three acceptances in final proposal history,1693.5208,1708.48195703125,0,1,1,true,0
-T083,1,011101011,3,1,O0001,Three acceptances in final proposal history,1752.5848,1787.18091204834,0,1,1,true,0
-T084,0,,0,0,,No verified unanimous acceptance of eligible terms,,596.761458984375,0,0,0,false,0
-T085,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0057969360353,0,0,0,false,0
-T086,1,001011010,3,1,O0025,Three acceptances in final proposal history,1774.7301,1789.7644150390624,0,1,1,true,0
+T082,1,111101101,3,1,1795626075005-01M89RD5Z7F7Q5CKAMYNV22S03,Three acceptances in final proposal history,1693.5208,1708.48195703125,0,1,1,true,0
+T083,1,011101011,3,1,1795715770707-01M8CDNJ8X7S09J2QCN1AWDJG9,Three acceptances in final proposal history,1752.5848,1787.180912109375,0,1,1,true,0
+T084,0,,0,0,,No verified unanimous acceptance of eligible terms,,596.7614592285156,0,0,0,false,0
+T085,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.005796875,0,0,0,false,0
+T086,1,001011010,3,1,1795873064421-01M8H37KJMV6X294S2WQSSGAA2,Three acceptances in final proposal history,1774.7301,1789.7644150390624,0,1,1,true,0
 T087,0,,0,0,,No verified unanimous acceptance of eligible terms,,,0,0,0,missing,0
-T088,1,111101101,3,1,O0000,Three acceptances in final proposal history,856.9342,871.9335369873047,0,1,1,true,0
-T089,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.1847130126953,0,0,0,false,0
-T090,1,001101010,3,1,O0000,Three acceptances in final proposal history,740.9434,761.3336500854492,0,1,1,true,0
-T091,1,011001010,3,1,O0008,Three acceptances in final proposal history,509.8913,549.4926340332031,0,1,1,true,0
-T092,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.038210083008,0,0,0,false,0
-T093,0,,0,0,,No verified unanimous acceptance of eligible terms,,126.31998303222656,0,0,0,false,0
+T088,1,111101101,3,1,1795544963009-01M87BPME8Z8YKT2DXXB900N3D,Three acceptances in final proposal history,856.9342,871.9335368652344,0,1,1,true,0
+T089,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.1847131347656,0,0,0,false,0
+T090,1,001101010,3,1,1795626314207-01M89SB4JAY9G0VF5ABRCG5ESJ,Three acceptances in final proposal history,740.9434,761.3336499023437,0,1,1,true,0
+T091,1,011001010,3,1,1795700589696-01M8C0FH75GSSCM3QGVYJBS3NH,Three acceptances in final proposal history,509.8913,549.4926340332031,0,1,1,true,0
+T092,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0382099609376,0,0,0,false,0
+T093,0,,0,0,,No verified unanimous acceptance of eligible terms,,126.31998291015626,0,0,0,false,0
 T094,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0010310058594,0,0,0,false,0
-T095,0,,0,0,,No verified unanimous acceptance of eligible terms,,776.8121789550781,0,0,0,false,0
-T096,0,,0,0,,No verified unanimous acceptance of eligible terms,,431.5560159912109,0,0,0,false,0
-T097,0,,0,0,,No verified unanimous acceptance of eligible terms,,954.3186319580078,0,0,0,false,0
-T098,1,001101010,3,1,O0001,Three acceptances in final proposal history,468.9284,488.9438579101562,0,1,1,true,0
+T095,0,,0,0,,No verified unanimous acceptance of eligible terms,,776.8121791992188,0,0,0,false,0
+T096,0,,0,0,,No verified unanimous acceptance of eligible terms,,431.55601586914065,0,0,0,false,0
+T097,0,,0,0,,No verified unanimous acceptance of eligible terms,,954.3186320800781,0,0,0,false,0
+T098,1,001101010,3,1,1795723926082-01M8CPTEBM89FA692C084PVSGW,Three acceptances in final proposal history,468.9284,488.9438579101562,0,1,1,true,0
 T099,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0022280273438,0,0,0,false,0
-T100,0,,2,0,,No verified unanimous acceptance of eligible terms,,951.2228170166015,0,1,1,false,0
-T101,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0037580566407,0,0,0,false,0
+T100,0,,2,0,,No verified unanimous acceptance of eligible terms,,951.2228171386719,0,1,1,false,0
+T101,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0037578125,0,0,0,false,0
 T102,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0265419921875,0,0,0,false,0
 T103,0,,0,0,,No verified unanimous acceptance of eligible terms,,,0,0,0,missing,0
-T104,1,001101010,3,1,O0005,Three acceptances in final proposal history,1463.6307,1496.2569360351563,0,1,1,true,0
-T105,1,011001010,3,1,O0009,Three acceptances in final proposal history,1728.5674,1748.664883972168,0,1,1,true,0
-T106,1,011101011,3,1,O0005,Three acceptances in final proposal history,947.7396,977.4609330444335,0,1,1,true,0
-T107,0,,0,0,,No verified unanimous acceptance of eligible terms,,943.0809689331055,0,0,0,false,0
-T108,0,,0,0,,No verified unanimous acceptance of eligible terms,,1258.9554129638673,0,0,0,false,0
-T109,0,,0,0,,No verified unanimous acceptance of eligible terms,,389.5067490234375,0,0,0,false,0
-T110,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0052440185548,0,0,0,false,0
-T111,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0033629760742,0,0,0,false,0
-T112,0,,0,0,,No verified unanimous acceptance of eligible terms,,1801.1121549682616,0,0,0,false,0
+T104,1,001101010,3,1,1795887060424-01M8HHE62E2Q83A0QPZDY1D2M5,Three acceptances in final proposal history,1463.6307,1496.2569360351563,0,1,1,true,0
+T105,1,011001010,3,1,1795724071540-01M8CNWWWQHFBD0PVX2X9RY7CX,Three acceptances in final proposal history,1728.5674,1748.6648840332032,0,1,1,true,0
+T106,1,011101011,3,1,1795887150621-01M8HHTZQFS8J2H60560FX3761,Three acceptances in final proposal history,947.7396,977.4609328613282,0,1,1,true,0
+T107,0,,0,0,,No verified unanimous acceptance of eligible terms,,943.0809689941407,0,0,0,false,0
+T108,0,,0,0,,No verified unanimous acceptance of eligible terms,,1258.9554130859376,0,0,0,false,0
+T109,0,,0,0,,No verified unanimous acceptance of eligible terms,,389.50674877929686,0,0,0,false,0
+T110,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.005244140625,0,0,0,false,0
+T111,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0033627929688,0,0,0,false,0
+T112,0,,0,0,,No verified unanimous acceptance of eligible terms,,1801.112155029297,0,0,0,false,0
 T113,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.056541015625,0,0,0,false,0
-T114,1,011001010,3,1,O0005,Three acceptances in final proposal history,964.0989,979.293505065918,0,1,1,true,0
+T114,1,011001010,3,1,1795545148299-01M87BR9QGDADD7JNBG13ZJYKW,Three acceptances in final proposal history,964.0989,979.2935048828125,0,1,1,true,0
 T115,0,,0,0,,No verified unanimous acceptance of eligible terms,,,0,0,0,missing,0
 T116,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0365490722656,0,0,0,false,0
-T117,0,,0,0,,No verified unanimous acceptance of eligible terms,,692.5460240478516,0,0,0,false,0
+T117,0,,0,0,,No verified unanimous acceptance of eligible terms,,692.5460239257812,0,0,0,false,0
 T118,0,,0,0,,No verified unanimous acceptance of eligible terms,,373.0257829589844,0,0,0,false,0
-T119,0,,0,0,,No verified unanimous acceptance of eligible terms,,1490.7574099731446,0,0,0,false,0
-T120,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0055190429687,0,0,0,false,0
-T121,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0200830078124,0,0,0,false,0
-T122,0,,0,0,,No verified unanimous acceptance of eligible terms,,420.87249896240235,0,0,0,false,0
-T123,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0025980834962,0,0,0,false,0
-T124,1,111101101,3,1,O0004,Three acceptances in final proposal history,1592.138,1608.1897310180664,0,1,1,true,0
+T119,0,,0,0,,No verified unanimous acceptance of eligible terms,,1490.75741015625,0,0,0,false,0
+T120,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0055187988282,0,0,0,false,0
+T121,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0200827636718,0,0,0,false,0
+T122,0,,0,0,,No verified unanimous acceptance of eligible terms,,420.8724990234375,0,0,0,false,0
+T123,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0025979003906,0,0,0,false,0
+T124,1,111101101,3,1,1795724637244-01M8CNW0HDNNQ21T0HDJF2MQ5Q,Three acceptances in final proposal history,1592.138,1608.189731201172,0,1,1,true,0
 T125,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0019899902343,0,0,0,false,0
-T126,0,,0,0,,No verified unanimous acceptance of eligible terms,,131.09936297607422,0,0,0,false,0
-T127,1,011001010,3,1,O0001,Three acceptances in final proposal history,434.8015,449.7740419921875,0,1,1,true,0
-T128,1,111101101,3,1,O0004,Three acceptances in final proposal history,3079.9788,3095.0569790039062,0,1,1,true,0
-T129,0,,0,0,,No verified unanimous acceptance of eligible terms,,1799.9937100830077,0,0,0,false,0
-T130,0,,0,0,,No verified unanimous acceptance of eligible terms,,393.39924896240234,0,0,0,false,0
+T126,0,,0,0,,No verified unanimous acceptance of eligible terms,,131.09936279296875,0,0,0,false,0
+T127,1,011001010,3,1,1795877573633-01M8H9ECRX1EDN6DKTMTRAZ9YA,Three acceptances in final proposal history,434.8015,449.7740422363281,0,1,1,true,0
+T128,1,111101101,3,1,1795717910819-01M8CEHHHX1NA6CWDPH2EB54VF,Three acceptances in final proposal history,3079.9788,3095.056979248047,0,1,1,true,0
+T129,0,,0,0,,No verified unanimous acceptance of eligible terms,,1799.9937099609374,0,0,0,false,0
+T130,0,,0,0,,No verified unanimous acceptance of eligible terms,,393.3992490234375,0,0,0,false,0
 T131,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0146320800782,0,0,0,false,0
-T132,1,111001100,3,1,O0010,Three acceptances in final proposal history,1724.9274,1760.521291015625,0,1,1,true,0
-T133,0,,0,0,,No verified unanimous acceptance of eligible terms,,399.45802502441404,0,0,0,false,0
-T134,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.225671020508,0,0,0,false,0
+T132,1,111001100,3,1,1795546936936-01M87CCXFDT4MF3N2GHTMTF24T,Three acceptances in final proposal history,1724.9274,1760.521291015625,0,1,1,true,0
+T133,0,,0,0,,No verified unanimous acceptance of eligible terms,,399.4580251464844,0,0,0,false,0
+T134,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.2256711425782,0,0,0,false,0
 T135,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0100419921876,0,0,0,false,0
 T136,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0055849609375,0,0,0,false,0
-T137,1,111101110,3,1,O0001,Three acceptances in final proposal history,1157.1639,1191.9907030029296,0,1,1,true,0
-T138,0,,0,0,,No verified unanimous acceptance of eligible terms,,200.90433905029298,0,0,0,false,0
-T139,0,,0,0,,No verified unanimous acceptance of eligible terms,,571.1571830444336,0,0,0,false,0
-T140,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0048579711913,0,0,0,false,0
+T137,1,111101110,3,1,1795624872399-01M89QH9KNY31PP2S82Z5PBYTT,Three acceptances in final proposal history,1157.1639,1191.990703125,0,1,1,true,0
+T138,0,,0,0,,No verified unanimous acceptance of eligible terms,,200.9043388671875,0,0,0,false,0
+T139,0,,0,0,,No verified unanimous acceptance of eligible terms,,571.1571828613281,0,0,0,false,0
+T140,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0048579101563,0,0,0,false,0
 T141,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0165310058594,0,0,0,false,0
-T142,0,,0,0,,No verified unanimous acceptance of eligible terms,,545.9502960205078,0,0,0,false,0
-T143,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0211700439454,0,0,0,false,0
-T144,0,,0,0,,No verified unanimous acceptance of eligible terms,,1799.9998300170898,0,0,0,false,0
-T145,1,011001010,3,1,O0001,Three acceptances in final proposal history,322.3073,356.1001140136719,0,1,1,true,0
-T146,0,,0,0,,No verified unanimous acceptance of eligible terms,,594.3843480224609,0,0,0,false,0
-T147,1,001011010,3,1,O0001,Three acceptances in final proposal history,1141.3264,1176.4652349853516,0,1,1,true,0
-T148,0,,0,0,,No verified unanimous acceptance of eligible terms,,1325.6536619262695,0,0,0,false,0
-T149,1,111101110,3,1,O0003,Three acceptances in final proposal history,1454.006,1495.0021560058594,0,1,1,true,0
-T150,0,,0,0,,No verified unanimous acceptance of eligible terms,,371.53234295654295,0,0,0,false,0
-T151,1,111101101,3,1,O0007,Three acceptances in final proposal history,1347.1793,1367.3804959716797,0,1,1,true,0
-T152,0,,0,0,,No verified unanimous acceptance of eligible terms,,759.1990150146485,0,0,0,false,0
-T153,1,011001010,3,1,O0004,Three acceptances in final proposal history,168.7741,183.84140197753905,0,1,1,true,0
-T154,1,111101101,3,1,O0006,Three acceptances in final proposal history,1095.7003,1115.317403930664,0,1,1,true,0
-T155,0,,0,0,,No verified unanimous acceptance of eligible terms,,572.6253939819336,0,0,0,false,0
-T157,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0041090698242,0,0,0,false,0
-T158,1,001011010,3,1,O0024,Three acceptances in final proposal history,1187.6748,1207.4625650024414,0,1,1,true,0
-T159,0,,0,0,,No verified unanimous acceptance of eligible terms,,558.7978020629882,0,0,0,false,0
-T160,1,111001100,3,1,O0005,Three acceptances in final proposal history,512.2115,527.0418809814453,0,1,1,true,0
-T161,1,001011010,3,1,O0019,Three acceptances in final proposal history,1536.3245,1568.1837100219727,0,1,1,true,0
-T162,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.013144958496,0,0,0,false,0
-T163,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0240560302734,0,0,0,false,0
-T164,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0162260131835,0,0,0,false,0
-T165,0,,0,0,,No verified unanimous acceptance of eligible terms,,1799.9994940185547,0,0,0,false,0
-T166,1,111001100,3,1,O0013,Three acceptances in final proposal history,1776.6097,1800.0043459472656,0,1,1,true,0
+T142,0,,0,0,,No verified unanimous acceptance of eligible terms,,545.9502958984375,0,0,0,false,0
+T143,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.021169921875,0,0,0,false,0
+T144,0,,0,0,,No verified unanimous acceptance of eligible terms,,1799.999830078125,0,0,0,false,0
+T145,1,011001010,3,1,1795713696167-01M8CD88H9ABPSDKPEWMPHB0PW,Three acceptances in final proposal history,322.3073,356.1001137695313,0,1,1,true,0
+T146,0,,0,0,,No verified unanimous acceptance of eligible terms,,594.3843479003906,0,0,0,false,0
+T147,1,001011010,3,1,1795701280199-01M8C0KQB4PF5A34KHE77JYCXC,Three acceptances in final proposal history,1141.3264,1176.4652348632812,0,1,1,true,0
+T148,0,,0,0,,No verified unanimous acceptance of eligible terms,,1325.6536623535155,0,0,0,false,0
+T149,1,111101110,3,1,1795546800160-01M87CYDN694TM7BV0Y3KVKQS1,Three acceptances in final proposal history,1454.006,1495.0021560058594,0,1,1,true,0
+T150,0,,0,0,,No verified unanimous acceptance of eligible terms,,371.5323432617187,0,0,0,false,0
+T151,1,111101101,3,1,1795610352984-01M899N6D1FV1P07EYPM9GJGJT,Three acceptances in final proposal history,1347.1793,1367.3804958496094,0,1,1,true,0
+T152,0,,0,0,,No verified unanimous acceptance of eligible terms,,759.1990148925781,0,0,0,false,0
+T153,1,011001010,3,1,1795615108184-01M89F9DHQ3Z98GVXBG0YS5QJF,Three acceptances in final proposal history,168.7741,183.84140209960938,0,1,1,true,0
+T154,1,111101101,3,1,1795871759666-01M8H30DS4TVP6PBEQGNNA5B3D,Three acceptances in final proposal history,1095.7003,1115.3174040527344,0,1,1,true,0
+T155,0,,0,0,,No verified unanimous acceptance of eligible terms,,572.6253940429688,0,0,0,false,0
+T157,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0041091308594,0,0,0,false,0
+T158,1,001011010,3,1,1795895432973-01M8HSFHH9HMTWZ3S9BG2N9BAD,Three acceptances in final proposal history,1187.6748,1207.462565185547,0,1,1,true,0
+T159,0,,0,0,,No verified unanimous acceptance of eligible terms,,558.7978020019531,0,0,0,false,0
+T160,1,111001100,3,1,1795732434253-01M8CYS0NT2A6SXQS261Z2BXXK,Three acceptances in final proposal history,512.2115,527.0418811035156,0,1,1,true,0
+T161,1,001011010,3,1,1795545762828-01M87BW6FSZRN7HER2YF8VFXMR,Three acceptances in final proposal history,1536.3245,1568.1837102050781,0,1,1,true,0
+T162,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0131447753906,0,0,0,false,0
+T163,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.024055908203,0,0,0,false,0
+T164,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0162260742188,0,0,0,false,0
+T165,0,,0,0,,No verified unanimous acceptance of eligible terms,,1799.999494140625,0,0,0,false,0
+T166,1,111001100,3,1,1795723406489-01M8CMZRDDPPDY71C2W239EJ14,Three acceptances in final proposal history,1776.6097,1800.0043461914063,0,1,1,true,0
 T167,0,,0,0,,No verified unanimous acceptance of eligible terms,,,0,0,0,false,0
-T168,0,,0,0,,No verified unanimous acceptance of eligible terms,,319.31049700927736,0,0,0,false,0
-T169,0,,0,0,,No verified unanimous acceptance of eligible terms,,1119.0563729858397,0,0,0,false,0
-T170,0,,0,0,,No verified unanimous acceptance of eligible terms,,785.3225889892578,0,0,0,false,0
-T171,1,111001100,3,1,O0004,Three acceptances in final proposal history,852.0324,886.7334390258789,0,1,1,true,0
-T172,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0389920043945,0,0,0,false,0
-T173,0,,0,0,,No verified unanimous acceptance of eligible terms,,1799.937724975586,0,0,0,false,0
-T174,0,,1,0,,No verified unanimous acceptance of eligible terms,,1799.998923034668,0,1,1,false,0
-T175,1,111001100,3,1,O0011,Three acceptances in final proposal history,216.0486,231.65309197998047,0,1,1,true,0
+T168,0,,0,0,,No verified unanimous acceptance of eligible terms,,319.3104970703125,0,0,0,false,0
+T169,0,,0,0,,No verified unanimous acceptance of eligible terms,,1119.056373046875,0,0,0,false,0
+T170,0,,0,0,,No verified unanimous acceptance of eligible terms,,785.3225888671875,0,0,0,false,0
+T171,1,111001100,3,1,1795702237132-01M8C1M66BY9BG2ZPSNX5P1FXX,Three acceptances in final proposal history,852.0324,886.7334389648438,0,1,1,true,0
+T172,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0389919433594,0,0,0,false,0
+T173,0,,0,0,,No verified unanimous acceptance of eligible terms,,1799.937724609375,0,0,0,false,0
+T174,0,,1,0,,No verified unanimous acceptance of eligible terms,,1799.998923095703,0,1,1,false,0
+T175,1,111001100,3,1,1795545009186-01M87C9GZ89F44QF6PCVYZTMNZ,Three acceptances in final proposal history,216.0486,231.6530920410156,0,1,1,true,0
 T176,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0063850097656,0,0,0,false,0
-T177,0,,0,0,,No verified unanimous acceptance of eligible terms,,197.24925,0,0,0,false,0
-T178,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0055130004882,0,0,0,false,0
+T177,0,,0,0,,No verified unanimous acceptance of eligible terms,,197.24925024414063,0,0,0,false,0
+T178,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0055131835938,0,0,0,false,0
 T179,0,,0,0,,No verified unanimous acceptance of eligible terms,,,0,0,0,missing,0
-T180,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0030460205078,0,0,0,false,0
-T181,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0238469238282,0,0,0,false,0
-T183,0,,0,0,,No verified unanimous acceptance of eligible terms,,971.3264860229492,0,0,0,false,0
-T184,0,,0,0,,No verified unanimous acceptance of eligible terms,,1740.6797559814454,0,0,0,false,0
-T185,0,,0,0,,No verified unanimous acceptance of eligible terms,,1801.0618060302734,0,0,0,false,0
-T186,1,011001010,3,1,O0097,Three acceptances in final proposal history,1051.5092,1066.7755219726562,0,1,1,true,0
+T180,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0030461425781,0,0,0,false,0
+T181,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0238466796875,0,0,0,false,0
+T183,0,,0,0,,No verified unanimous acceptance of eligible terms,,971.3264860839844,0,0,0,false,0
+T184,0,,0,0,,No verified unanimous acceptance of eligible terms,,1740.6797563476562,0,0,0,false,0
+T185,0,,0,0,,No verified unanimous acceptance of eligible terms,,1801.061805908203,0,0,0,false,0
+T186,1,011001010,3,1,1795956830107-01M8KMGZ0C5582JTSK7PY0QJDJ,Three acceptances in final proposal history,1051.5092,1066.7755219726562,0,1,1,true,0
 T187,0,,0,0,,No verified unanimous acceptance of eligible terms,,812.0756130371094,0,0,0,false,0
 T188,0,,1,0,,No verified unanimous acceptance of eligible terms,,1799.9995209960937,0,0,1,false,0
-T189,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0368910522461,0,0,0,false,0
-T190,1,011001010,3,1,O0003,Three acceptances in final proposal history,576.4303,604.684658996582,0,1,1,true,0
-T191,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0704459838867,0,0,0,false,0
-T192,0,,0,0,,No verified unanimous acceptance of eligible terms,,1055.3555670166015,0,0,0,false,0
-T193,0,,0,0,,No verified unanimous acceptance of eligible terms,,1799.9943080444336,0,0,0,false,0
-T194,0,,0,0,,No verified unanimous acceptance of eligible terms,,184.84969696044922,0,0,0,false,0
-T195,1,011101011,3,1,O0019,Three acceptances in final proposal history,1694.1084,1729.3497319946289,0,1,1,true,0
-T196,0,,2,0,,No verified unanimous acceptance of eligible terms,,1800.0031110229493,0,1,1,false,0
-T197,1,011001010,3,1,O0007,Three acceptances in final proposal history,1129.9116,1151.0989239501953,0,1,1,true,0
-T198,0,,0,0,,No verified unanimous acceptance of eligible terms,,430.31626403808593,0,0,0,false,0
-T199,1,011001010,3,1,O0003,Three acceptances in final proposal history,1515.8835,1530.753428955078,0,1,1,true,0
-T200,1,111101110,3,1,O0012,Three acceptances in final proposal history,1500.2348,1515.1150919799804,0,1,1,true,0
-T201,0,,0,0,,No verified unanimous acceptance of eligible terms,,392.6469210205078,0,0,0,false,0
-T202,1,001101010,3,1,O0015,Three acceptances in final proposal history,1398.5679,1418.415914001465,0,1,1,true,0
-T203,0,,0,0,,No verified unanimous acceptance of eligible terms,,619.3341170043946,0,0,0,false,0
-T204,1,001101010,3,1,O0002,Three acceptances in final proposal history,563.4102,579.4881080322266,0,1,1,true,0
-T205,1,011101011,3,1,O0009,Three acceptances in final proposal history,1144.8046,1161.9128849487304,0,1,1,true,0
-T206,0,,0,0,,No verified unanimous acceptance of eligible terms,,420.5124370727539,0,0,0,false,0
-T207,1,111001100,3,1,O0004,Three acceptances in final proposal history,1716.8061,1736.7823770141601,0,1,1,true,0
+T189,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0368911132812,0,0,0,false,0
+T190,1,011001010,3,1,1795879756042-01M8HAS1119NAS5R5JVP5ZFTGG,Three acceptances in final proposal history,576.4303,604.6846589355468,0,1,1,true,0
+T191,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.070446044922,0,0,0,false,0
+T192,0,,0,0,,No verified unanimous acceptance of eligible terms,,1055.3555668945312,0,0,0,false,0
+T193,0,,0,0,,No verified unanimous acceptance of eligible terms,,1799.994307861328,0,0,0,false,0
+T194,0,,0,0,,No verified unanimous acceptance of eligible terms,,184.84969677734375,0,0,0,false,0
+T195,1,011101011,3,1,1795715775684-01M8CDWMM2K5ZR0P15WBKKPVJ1,Three acceptances in final proposal history,1694.1084,1729.3497316894532,0,1,1,true,0
+T196,0,,2,0,,No verified unanimous acceptance of eligible terms,,1800.0031110839843,0,1,1,false,0
+T197,1,011001010,3,1,1795802687192-01M8F121949Q1N8N171B0HSNYB,Three acceptances in final proposal history,1129.9116,1151.0989243164063,0,1,1,true,0
+T198,0,,0,0,,No verified unanimous acceptance of eligible terms,,430.3162639160156,0,0,0,false,0
+T199,1,011001010,3,1,1795887981500-01M8HJ6DGJ5KEHT1HDHANDDBCD,Three acceptances in final proposal history,1515.8835,1530.753428955078,0,1,1,true,0
+T200,1,111101110,3,1,1795626038080-01M89RH6HQ9QKVA9WQBGCRKX6X,Three acceptances in final proposal history,1500.2348,1515.115091796875,0,1,1,true,0
+T201,0,,0,0,,No verified unanimous acceptance of eligible terms,,392.64692114257815,0,0,0,false,0
+T202,1,001101010,3,1,1795878992063-01M8H9RX8BKJHYPTBWVVTY8CKQ,Three acceptances in final proposal history,1398.5679,1418.4159138183593,0,1,1,true,0
+T203,0,,0,0,,No verified unanimous acceptance of eligible terms,,619.3341169433594,0,0,0,false,0
+T204,1,001101010,3,1,1795609884202-01M899ZHTD4HWN7STAEHAMAGXY,Three acceptances in final proposal history,563.4102,579.4881081542969,0,1,1,true,0
+T205,1,011101011,3,1,1795722307398-01M8CMHJK9EFPHWJREN1JWJ307,Three acceptances in final proposal history,1144.8046,1161.9128850097657,0,1,1,true,0
+T206,0,,0,0,,No verified unanimous acceptance of eligible terms,,420.51243701171876,0,0,0,false,0
+T207,1,111001100,3,1,1795956671210-01M8KKKVHST127YC4Q3GZFS34T,Three acceptances in final proposal history,1716.8061,1736.782376953125,0,1,1,true,0
 T208,0,,0,0,,No verified unanimous acceptance of eligible terms,,572.7131550292969,0,0,0,false,0
-T209,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.009384033203,0,0,0,false,0
-T211,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0568209838866,0,0,0,false,0
-T212,1,011101011,3,1,O0007,Three acceptances in final proposal history,1161.7435,1190.4894190063476,0,1,1,true,0
-T213,1,111101101,3,1,O0000,Three acceptances in final proposal history,921.7983,956.9247369995118,0,1,1,true,0
-T214,0,,0,0,,No verified unanimous acceptance of eligible terms,,1028.9085490112304,0,0,0,false,0
-T215,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0004400024413,0,0,0,false,0
-T216,1,111001100,3,1,O0002,Three acceptances in final proposal history,862.1355,877.0605050048828,0,1,1,true,0
+T209,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0093837890624,0,0,0,false,0
+T211,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.056821044922,0,0,0,false,0
+T212,1,011101011,3,1,1795545122054-01M87BHHH0TWRH1XB7NC9JXFXG,Three acceptances in final proposal history,1161.7435,1190.4894189453125,0,1,1,true,0
+T213,1,111101101,3,1,1795554662298-01M87MWDQMYH0MS82TDSF1WQXY,Three acceptances in final proposal history,921.7983,956.9247370605469,0,1,1,true,0
+T214,0,,0,0,,No verified unanimous acceptance of eligible terms,,1028.908548828125,0,0,0,false,0
+T215,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0004399414063,0,0,0,false,0
+T216,1,111001100,3,1,1795554112419-01M87MEWNX9SNHBHC00GYJ5BHT,Three acceptances in final proposal history,862.1355,877.0605051269531,0,1,1,true,0
 T217,0,,0,0,,No verified unanimous acceptance of eligible terms,,179.82913500976562,0,0,0,false,0
-T218,0,,0,0,,No verified unanimous acceptance of eligible terms,,953.6647759399414,0,0,0,false,0
-T219,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0032550048827,0,0,0,false,0
-T220,0,,0,0,,No verified unanimous acceptance of eligible terms,,276.2641199951172,0,0,0,false,0
-T221,0,,0,0,,No verified unanimous acceptance of eligible terms,,1190.9306629638672,0,0,0,false,0
-T222,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0420889892578,0,0,0,false,0
-T223,1,111101110,3,1,O0007,Three acceptances in final proposal history,1313.5569,1486.5573079833985,0,1,1,true,0
-T224,1,111101101,3,1,O0004,Three acceptances in final proposal history,1761.3993,1776.5080580444335,0,1,1,true,0
-T225,0,,0,0,,No verified unanimous acceptance of eligible terms,,360.132323059082,0,0,0,false,0
-T226,0,,0,0,,No verified unanimous acceptance of eligible terms,,1103.3824440307617,0,0,0,false,0
+T218,0,,0,0,,No verified unanimous acceptance of eligible terms,,953.6647758789062,0,0,0,false,0
+T219,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0032548828126,0,0,0,false,0
+T220,0,,0,0,,No verified unanimous acceptance of eligible terms,,276.26411987304687,0,0,0,false,0
+T221,0,,0,0,,No verified unanimous acceptance of eligible terms,,1190.930662841797,0,0,0,false,0
+T222,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.042089111328,0,0,0,false,0
+T223,1,111101110,3,1,1795556742263-01M87PB1XGQ9MNPMGXB5QQX6VK,Three acceptances in final proposal history,1313.5569,1486.5573081054688,0,1,1,true,0
+T224,1,111101101,3,1,1795872283741-01M8H30NYW7BW61GHS4F3TYK0E,Three acceptances in final proposal history,1761.3993,1776.5080581054688,0,1,1,true,0
+T225,0,,0,0,,No verified unanimous acceptance of eligible terms,,360.1323229980469,0,0,0,false,0
+T226,0,,0,0,,No verified unanimous acceptance of eligible terms,,1103.382444091797,0,0,0,false,0
 T227,0,,0,0,,No verified unanimous acceptance of eligible terms,,1396.2259780273437,0,0,0,false,0
-T228,0,,0,0,,No verified unanimous acceptance of eligible terms,,285.80868298339846,0,0,0,false,0
-T229,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.003149963379,0,0,0,false,0
-T230,1,011101011,3,1,O0012,Three acceptances in final proposal history,1366.3463,1381.2560560302734,0,1,1,true,0
-T231,1,001011010,3,1,O0025,Three acceptances in final proposal history,1741.3165,1761.6189970092773,0,1,1,true,0
-T232,0,,0,0,,No verified unanimous acceptance of eligible terms,,394.62082403564455,0,0,0,false,0
-T233,0,,0,0,,No verified unanimous acceptance of eligible terms,,353.4482969970703,0,0,0,false,0
+T228,0,,0,0,,No verified unanimous acceptance of eligible terms,,285.8086833496094,0,0,0,false,0
+T229,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0031499023437,0,0,0,false,0
+T230,1,011101011,3,1,1795794780395-01M8ESP71XX9152V4C7APP28Q9,Three acceptances in final proposal history,1366.3463,1381.256055908203,0,1,1,true,0
+T231,1,001011010,3,1,1795625589351-01M89QVK113ZNC6HCRNMS40A6Z,Three acceptances in final proposal history,1741.3165,1761.6189970703124,0,1,1,true,0
+T232,0,,0,0,,No verified unanimous acceptance of eligible terms,,394.62082373046877,0,0,0,false,0
+T233,0,,0,0,,No verified unanimous acceptance of eligible terms,,353.44829711914065,0,0,0,false,0
 T234,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0358420410157,0,0,0,false,0
-T235,0,,0,0,,No verified unanimous acceptance of eligible terms,,738.09641796875,0,0,0,false,0
-T236,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.029248046875,0,0,0,false,0
-T237,0,,0,0,,No verified unanimous acceptance of eligible terms,,1181.3996780395507,0,0,0,false,0
-T238,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0235050048827,0,0,0,false,0
-T239,1,011001010,3,1,O0009,Three acceptances in final proposal history,1805.9279,1800.7329879760741,1,1,1,false,1
+T235,0,,0,0,,No verified unanimous acceptance of eligible terms,,738.0964182128906,0,0,0,false,0
+T236,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0292478027343,0,0,0,false,0
+T237,0,,0,0,,No verified unanimous acceptance of eligible terms,,1181.3996779785157,0,0,0,false,0
+T238,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.023505126953,0,0,0,false,0
+T239,1,011001010,3,1,1795643549654-01M8A8X1CY3EMW7FBWMTPVJ2J7,Three acceptances in final proposal history,1805.9279,1800.73298828125,1,1,1,false,1
 T240,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0106450195312,0,0,0,false,0
-T241,0,,0,0,,No verified unanimous acceptance of eligible terms,,516.0282520141601,0,0,0,false,0
-T242,1,111001100,3,0,J2,Three acceptances together in an earlier save,1488.5757,1508.6119760131835,0,1,1,false,1
-T243,0,,1,0,,No verified unanimous acceptance of eligible terms,,1800.0214579467774,0,1,1,false,0
-T245,0,,0,0,,No verified unanimous acceptance of eligible terms,,425.118617980957,0,0,0,false,0
-T246,1,011101011,3,1,O0003,Three acceptances in final proposal history,1571.1408,1602.0542039794923,0,1,1,true,0
-T247,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.005203979492,0,0,0,false,0
-T248,0,,0,0,,No verified unanimous acceptance of eligible terms,,1381.151498046875,0,0,0,false,0
-T249,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0343509521485,0,0,0,false,0
-T250,0,,0,0,,No verified unanimous acceptance of eligible terms,,1799.995690979004,0,0,0,false,0
-T251,0,,0,0,,No verified unanimous acceptance of eligible terms,,1433.519841003418,0,0,0,false,0
-T252,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.021566040039,0,0,0,false,0
-T253,0,,0,0,,No verified unanimous acceptance of eligible terms,,875.336298034668,0,0,0,false,0
-T254,1,111101101,3,1,O0007,Three acceptances in final proposal history,632.5962,647.6592969970703,0,1,1,true,0
-T255,1,011001010,3,1,O0002,Three acceptances in final proposal history,1434.3696,1454.2875030517578,0,1,1,missing,1
+T241,0,,0,0,,No verified unanimous acceptance of eligible terms,,516.0282521972656,0,0,0,false,0
+T242,1,111001100,3,0,1795725744301-01M8CQC734CXRASA9Z9JJETT5F,Three acceptances together in an earlier save,1488.5757,1508.611975830078,0,1,1,false,1
+T243,0,,1,0,,No verified unanimous acceptance of eligible terms,,1800.0214580078125,0,1,1,false,0
+T245,0,,0,0,,No verified unanimous acceptance of eligible terms,,425.11861791992186,0,0,0,false,0
+T246,1,011101011,3,1,1795642325636-01M8A7YCAHD9RSNQDP2ZX1X6DH,Three acceptances in final proposal history,1571.1408,1602.0542041015624,0,1,1,true,0
+T247,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.005203857422,0,0,0,false,0
+T248,0,,0,0,,No verified unanimous acceptance of eligible terms,,1381.1514978027344,0,0,0,false,0
+T249,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0343508300782,0,0,0,false,0
+T250,0,,0,0,,No verified unanimous acceptance of eligible terms,,1799.9956909179687,0,0,0,false,0
+T251,0,,0,0,,No verified unanimous acceptance of eligible terms,,1433.5198410644532,0,0,0,false,0
+T252,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0215659179687,0,0,0,false,0
+T253,0,,0,0,,No verified unanimous acceptance of eligible terms,,875.3362980957031,0,0,0,false,0
+T254,1,111101101,3,1,1795724761269-01M8CQD3WXGF2VJDMK82QQPPKX,Three acceptances in final proposal history,632.5962,647.6592971191407,0,1,1,true,0
+T255,1,011001010,3,1,1795784983570-01M8EG0W54FP79TMW5SXM2B2VP,Three acceptances in final proposal history,1434.3696,1454.2875029296874,0,1,1,missing,1
 T256,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.1743859863282,0,0,0,false,0
-T257,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0071799926757,0,0,0,false,0
-T258,1,111101101,3,0,J2+J3,Three acceptances across two simultaneous copies of identical terms,1772.9735,1800.0034790039062,0,1,1,false,1
-T259,1,001110010,3,1,O0008,Three acceptances in final proposal history,473.6113,488.7831060180664,0,1,1,true,0
-T260,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0953450317384,0,0,0,false,0
+T257,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0071799316406,0,0,0,false,0
+T258,1,111101101,3,0,1795549067483-01M87ENMDDYMPPNJTR76RMV27B+1795549072352-01M87EMQFYDMYVXEZP6P52FGSV,Three acceptances across two proposals with identical terms,1772.9735,1800.0034790039062,0,1,1,false,1
+T259,1,001110010,3,1,1795625333454-01M89RYH2DJ9T1DK39JAHWGHAC,Three acceptances in final proposal history,473.6113,488.78310595703124,0,1,1,true,0
+T260,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.095344970703,0,0,0,false,0
 T261,0,,0,0,,No verified unanimous acceptance of eligible terms,,411.1339050292969,0,0,0,false,0
-T262,0,,0,0,,No verified unanimous acceptance of eligible terms,,610.2127550048829,0,0,0,false,0
+T262,0,,0,0,,No verified unanimous acceptance of eligible terms,,610.2127548828125,0,0,0,false,0
 T263,0,,0,0,,No verified unanimous acceptance of eligible terms,,1199.4491110839845,0,0,0,false,0
-T264,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0203329467774,0,0,0,false,0
-T265,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0047040405273,0,0,0,false,0
+T264,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0203330078125,0,0,0,false,0
+T265,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0047038574219,0,0,0,false,0
 T266,0,,0,0,,No verified unanimous acceptance of eligible terms,,,0,0,0,missing,0
-T267,1,011001010,3,1,O0000,Three acceptances in final proposal history,1310.3195,1335.9240780029297,0,1,1,true,0
-T268,1,011101011,3,1,O0016,Three acceptances in final proposal history,1806.2845,1800.0183629760743,1,1,1,false,1
+T267,1,011001010,3,1,1795610269141-01M899MDSHMV2K96NTWYNJHPBW,Three acceptances in final proposal history,1310.3195,1335.924078125,0,1,1,true,0
+T268,1,011101011,3,1,1795725507814-01M8CPS7RAHCPRM9B017WG12T1,Three acceptances in final proposal history,1806.2845,1800.0183630371093,1,1,1,false,1
 T269,0,,0,0,,No verified unanimous acceptance of eligible terms,,351.5404899902344,0,0,0,false,0
-T270,1,111101101,3,1,O0004,Three acceptances in final proposal history,1167.8815,1187.7148889770508,0,1,1,true,0
-T271,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.4136959838868,0,0,0,false,0
-T272,0,,0,0,,No verified unanimous acceptance of eligible terms,,1088.347591003418,0,0,0,false,0
-T273,1,111101101,3,1,O0003,Three acceptances in final proposal history,578.2439,593.3006729736328,0,1,1,true,0
-T274,1,111101101,3,1,O0004,Three acceptances in final proposal history,973.7447,988.8431489868165,0,1,1,true,0
-T275,1,011101011,3,1,O0008,Three acceptances in final proposal history,489.3106,509.36078302001954,0,1,1,true,0
-T276,1,111101101,3,1,O0013,Three acceptances in final proposal history,900.4185,920.188976989746,0,1,1,true,0
-T277,1,001011010,3,1,O0004,Three acceptances in final proposal history,322.5959,468.2812710571289,0,1,1,true,0
-T278,0,,0,0,,No verified unanimous acceptance of eligible terms,,1442.3847279663087,0,0,0,false,0
-T279,1,111101101,3,1,O0003,Three acceptances in final proposal history,350.7765,367.5905230102539,0,1,1,true,0
-T280,1,001101010,3,1,O0005,Three acceptances in final proposal history,626.7434,662.669375,0,1,1,true,0
-T281,0,,0,0,,No verified unanimous acceptance of eligible terms,,939.0199779663086,0,0,0,false,0
-T282,0,,0,0,,No verified unanimous acceptance of eligible terms,,945.9985799560546,0,0,0,false,0
-T283,0,,0,0,,No verified unanimous acceptance of eligible terms,,604.8694979248047,0,0,0,false,0
-T284,0,,0,0,,No verified unanimous acceptance of eligible terms,,640.2453779907227,0,0,0,false,0
-T285,1,111101110,3,1,O0001,Three acceptances in final proposal history,1482.3083,1502.1140610351563,0,1,1,true,0
-T286,1,011001010,3,1,O0003,Three acceptances in final proposal history,197.0867,212.11078594970704,0,1,1,true,0
-T287,0,,0,0,,No verified unanimous acceptance of eligible terms,,829.6886630249023,0,0,0,false,0
-T288,0,,0,0,,No verified unanimous acceptance of eligible terms,,1799.9928239135743,0,0,0,false,0
+T270,1,111101101,3,1,1795811739896-01M8FA2QH2XH8872ZBBHGJWTAF,Three acceptances in final proposal history,1167.8815,1187.714888671875,0,1,1,true,0
+T271,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.4136960449218,0,0,0,false,0
+T272,0,,0,0,,No verified unanimous acceptance of eligible terms,,1088.3475908203125,0,0,0,false,0
+T273,1,111101101,3,1,1795626687882-01M89SSC1EA7ZRQE2RYZ88AB5J,Three acceptances in final proposal history,578.2439,593.3006728515625,0,1,1,true,0
+T274,1,111101101,3,1,1795889161126-01M8HKR42068SVZ6JTFMENQBFP,Three acceptances in final proposal history,973.7447,988.8431489257813,0,1,1,true,0
+T275,1,011101011,3,1,1795887749304-01M8HHBXGW5TCRQ9H3XWJYT67T,Three acceptances in final proposal history,489.3106,509.360783203125,0,1,1,true,0
+T276,1,111101101,3,1,1795701185988-01M8C0PZN8C21X24KPDV4KX5PQ,Three acceptances in final proposal history,900.4185,920.1889770507812,0,1,1,true,0
+T277,1,001011010,3,1,1795809815983-01M8F8PDCDB459TQNSPPQ63DJP,Three acceptances in final proposal history,322.5959,468.2812709960937,0,1,1,true,0
+T278,0,,0,0,,No verified unanimous acceptance of eligible terms,,1442.384727783203,0,0,0,false,0
+T279,1,111101101,3,1,1795886256713-01M8HHP4KWKXP65NS52P3GQPP7,Three acceptances in final proposal history,350.7765,367.5905229492187,0,1,1,true,0
+T280,1,001101010,3,1,1795627220470-01M89TC5R7E3BQK5BMD9BYP74F,Three acceptances in final proposal history,626.7434,662.669375,0,1,1,true,0
+T281,0,,0,0,,No verified unanimous acceptance of eligible terms,,939.0199777832031,0,0,0,false,0
+T282,0,,0,0,,No verified unanimous acceptance of eligible terms,,945.9985798339844,0,0,0,false,0
+T283,0,,0,0,,No verified unanimous acceptance of eligible terms,,604.869498046875,0,0,0,false,0
+T284,0,,0,0,,No verified unanimous acceptance of eligible terms,,640.2453779296875,0,0,0,false,0
+T285,1,111101110,3,1,1795724669098-01M8CPAJKZHMTCWCQ6G6WDA6EK,Three acceptances in final proposal history,1482.3083,1502.1140607910156,0,1,1,true,0
+T286,1,011001010,3,1,1795642315240-01M8A9A3KS5X01ZWHHG1TB1289,Three acceptances in final proposal history,197.0867,212.11078588867187,0,1,1,true,0
+T287,0,,0,0,,No verified unanimous acceptance of eligible terms,,829.6886630859375,0,0,0,false,0
+T288,0,,0,0,,No verified unanimous acceptance of eligible terms,,1799.99282421875,0,0,0,false,0
 T289,0,,0,0,,No verified unanimous acceptance of eligible terms,,465.43903198242185,0,0,0,false,0
-T290,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0018330078126,0,0,0,false,0
-T291,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0242630615235,0,0,0,false,0
-T292,0,,0,0,,No verified unanimous acceptance of eligible terms,,1039.4824509887696,0,0,0,false,0
-T293,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.006137939453,0,0,0,false,0
-T294,0,,0,0,,No verified unanimous acceptance of eligible terms,,638.104150024414,0,0,0,false,0
-T295,0,,0,0,,No verified unanimous acceptance of eligible terms,,376.88483795166013,0,0,0,false,0
-T296,0,,0,0,,No verified unanimous acceptance of eligible terms,,1801.9118290405274,0,0,0,false,0
+T290,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.001833251953,0,0,0,false,0
+T291,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0242631835938,0,0,0,false,0
+T292,0,,0,0,,No verified unanimous acceptance of eligible terms,,1039.4824514160157,0,0,0,false,0
+T293,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0061376953124,0,0,0,false,0
+T294,0,,0,0,,No verified unanimous acceptance of eligible terms,,638.1041501464844,0,0,0,false,0
+T295,0,,0,0,,No verified unanimous acceptance of eligible terms,,376.884837890625,0,0,0,false,0
+T296,0,,0,0,,No verified unanimous acceptance of eligible terms,,1801.9118291015625,0,0,0,false,0
 T297,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0103959960938,0,0,0,false,0
-T299,1,111001100,3,1,O0009,Three acceptances in final proposal history,962.6495,997.5010030517578,0,1,1,true,0
-T300,0,,0,0,,No verified unanimous acceptance of eligible terms,,282.5326050415039,0,0,0,false,0
-T301,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0105900268554,0,0,0,false,0
-T302,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0019439697267,0,0,0,false,0
-T303,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0258859863281,0,0,0,false,0
-T304,0,,0,0,,No verified unanimous acceptance of eligible terms,,616.7800780029297,0,0,0,false,0
-T305,0,,0,0,,No verified unanimous acceptance of eligible terms,,564.0596459960938,0,0,0,false,0
-T306,0,,0,0,,No verified unanimous acceptance of eligible terms,,738.6694240112305,0,0,0,false,0
-T307,0,,0,0,,No verified unanimous acceptance of eligible terms,,507.59073400878907,0,0,0,false,0
-T308,0,,0,0,,No verified unanimous acceptance of eligible terms,,1402.4010250244141,0,0,0,false,0
-T309,0,,0,0,,No verified unanimous acceptance of eligible terms,,244.5375650024414,0,0,0,false,0
-T310,1,011101011,3,1,O0005,Three acceptances in final proposal history,1538.0526,1559.0563880004884,0,1,1,true,0
-T311,1,111101101,3,1,O0019,Three acceptances in final proposal history,827.4409,842.7148739624023,0,1,1,true,0
-T312,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0081380004883,0,0,0,false,0
+T299,1,111001100,3,1,1795554451353-01M87MKH950QAXDT41GX70ESYQ,Three acceptances in final proposal history,962.6495,997.5010029296875,0,1,1,true,0
+T300,0,,0,0,,No verified unanimous acceptance of eligible terms,,282.53260498046876,0,0,0,false,0
+T301,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0105900878907,0,0,0,false,0
+T302,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.001944091797,0,0,0,false,0
+T303,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0258862304688,0,0,0,false,0
+T304,0,,0,0,,No verified unanimous acceptance of eligible terms,,616.7800778808594,0,0,0,false,0
+T305,0,,0,0,,No verified unanimous acceptance of eligible terms,,564.0596457519531,0,0,0,false,0
+T306,0,,0,0,,No verified unanimous acceptance of eligible terms,,738.669423828125,0,0,0,false,0
+T307,0,,0,0,,No verified unanimous acceptance of eligible terms,,507.5907341308594,0,0,0,false,0
+T308,0,,0,0,,No verified unanimous acceptance of eligible terms,,1402.4010249023438,0,0,0,false,0
+T309,0,,0,0,,No verified unanimous acceptance of eligible terms,,244.53756494140626,0,0,0,false,0
+T310,1,011101011,3,1,1795545616732-01M87BTSKB8KR7DAPH0QN0QYMN,Three acceptances in final proposal history,1538.0526,1559.056387939453,0,1,1,true,0
+T311,1,111101101,3,1,1795881791524-01M8HCD8HX9HBDN0SZZX2F9ZJM,Three acceptances in final proposal history,827.4409,842.7148740234375,0,1,1,true,0
+T312,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.008137939453,0,0,0,false,0
 T313,0,,0,0,,No verified unanimous acceptance of eligible terms,,,0,0,0,missing,0
-T314,0,,1,0,,No verified unanimous acceptance of eligible terms,,1800.0072919921874,0,1,1,false,0
-T315,0,,0,0,,No verified unanimous acceptance of eligible terms,,1234.115798034668,0,0,0,false,0
-T316,0,,0,0,,No verified unanimous acceptance of eligible terms,,380.5136389770508,0,0,0,false,0
-T317,0,,0,0,,No verified unanimous acceptance of eligible terms,,530.8573160400391,0,0,0,false,0
-T318,1,001110010,3,1,O0033,Three acceptances in final proposal history,1402.7642,1437.4857260131837,0,1,1,true,0
-T319,1,111101101,3,1,O0006,Three acceptances in final proposal history,1776.624,1800.028201965332,0,1,1,true,0
-T320,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0059540405273,0,0,0,false,0
-T321,0,,0,0,,No verified unanimous acceptance of eligible terms,,452.35528796386717,0,0,0,false,0
-T322,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0212879638673,0,0,0,false,0
-T323,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0027489624024,0,0,0,false,0
+T314,0,,1,0,,No verified unanimous acceptance of eligible terms,,1800.0072917480468,0,1,1,false,0
+T315,0,,0,0,,No verified unanimous acceptance of eligible terms,,1234.1157978515625,0,0,0,false,0
+T316,0,,0,0,,No verified unanimous acceptance of eligible terms,,380.5136389160156,0,0,0,false,0
+T317,0,,0,0,,No verified unanimous acceptance of eligible terms,,530.8573161621093,0,0,0,false,0
+T318,1,001110010,3,1,1795628222132-01M89THR7583Y4TRXC4FWW4220,Three acceptances in final proposal history,1402.7642,1437.4857260742187,0,1,1,true,0
+T319,1,111101101,3,1,1795546594256-01M87C9BDCDN6PCV3YNBR262SF,Three acceptances in final proposal history,1776.624,1800.0282021484375,0,1,1,true,0
+T320,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.005953857422,0,0,0,false,0
+T321,0,,0,0,,No verified unanimous acceptance of eligible terms,,452.3552880859375,0,0,0,false,0
+T322,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.021288330078,0,0,0,false,0
+T323,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0027490234374,0,0,0,false,0
 T324,0,,0,0,,No verified unanimous acceptance of eligible terms,,725.4679799804687,0,0,0,false,0
-T325,0,,0,0,,No verified unanimous acceptance of eligible terms,,535.7390580444336,0,0,0,false,0
-T326,0,,0,0,,No verified unanimous acceptance of eligible terms,,694.7120479736328,0,0,0,false,0
-T327,0,,0,0,,No verified unanimous acceptance of eligible terms,,417.6719039306641,0,0,0,false,0
-T328,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0195059814453,0,0,0,false,0
-T329,0,,1,0,,No verified unanimous acceptance of eligible terms,,674.500908996582,0,1,1,false,0
-T330,1,011001010,3,1,O0008,Three acceptances in final proposal history,817.0428,833.3779609985352,0,1,1,true,0
-T331,0,,2,0,,No verified unanimous acceptance of eligible terms,,1800.0392850341798,0,1,1,false,0
-T332,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0184949340821,0,0,0,false,0
-T333,1,111001100,3,1,O0021,Three acceptances in final proposal history,1615.9655,1650.313955932617,0,1,1,true,0
+T325,0,,0,0,,No verified unanimous acceptance of eligible terms,,535.7390581054688,0,0,0,false,0
+T326,0,,0,0,,No verified unanimous acceptance of eligible terms,,694.7120478515625,0,0,0,false,0
+T327,0,,0,0,,No verified unanimous acceptance of eligible terms,,417.67190405273436,0,0,0,false,0
+T328,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0195061035156,0,0,0,false,0
+T329,0,,1,0,,No verified unanimous acceptance of eligible terms,,674.5009091796875,0,1,1,false,0
+T330,1,011001010,3,1,1795793763572-01M8ES5TX7Q6QVK2WEM9NT8ZW1,Three acceptances in final proposal history,817.0428,833.3779609375,0,1,1,true,0
+T331,0,,2,0,,No verified unanimous acceptance of eligible terms,,1800.03928515625,0,1,1,false,0
+T332,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0184951171875,0,0,0,false,0
+T333,1,111001100,3,1,1795626127331-01M89R7JDXM9M5Y7DQPXHV5G2X,Three acceptances in final proposal history,1615.9655,1650.3139560546874,0,1,1,true,0
 T334,0,,0,0,,No verified unanimous acceptance of eligible terms,,,0,0,0,false,0
 T335,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0006059570312,0,0,0,false,0
-T336,1,011101011,3,1,O0024,Three acceptances in final proposal history,389.5067,406.1990219726562,0,1,1,true,0
-T337,0,,0,0,,No verified unanimous acceptance of eligible terms,,1021.1486900024414,0,0,0,false,0
-T338,1,111001100,3,1,O0008,Three acceptances in final proposal history,1173.6742,1215.2943930053711,0,1,1,true,0
-T339,1,011101011,3,1,O0000,Three acceptances in final proposal history,1176.5806,1196.5782810058595,0,1,1,true,0
+T336,1,011101011,3,1,1795731325960-01M8CXWHERDMKF47Y0QZBAJW7C,Three acceptances in final proposal history,389.5067,406.1990219726562,0,1,1,true,0
+T337,0,,0,0,,No verified unanimous acceptance of eligible terms,,1021.1486899414062,0,0,0,false,0
+T338,1,111001100,3,1,1795617191860-01M89G795EYD92BAE8G14W3ANN,Three acceptances in final proposal history,1173.6742,1215.2943930664062,0,1,1,true,0
+T339,1,011101011,3,1,1795802876222-01M8F1B9ZR1FKXJVW2AYBYFESN,Three acceptances in final proposal history,1176.5806,1196.57828125,0,1,1,true,0
 T340,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0059909667968,0,0,0,false,0
 T341,0,,0,0,,No verified unanimous acceptance of eligible terms,,1172.326865966797,0,0,0,false,0
-T342,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0526119995118,0,0,0,false,0
+T342,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0526120605468,0,0,0,false,0
 T343,0,,0,0,,No verified unanimous acceptance of eligible terms,,680.3182490234375,0,0,0,false,0
-T344,1,011001010,3,1,O0005,Three acceptances in final proposal history,1611.8114,1626.6619670410157,0,1,1,true,0
-T345,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0178560180664,0,0,0,false,0
-T346,1,111001100,3,1,O0007,Three acceptances in final proposal history,1505.1812,1540.126473022461,0,1,1,true,0
-T347,1,001101010,3,1,O0004,Three acceptances in final proposal history,1024.8563,1040.7208190307617,0,1,1,true,0
-T348,0,,2,0,,No verified unanimous acceptance of eligible terms,,1800.0071489868164,0,1,1,false,0
-T349,0,,0,0,,No verified unanimous acceptance of eligible terms,,810.0570460205079,0,0,0,false,0
-T350,0,,0,0,,No verified unanimous acceptance of eligible terms,,1799.9940970458983,0,0,0,false,0
-T351,0,,0,0,,No verified unanimous acceptance of eligible terms,,373.6248790283203,0,0,0,false,0
-T352,1,111101101,3,1,O0008,Three acceptances in final proposal history,1355.8044,1370.9874129638672,0,1,1,true,0
+T344,1,011001010,3,1,1795701550297-01M8C0PEFTBWQ14AWR7YTGSZPN,Three acceptances in final proposal history,1611.8114,1626.6619670410157,0,1,1,true,0
+T345,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.017856201172,0,0,0,false,0
+T346,1,111001100,3,1,1795880113662-01M8HAKMB3ACD3FQ01TXXNQJ33,Three acceptances in final proposal history,1505.1812,1540.1264729003906,0,1,1,true,0
+T347,1,001101010,3,1,1795610525199-01M89A50M6MBHAX04HR3QVGXSZ,Three acceptances in final proposal history,1024.8563,1040.7208190917968,0,1,1,true,0
+T348,0,,2,0,,No verified unanimous acceptance of eligible terms,,1800.0071494140625,0,1,1,false,0
+T349,0,,0,0,,No verified unanimous acceptance of eligible terms,,810.0570458984375,0,0,0,false,0
+T350,0,,0,0,,No verified unanimous acceptance of eligible terms,,1799.9940971679687,0,0,0,false,0
+T351,0,,0,0,,No verified unanimous acceptance of eligible terms,,373.6248791503906,0,0,0,false,0
+T352,1,111101101,3,1,1795808135133-01M8F69AX8X2CAKNT16DD231MZ,Three acceptances in final proposal history,1355.8044,1370.9874128417969,0,1,1,true,0
 T353,0,,0,0,,No verified unanimous acceptance of eligible terms,,,0,0,0,missing,0
-T354,0,,2,0,,No verified unanimous acceptance of eligible terms,,1800.0111559448242,0,1,1,false,0
-T355,1,011001010,3,1,O0010,Three acceptances in final proposal history,1522.5334,1539.412674987793,0,1,1,true,0
-T356,1,001110010,3,1,O0033,Three acceptances in final proposal history,1232.3116,1257.8477470703126,0,1,1,true,0
-T357,0,,0,0,,No verified unanimous acceptance of eligible terms,,1037.8124190063477,0,0,0,false,0
-X0204,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.038966003418,0,0,0,false,0
-X0989,0,,0,0,,No verified unanimous acceptance of eligible terms,,279.80153900146485,0,0,0,false,0
-X1172,0,,0,0,,No verified unanimous acceptance of eligible terms,,509.52428900146487,0,0,0,false,0
+T354,0,,2,0,,No verified unanimous acceptance of eligible terms,,1800.0111557617188,0,1,1,false,0
+T355,1,011001010,3,1,1795797922621-01M8EWC48B4KFECEH0PS6A28JZ,Three acceptances in final proposal history,1522.5334,1539.412675048828,0,1,1,true,0
+T356,1,001110010,3,1,1795616725485-01M89FTVWWMKMQ7DAXV7B0KADC,Three acceptances in final proposal history,1232.3116,1257.8477470703126,0,1,1,true,0
+T357,0,,0,0,,No verified unanimous acceptance of eligible terms,,1037.8124189453124,0,0,0,false,0
+X0204,0,,0,0,,No verified unanimous acceptance of eligible terms,,1800.0389660644532,0,0,0,false,0
+X0989,0,,0,0,,No verified unanimous acceptance of eligible terms,,279.8015390625,0,0,0,false,0
+X1172,0,,0,0,,No verified unanimous acceptance of eligible terms,,509.5242890625,0,0,0,false,0

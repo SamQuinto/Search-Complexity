@@ -19,7 +19,7 @@ To check the results from the source data, follow the [data guide](data/README.m
 
 ## Who enters the analysis?
 
-[Empirica data](data/raw/empirica.json) contains the de-identified tables for the 354 eligible groups. We combined repeated downloads using the latest copy of each row. The [eligibility file](data/eligibility.csv) also covers the groups left out. It lets you reconstruct the sample without opening the JSON.
+[Empirica data](data/raw/empirica.json) contains the 354 eligible groups. We kept the original Empirica IDs and timestamps. We replaced Prolific IDs with participant codes and kept names, access links and credentials out of the study files. We combined repeated downloads using the latest copy of each row. The [eligibility file](data/eligibility.csv) also covers the groups left out. It lets you reconstruct the sample without opening the JSON.
 
 **Earlier participation.** Our preregistration states that anyone who took part in an earlier pilot was ineligible. We applied the same exclusion to previous waves of the main experiment. Since this exclusion concerns our recruitment criteria, we define participation in the same terms we used to decide whether a group counted towards our recruitment target. For an individual, this means evidence that they **uttered a sentence, responded to a proposal or made a proposal themselves during the negotiation**.
 
@@ -27,19 +27,25 @@ We chose this interpretation after reviewing the data. The preregistration speci
 
 The [earlier participation file](data/prior_exposure.csv) shows which visits met that definition. Of 358 otherwise eligible groups, we excluded four. Ten groups experienced an interruption after everyone had access to their roles but before negotiations began. They stay in ITT as impasses. Another interrupted group, T255, had already agreed.
 
-## Why check the votes separately?
+## Find a group by its Empirica ID
 
-[`empirica.json`](data/raw/empirica.json) contains the final proposal lists. [`tajriba.json`](data/raw/tajriba.json) contains the de-identified history of those lists. Both analysis routes use [`rebuild_votes.py`](scripts/rebuild_votes.py) to recreate [`vote_events.csv`](data/vote_events.csv) from these files. You can independently check the CSV by running `python scripts/rebuild_votes.py --check` from the Study 3 folder.
+Search [trials.csv](data/processed/trials.csv) for the original `gameID` or `roundID`. The `trial` column gives the short label we use throughout, such as **T268**. The [five cases](outputs/agreement_review.csv) also list the proposal IDs.
 
-Empirica’s final list of proposals can differ from what the server saved during the negotiation. Part 2 of the [notebook](03_experiment_replication.ipynb) and Part 2 of the [Python script](scripts/replicate.py) both apply the following checks to every group. We determine agreement from the votes before looking at the app flag. [Five groups](outputs/agreement_review.csv) differ from a count of explicit app flags. Two of them require information beyond the final list.
+## Five agreements without a positive app outcome
 
-- **T242.** All three acceptances appear together on offer `111001100` in an earlier save. A later save omits that proposal.
-- **T258.** Two participants proposed exactly the same nine choices, `111101101`. One copy shows C’s acceptance. The other shows A’s and B’s. We count the shared terms as accepted. This involves a judgement about what counts as the same offer. Neither copy by itself shows all three acceptances.
-- **T239, T255 and T268.** Their final lists already show all three acceptances. The last acceptance for T239 and T268 was saved after the negotiation closed. Our timing rule concerns when the offer was proposed. We cannot infer the exact click time from the server save. T255 has no final app flag.
+**Four groups** have all three yes votes together on a single proposal. **T258** depends on treating two proposals with identical terms as the same offer. The app returned “no” for four groups and left T255 blank.
 
-[Evidence for all five groups](data/agreement_evidence.pdf) · [Earlier votes](data/vote_events.csv) · [Participant messages](data/participant_reports.csv)
+| Case | Group | What the votes show |
+| --- | --- | --- |
+| 1 | T239 | All three accepted proposal 10. The server saved the three votes together after the timer ended. |
+| 2 | T242 | Save 58 shows all three accepting B’s proposal. Save 59 omits it. |
+| 3 | T255 | All three accepted proposal 3 before an interruption. |
+| 4 | T258 | A and B accepted B’s copy. C accepted C’s copy. Neither copy has three votes together. |
+| 5 | T268 | A rejected proposal 15. All three accepted proposal 17. |
 
-The evidence file puts the timing, points and messages alongside the proposals. The messages help interpret what happened. They never enter the calculation.
+[Read the two-page evidence guide](data/agreement_evidence.pdf) · [Check the votes](data/vote_events.csv) · [Read the participant messages](data/participant_reports.csv)
+
+Section 2.3 of the notebook checks the votes before looking at the app outcome. The messages help explain what happened. They never enter the calculation.
 
 ## Supplementary analyses indicated in pre-registration
 

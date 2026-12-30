@@ -27,17 +27,14 @@ A zero for speech means we could not verify a sentence by that participant. It d
 
 **Interruptions.** [interruptions.csv](interruptions.csv) lists 11 groups affected by the same interruption. Ten have no negotiation start. T255 has all three submissions and votes. In the JSON, a timestamp beside a false flag may reflect when the flag was first created. Use the flag itself before interpreting the timestamp.
 
-## 2. Read the source data
+## 2. Match a group to the original experiment
 
-[empirica.json](raw/empirica.json) contains one copy of each eligible game and the linked Empirica tables. The [preparation script](../scripts/deidentify_empirica.py) shows the privacy edits and how the rows were combined. Identifiers were replaced, dates shifted together, and free text, media links, credentials and private fields removed. Nested lists such as `proposalHistory` are expanded for reading. The shifted calendar dates have no substantive meaning.
+1. Search [trials.csv](processed/trials.csv) for the Empirica `gameID`, `roundID` or the short label in `trial`.
+2. Find that group in [empirica.json](raw/empirica.json). The `game` table uses `id` for the original game ID. Other tables use `gameID`. A group assigned to `3-party-easy` had low complexity and one assigned to `3-party-hard` had high complexity.
+3. Use `playerGame.playerID` to find each person in `player.id`. The same IDs identify the proposer and voters in `round.proposalHistory`. `roleName` tells you who was A, B or C.
+4. In [tajriba.json](raw/tajriba.json), find the short label. Check that `gameID` matches the game and `nodeID` matches the round. The `updates` list shows how the proposals changed.
 
-| Table | What to look for |
-| --- | --- |
-| `game` | `id` is the trial. `3-party-easy` means low complexity and `3-party-hard` means high complexity. |
-| `playerGame` and `player` | Join `gameID` to the trial and `playerID` to the player's `id`. A P code identifies a visit. An S code identifies a participant. |
-| `round` | Each group's final `proposalHistory`, with choices, proposer and `initialVotes`. The app's separate outcome is `agreementReached`. |
-| `stage` and `playerStage` | Start, end and individual submission times. Use the stage named `Time To Negotiate`. |
-| `batch` and `playerRound` | The collection batch and links between people and rounds. |
+The [preparation script](../scripts/deidentify_empirica.py) keeps the original Empirica IDs and times. It substitutes S codes for Prolific IDs and leaves out names, private text, devices and access links. We use UTC for times. For the negotiation window, look for the stage named `Time To Negotiate`. The [interruption times](interruptions.csv) use milliseconds since 1 January 1970 UTC.
 
 [Speech checks](speech_checks.csv) supply times for 22 people whose participation was established from speech. We checked the speaker and the negotiation interval before including a sentence. Personal transcripts and the private ID key are withheld. These annotations and earlier participation checks are supplied inputs. The public data allow a reader to reproduce the decisions but cannot independently identify a speaker in private footage.
 
@@ -50,38 +47,24 @@ Import `terms`, `proposal` in the payoff table and `agreement_offer` as **text**
 3. Find proposals made during the negotiation with `accept` from all three parties. This gives **99 groups**. The proposer counts once. The additional evidence below explains why the final count is **101**.
 4. For discovery, count any group with a positive offer for all three in the final list or one verified through agreement. Two other groups, T078 and T188, had beneficial proposals in earlier saves only, without three acceptances. The final-list rule omits these from the discovery count. This limitation affects discovery and leaves the agreement coding unchanged.
 
-### Where the earlier votes come from
+### Check one proposal from start to finish
 
-[`raw/tajriba.json`](raw/tajriba.json) contains the de-identified `proposalHistory` updates from the Empirica server logs for the main study. We removed duplicate copies of each save across backups. We kept each ordered list, including proposals that disappeared, proposals that gave someone zero or negative points, and votes to reject. There are 12,119 lists across 340 of the 354 groups. The other 14 have no saved lists. The private server logs contain identifying information, so only the relevant fields are shared.
+For **T242**, open `updates` in [tajriba.json](raw/tajriba.json). Count from 1. In save 58, find position 12 in `proposalHistory`. Look up that reference in `versions`. The proposal has three entries marked `accept` in `initialVotes`. At the same position in save 59, a different proposal appears.
 
-The file uses the same anonymous player labels and date shift as `empirica.json`. Each group has a round ID (`nodeID`), a list of `updates` in time order and a set of `versions`. Each update gives the save time and the ordered `proposalHistory`. To keep the download small, we store each distinct version of a proposal once and refer to it by a V label each time it appears. The proposal ID stays the same when its votes change. O labels match the final list. H labels identify proposals absent from that list. All labels for proposals and versions are local to the group.
+The [vote script](../scripts/rebuild_votes.py) keeps the first save of each distinct vote pattern on each mutually beneficial proposal. A proposal keeps its original ID, even when it disappears from the final list. Run these commands from the study folder to verify [vote_events.csv](vote_events.csv) and inspect T242.
 
-**Check T242 by hand.** In `raw/tajriba.json`, find `"T242":`. The next-to-last update ends in `V57`. Look up `V57` under this group’s `versions`. It shows proposal `H0008` with three `accept` entries in `initialVotes`. In the last update, position 12 points to `V56`, a different proposal. For a table of those changes, run the second command below or open Section 2.3.2 of the notebook.
-
-From the Study 3 folder, the first command verifies the supplied CSV without changing it. The second also prints every save that reached position 12 in T242. The third rebuilds the CSV even if it is missing.
-
-```sh
+```bash
 python scripts/rebuild_votes.py --check
 python scripts/rebuild_votes.py --check --trial T242 --position 12
-python scripts/rebuild_votes.py
 ```
 
-The [rebuilding script](../scripts/rebuild_votes.py) checks that the last saved list for every group matches `empirica.json`, uses the points assigned to each person and reads the issue order from [payoff_inputs.json](../materials/payoff_inputs.json). It does not use any group’s agreement outcome.
+### How the count reaches 101
 
-### How to read vote_events.csv
+- **99 groups** have three yes votes on one mutually beneficial proposal in the final list. These include T239, T255 and T268.
+- **T242** brings the count to 100. All three votes appear together in an earlier save.
+- **T258** brings the count to 101. Two people submitted identical terms. We count the three acceptances across both copies when each proposer accepted their own copy, the saves were within a minute and one copy matches the final list by proposer, terms, time and votes. Neither copy alone received all three votes.
 
-[Vote events](vote_events.csv) come from the server's earlier saves of the proposal history. We retained changes in votes on mutually beneficial terms, keeping the earliest save of each distinct vote pattern per proposal. Times are seconds since negotiation began. The `J` labels identify proposals within the event file. The `O` labels identify proposals in the final list. Match across files by trial, terms, proposer and proposal time. Do not count repeated versions as additional votes.
-
-| Trial | Evidence to inspect | How we count it |
-| --- | --- | --- |
-| T242 | J2 at 1,488.58 seconds, before the session ended at 1,508.61 seconds | A, B and C accepted together. The final list lost this proposal. |
-| T258 | J2 from C and J3 from B. The saves at 1,771.58 and 1,772.97 seconds concern the same terms. | C accepted one copy. A and B accepted the other. The final list retained B’s copy. |
-
-For a split vote we look for two different proposers, identical choices and votes saved within 60 seconds of one another. Each proposer must accept their own proposal, the two saves must cover all three roles, and the final list must retain one matching set of votes. T064 illustrates why simply adding votes across saves would be misleading. The same person made both proposals there.
-
-The [vote checks](../outputs/agreement_vote_checks.csv) compare each decision with the app flag. The [five discrepancies](../outputs/agreement_review.csv) include two late saves and one missing app flag. [Participant reports](participant_reports.csv) are quoted as supplied, with masked identifiers. Neither participant claims nor payment information determine agreement.
-
-[Evidence for all five groups](agreement_evidence.pdf) gives the sequence of votes, how the three payoffs matched and the participant messages where available. Verbatim automatic transcripts remain in the restricted study folder.
+The [numbered cases](agreement_evidence.pdf) show the votes and messages. Open [agreement_review.csv](../outputs/agreement_review.csv) for their original game, round and proposal IDs. In [agreement_vote_checks.csv](../outputs/agreement_vote_checks.csv), `discrepancy` compares the vote decision with whether Empirica explicitly marked agreement. A blank outcome and a false outcome remain distinguishable in `app_flag`.
 
 ## 4. Recalculate the table
 

@@ -1,4 +1,4 @@
-"""Rebuild Study 3's vote_events.csv from two de-identified Empirica files.
+"""Rebuild Study 3's vote_events.csv from the final export and saved proposal lists.
 
 Run with Python 3.12. This file only uses the Python standard library.
     python scripts/rebuild_votes.py
@@ -24,16 +24,19 @@ def read(path):
 
 def trial_data(tables, trial, history, issues):
     """Expand each version of a proposal once, including rejected offers."""
-    # The P labels identify the same people in both files. Find each person's
-    # role and points from the materials assigned in the experiment.
+    # trial is the paper's label. Check gameID before looking up the three
+    # players by their original Empirica IDs. Prolific codes play no role here.
+    game_id = history['gameID']
+    if not any(g['id'] == game_id and g['trial'] == trial for g in tables['game']):
+        raise ValueError(f'Game ID mismatch for {trial}')
     people = {p['id']: p for p in tables['player']}
     players = {r['playerID']: people[r['playerID']] for r in tables['playerGame']
-               if r['gameID'] == trial}
+               if r['gameID'] == game_id}
     roles = {label: p['roleName'][-1] for label, p in players.items()}
     if len(roles) != 3 or set(roles.values()) != set('ABC'):
         raise ValueError(f'Check roles in {trial}')
     stage, = [s for s in tables['stage']
-              if s['name'] == 'Time To Negotiate' and s['gameID'] == trial]
+              if s['name'] == 'Time To Negotiate' and s['gameID'] == game_id]
     start = datetime.fromisoformat(stage['startedLastChangedAt'])
     points = [p['roleScoresheet'] for p in players.values()]
 
@@ -62,7 +65,7 @@ def saves(history, start):
 
 
 def vote_rows(tables, histories, issues):
-    rounds = {r['gameID']: r for r in tables['round']}
+    rounds = {r['trial']: r for r in tables['round']}
     if set(rounds) != set(histories):
         raise ValueError('The two Empirica files cover different groups.')
     for trial, history in sorted(histories.items()):
@@ -71,7 +74,8 @@ def vote_rows(tables, histories, issues):
         updates = history['updates']
         last = updates[-1]['proposalHistory'] if updates else []
         final = [history['versions'][key] for key in last]
-        if (history['nodeID'] != rounds[trial]['id']
+        if (history['gameID'] != rounds[trial]['gameID']
+                or history['nodeID'] != rounds[trial]['id']
                 or final != rounds[trial]['proposalHistory']):
             raise ValueError(f'Final proposal list differs for {trial}')
         if not updates:
@@ -79,10 +83,8 @@ def vote_rows(tables, histories, issues):
         start, versions = trial_data(tables, trial, history, issues)
 
         # Keep every proposal that gives all three people positive points.
-        # Number these by proposal time. Identical terms can have different IDs.
-        times = {o['id']: o['proposed_s'] for o in versions.values() if o['positive']}
-        labels = {key: f'J{i}' for i, key in enumerate(sorted(times, key=times.get), 1)}
-
+        # The same proposal ID now links the CSV, the final list and the
+        # server saves. Two proposals can have identical terms and distinct IDs.
         # For each proposal, keep the earliest save of each distinct vote
         # combination. A repeated list is not an additional vote. Never move a
         # vote from one version to another, even if a later copy lacks a vote.
@@ -94,7 +96,7 @@ def vote_rows(tables, histories, issues):
                 if not offer['positive'] or pattern in seen:
                     continue
                 seen.add(pattern)
-                yield dict(trial=trial, proposal=labels[offer['id']], saved_s=seconds,
+                yield dict(trial=trial, proposal=offer['id'], saved_s=seconds,
                            **{name: offer[name] for name in ('terms', 'proposer', 'proposed_s', 'A', 'B', 'C')})
 
 
