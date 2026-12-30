@@ -44,7 +44,7 @@ We compared the result reported by the app with the votes it recorded. In four g
 
 [Read the two-page evidence guide](data/agreement_evidence.pdf) · [Check the votes](data/vote_events.csv) · [Read the participant messages](data/participant_reports.csv)
 
-Section 2.3 of the notebook checks the votes before looking at the app outcome. The messages help explain what happened. They never enter the calculation.
+Section 2.3 of the notebook checks the votes before looking at the app outcome. Under each group, expand **Conversation and votes** to read the [closing captions](data/closing_exchanges.csv) alongside the app’s proposal history. The captions and messages help explain what happened. Neither enters the agreement calculation.
 
 ## Supplementary analyses indicated in pre-registration
 

@@ -3,11 +3,12 @@
 Run with Python 3.12. This file only uses the Python standard library.
     python scripts/rebuild_votes.py
     python scripts/rebuild_votes.py --check
+    python scripts/rebuild_votes.py --check --trial T258
     python scripts/rebuild_votes.py --check --trial T242 --position 12
 """
 import argparse
 import csv
-from datetime import datetime
+from datetime import datetime, timedelta, timezone
 import io
 import json
 from pathlib import Path
@@ -123,6 +124,91 @@ def position_history(trial, position, tables=None):
     return rows
 
 
+def closing_timeline(trial, tables=None, histories=None):
+    """Align the closing captions with changes in the app. No outcome is used."""
+    tables = tables or read(DATA / 'raw/empirica.json')
+    history = (histories or read(DATA / 'raw/tajriba.json'))[trial]
+    issues = read(ROOT / 'materials/payoff_inputs.json')['issues']
+    _, versions = trial_data(tables, trial, history, issues)
+    round_data, = [r for r in tables['round'] if r['trial'] == trial]
+    if (history['nodeID'], history['gameID']) != (round_data['id'], round_data['gameID']):
+        raise ValueError(f'Check the round and game for {trial}')
+    people = {p['participantIdentifier']: p['roleName'][-1]
+              for p in tables['player'] if p['gameID'] == history['gameID']}
+    stage, = [s for s in tables['stage'] if s['gameID'] == history['gameID']
+              and s['name'] == 'Time To Negotiate']
+    events = []
+
+    def add(when, source, text, ref='', proposal=''):
+        events.append(dict(utc=when.isoformat(timespec='milliseconds'), source=source,
+                           text=text, reference=ref, proposal=proposal))
+
+    # Caption times are estimates. Keep every line in the excerpt, in order.
+    # The caption clock and the app clock can differ. Never move a line to
+    # make a reply coincide with a vote.
+    with (DATA / 'closing_exchanges.csv').open(encoding='utf-8', newline='') as f:
+        lines = [r for r in csv.DictReader(f) if r['trial'] == trial]
+    if not lines:
+        raise ValueError(f'No closing exchange for {trial}')
+    base = datetime.fromisoformat(lines[0]['transcript_start_utc'])
+    for number, line in enumerate(lines, start=int(lines[0]['caption'])):
+        if (number != int(line['caption']) or people[line['participant']] != line['role']
+                or datetime.fromisoformat(line['transcript_start_utc']) != base):
+            raise ValueError(f'Check the caption sequence or speaker for {trial}')
+        h, m, sec = line['start'].split(':')
+        when = base + timedelta(hours=int(h), minutes=int(m), seconds=float(sec))
+        add(when, line['role'], line['text'], f'caption {number}')
+    first_line = events[0]['utc']
+
+    # Use original proposal IDs. An offer can be left off one list and
+    # appear again later. Always show the set of votes as it stood then.
+    def device_time(value):
+        return datetime.fromtimestamp(value / 1000, timezone.utc)
+
+    previous, seen, stamps = {}, set(), set()
+    for i, update in enumerate(history['updates']):
+        when = datetime.fromisoformat(update['createdAt'])
+        current = {}
+        for key in update['proposalHistory']:
+            offer = history['versions'][key]
+            row = versions[key]
+            pid, author = row['id'], row['proposer']
+            ref = f'updates[{i}] / {key}'
+            current[pid] = key
+            if pid not in seen:
+                seen.add(pid)
+                add(device_time(offer['timestamp']), 'Offer',
+                    f"{author} proposed {row['terms']}.", ref, pid)
+            stamp = offer.get('agreedAt')
+            if stamp and (pid, stamp) not in stamps:
+                stamps.add((pid, stamp))
+                add(device_time(stamp), 'Device',
+                    f"The device marked {author}’s offer as agreed.", ref, pid)
+            if pid in previous and previous[pid] == key:
+                continue
+            votes = {'accept': 'Yes', 'reject': 'No', '': '—'}
+            state = ' · '.join(f'{r} {votes[row[r]]}' for r in 'ABC')
+            add(when, 'Votes', f"{author}’s {device_time(offer['timestamp']):%H:%M:%S} offer · {state}", ref, pid)
+        for pid in sorted(previous.keys() - current.keys()):
+            prior = versions[previous[pid]]
+            offered_at = device_time(history['versions'][previous[pid]]['timestamp']).strftime('%H:%M:%S')
+            add(when, 'List', f"The next list omits {prior['proposer']}’s {offered_at} offer.",
+                f'updates[{i}]', pid)
+        previous = current
+
+    # An interruption may leave the end field empty. In that case show
+    # the last stage submission, never the default time on a false flag.
+    if stage['ended'] == 'true':
+        add(datetime.fromisoformat(stage['endedLastChangedAt']), 'Task', 'Negotiation ended.')
+    else:
+        sent = {r['playerID']: datetime.fromisoformat(r['submitLastChangedAt'])
+                for r in tables['playerStage'] if r['stageID'] == stage['id'] and r['submit'] == 'true'}
+        if len(sent) == 3:
+            add(max(sent.values()), 'Task', 'All three had submitted the negotiation stage.')
+
+    return sorted((e for e in events if e['utc'] >= first_line), key=lambda e: e['utc'])
+
+
 def rebuild_votes(tables=None, *, check=False):
     """Generate the CSV without using any adjudicated outcomes or the existing votes."""
     tables = tables or read(DATA / 'raw/empirica.json')
@@ -149,12 +235,21 @@ if __name__ == '__main__':
     parser.add_argument('--trial', help='Inspect a numbered position in this trial.')
     parser.add_argument('--position', type=int, help='Position in the saved list, starting at 1.')
     args = parser.parse_args()
-    if (args.trial is None) != (args.position is None):
-        parser.error('Use --trial and --position together.')
+    if args.position is not None and not args.trial:
+        parser.error('Specify --trial with --position.')
     count = rebuild_votes(check=args.check)
     print(f'{count} rows in data/vote_events.csv. ' +
-          ('Exact match.' if args.check else 'Rebuilt from the saved proposal lists.'))
-    if args.trial:
+          ('Exact match.' if args.check else 'Rebuilt from the saved proposal lists.'),
+          file=sys.stderr if args.trial else sys.stdout)
+    if args.trial and args.position is None:
+        # The CSV includes a direct pointer into the data for every vote.
+        if hasattr(sys.stdout, 'reconfigure'):
+            sys.stdout.reconfigure(encoding='utf-8')
+        events = closing_timeline(args.trial)
+        writer = csv.DictWriter(sys.stdout, fieldnames=events[0].keys(), lineterminator='\n')
+        writer.writeheader()
+        writer.writerows(events)
+    elif args.trial:
         writer = csv.DictWriter(sys.stdout, lineterminator='\n', fieldnames=[
             'update', 'saved_s', 'version', 'id', 'terms', 'proposer', 'A', 'B', 'C'])
         writer.writeheader()

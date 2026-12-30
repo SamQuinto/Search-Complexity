@@ -78,6 +78,19 @@ def save_preview(notebook, notebook_name, output):
         .jp-RenderedHTMLCommon table { font-size: .94rem; }
         .jp-RenderedHTMLCommon table th, .jp-RenderedHTMLCommon table td { padding: .5em .75em; }
         .jp-RenderedHTMLCommon table th { background: #f4eff7; color: #32174f; }
+        .jp-RenderedHTMLCommon details.exchange { margin: .55rem 0 1.05rem; }
+        details.exchange summary { cursor:pointer; padding:.7rem 1rem; border:1px solid #e6deed;
+            border-radius:5px; background:#faf8fc; color:#392152; }
+        details.exchange summary:hover { background:#f0ebf6; }
+        details.exchange table { width:100%; min-width:540px; table-layout:fixed; margin-top:.4rem; }
+        .jp-RenderedHTMLCommon details.exchange tr > * { text-align:left !important;
+            vertical-align:top; white-space:normal; overflow-wrap:break-word; }
+        details.exchange tr > :first-child { width:8em; font-variant-numeric:tabular-nums; }
+        details.exchange tr > :nth-child(2) { width:5em; }
+        details.exchange tr.event td { background:#f2edf8; color:#3e195e; }
+        details.exchange tr.speech td { background:#fff; border-bottom:1px solid #f1eef4; }
+        .jp-RenderedHTMLCommon blockquote { border-color:#c3b0d7; background:#faf8fc;
+            margin:.6em 0; padding:.7em 1em; }
         @media print { .jp-CodePreview,nav {display:none;} table,img {break-inside:avoid;} }
     """
     page.head.append(style)

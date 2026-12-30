@@ -64,6 +64,21 @@ python scripts/rebuild_votes.py --check
 python scripts/rebuild_votes.py --check --trial T242 --position 12
 ```
 
+### Check the conversation against the votes
+
+In Section 2.3.3, expand **Conversation and votes** under any of the five groups. Or run this command from the study folder, replacing T258 with the group you want to check.
+
+```bash
+python scripts/rebuild_votes.py --check --trial T258
+```
+
+The [script](../scripts/rebuild_votes.py) reads each change in [Tajriba](raw/tajriba.json). The output gives the proposal ID and the location of each change. For example, `updates[116] / V109` means the 117th list for T258 contains the offer and votes in `versions["V109"]`. Compare the group’s last list with `proposalHistory` in [Empirica](raw/empirica.json).
+
+The [closing exchanges](closing_exchanges.csv) include consecutive captions through the last available line in each group. We kept the wording, including transcription errors, and replaced possible names with `[name]`. The participant codes match the ones in the [messages](participant_reports.csv) and [participant checks](../outputs/participant_checks.csv).
+
+- **Speech** uses the time Daily created the transcript plus each caption’s start offset. These times are approximate. A gap in captions does not establish silence.
+- **Offers and agreement times** use the participant’s device clock. **Votes** show when the app stored each combination of votes. Neither tells us the exact moment someone clicked.
+
 ### How the count reaches 101
 
 - **99 groups** have three yes votes on one mutually beneficial proposal in the final list. These include T239, T255 and T268.
