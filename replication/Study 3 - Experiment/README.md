@@ -33,15 +33,14 @@ Search [trials.csv](data/processed/trials.csv) for the original `gameID` or `rou
 
 ## Five agreements without a positive app outcome
 
-**Four groups** have all three yes votes together on a single proposal. **T258** depends on treating two proposals with identical terms as the same offer. The app returned “no” for four groups and left T255 blank.
+We compared the result reported by the app with the votes it recorded. In four groups, all three participants accepted a single offer. In T258, they accepted the same terms across two offers.
 
-| Case | Group | What the votes show |
-| --- | --- | --- |
-| 1 | T239 | All three accepted proposal 10. The server saved the three votes together after the timer ended. |
-| 2 | T242 | Save 58 shows all three accepting B’s proposal. Save 59 omits it. |
-| 3 | T255 | All three accepted proposal 3 before an interruption. |
-| 4 | T258 | A and B accepted B’s copy. C accepted C’s copy. Neither copy has three votes together. |
-| 5 | T268 | A rejected proposal 15. All three accepted proposal 17. |
+| Group | App result | Votes in the app’s final list | Why we counted agreement |
+| --- | --- | --- | --- |
+| T239, T268 | No agreement | 3 yes in each group | Everyone accepted an offer made in time. The three votes first appeared together just after time ran out. |
+| T255 | No result shown | 3 yes on one offer | All three accepted before the interruption. A reported a problem during submission. |
+| T242 | No agreement | B’s offer was absent from the final list | The earlier votes show three yeses. On Prolific, C reported seeing 3/3 and the exact payoff of 10.02. |
+| T258 | No agreement | 2 yes on B’s offer | C reported a verbal agreement. A and B accepted B’s offer, and C accepted the same terms on a separate offer. |
 
 [Read the two-page evidence guide](data/agreement_evidence.pdf) · [Check the votes](data/vote_events.csv) · [Read the participant messages](data/participant_reports.csv)
 

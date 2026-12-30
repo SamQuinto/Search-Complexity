@@ -49,7 +49,13 @@ Import `terms`, `proposal` in the payoff table and `agreement_offer` as **text**
 
 ### Check one proposal from start to finish
 
-For **T242**, open `updates` in [tajriba.json](raw/tajriba.json). Count from 1. In save 58, find position 12 in `proposalHistory`. Look up that reference in `versions`. The proposal has three entries marked `accept` in `initialVotes`. At the same position in save 59, a different proposal appears.
+Each time the server stored a group’s proposals and votes, it saved the entire list. We number the **list updates** from 1 within each group. A proposal can appear in many updates as people vote.
+
+For **T242**, open [tajriba.json](raw/tajriba.json) and search for `"T242"`. The group has 59 entries in `updates`.
+
+1. Open the **58th update**, at 20:43:37.509 UTC. It contains 12 proposals. In Python, the last of these is `updates[57]["proposalHistory"][11]` because Python counts from zero.
+2. That entry points to `V57` in `versions`. It identifies B’s proposal and the votes at that time. All three entries in `initialVotes` say `accept`.
+3. Open the **59th and final update**, at 20:43:56.940 UTC. A different proposal from A now occupies position 12. Compare the proposal IDs to see why we keep the votes separate.
 
 The [vote script](../scripts/rebuild_votes.py) keeps the first save of each distinct vote pattern on each mutually beneficial proposal. A proposal keeps its original ID, even when it disappears from the final list. Run these commands from the study folder to verify [vote_events.csv](vote_events.csv) and inspect T242.
 
