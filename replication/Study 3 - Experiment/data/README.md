@@ -77,7 +77,7 @@ The [script](../scripts/rebuild_votes.py) reads each change in [Tajriba](raw/taj
 The [closing exchanges](closing_exchanges.csv) include consecutive captions through the last available line in each group. We kept the wording, including transcription errors, and replaced possible names with `[name]`. The participant codes match the ones in the [messages](participant_reports.csv) and [participant checks](../outputs/participant_checks.csv).
 
 - **Speech** uses the time Daily created the transcript plus each caption’s start offset. These times are approximate. A gap in captions does not establish silence.
-- **Offers and agreement times** use the participant’s device clock. **Votes** show when the app stored each combination of votes. Neither tells us the exact moment someone clicked.
+- **Offer** and **App** show the proposal and agreement times from the participant’s browser. **Votes** show when the app stored each combination of votes. Neither tells us the exact moment someone clicked.
 
 ### How the count reaches 101
 

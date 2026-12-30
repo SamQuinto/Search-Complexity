@@ -182,8 +182,8 @@ def closing_timeline(trial, tables=None, histories=None):
             stamp = offer.get('agreedAt')
             if stamp and (pid, stamp) not in stamps:
                 stamps.add((pid, stamp))
-                add(device_time(stamp), 'Device',
-                    f"The device marked {author}’s offer as agreed.", ref, pid)
+                add(device_time(stamp), 'App',
+                    f"The app logged an agreement time for {author}’s offer.", ref, pid)
             if pid in previous and previous[pid] == key:
                 continue
             # Name only those who voted. Include every vote shown together
