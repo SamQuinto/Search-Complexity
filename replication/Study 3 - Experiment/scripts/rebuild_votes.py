@@ -186,15 +186,36 @@ def closing_timeline(trial, tables=None, histories=None):
                     f"The device marked {author}’s offer as agreed.", ref, pid)
             if pid in previous and previous[pid] == key:
                 continue
-            votes = {'accept': 'Yes', 'reject': 'No', '': '—'}
-            state = ' · '.join(f'{r} {votes[row[r]]}' for r in 'ABC')
-            add(when, 'Votes', f"{author}’s {device_time(offer['timestamp']):%H:%M:%S} offer · {state}", ref, pid)
-        for pid in sorted(previous.keys() - current.keys()):
-            prior = versions[previous[pid]]
-            offered_at = device_time(history['versions'][previous[pid]]['timestamp']).strftime('%H:%M:%S')
-            add(when, 'List', f"The next list omits {prior['proposer']}’s {offered_at} offer.",
-                f'updates[{i}]', pid)
+            # Name only those who voted. Include every vote shown together
+            # on this proposal, even when a previous row already showed one.
+            parts = []
+            for value, answer in [('accept', 'yes'), ('reject', 'no')]:
+                voters = [r for r in 'ABC' if row[r] == value]
+                if voters:
+                    who = 'A, B and C' if len(voters) == 3 else ' and '.join(voters)
+                    parts.append(f'{who} voted {answer}')
+            if parts:
+                add(when, 'Votes', ' · '.join(parts), ref, pid)
         previous = current
+
+    # Each row shows all votes on that offer at that point. A name can
+    # recur without that participant voting again. Only distinguish offers
+    # by time when the same person made more than one in this exchange.
+    offered = {}
+    for event in events:
+        if event['source'] == 'Offer':
+            offered[event['proposal']] = event['utc'][11:19]
+    authors = {o['id']: o['proposer'] for o in versions.values()}
+    shown = {e['proposal'] for e in events if e['source'] == 'Votes' and e['utc'] >= first_line}
+    for event in events:
+        if event['source'] != 'Votes' or event['utc'] < first_line:
+            continue
+        pid = event['proposal']
+        author = authors[pid]
+        label = f"{author}’s offer"
+        if sum(authors[p] == author for p in shown) > 1:
+            label += f" at {offered[pid]}"
+        event['text'] = label + ' · ' + event['text']
 
     # An interruption may leave the end field empty. In that case show
     # the last stage submission, never the default time on a false flag.
